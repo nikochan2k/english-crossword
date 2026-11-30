@@ -1,6 +1,6 @@
 import type { CSSProperties } from "react";
 import { cellOf } from "./csv";
-import type { Dir, Entry, Puzzle } from "./types";
+import type { Dir, Entry, Hint, Puzzle } from "./types";
 
 type Props = {
 	puzzle: Puzzle;
@@ -10,6 +10,8 @@ type Props = {
 	dir: Dir;
 	/** 正解で確定した単語 */
 	done: Set<Entry>;
+	/** 単語ごとに使ったヒント */
+	hints: Map<Entry, Hint>;
 	onTap: (row: number, col: number) => void;
 };
 
@@ -19,7 +21,22 @@ type Props = {
  */
 const CELL = "clamp(40px, calc((100vw - 24px) / var(--cols)), 52px)";
 
-export function Board({ puzzle, letters, sel, dir, done, onTap }: Props) {
+/** 正解済みマスの背景。ヒントなし=緑、聞いた=黄、答えを見た=灰色 */
+const DONE_BG = {
+	none: "bg-[#c9f5de]",
+	listen: "bg-[#fff0a8]",
+	answer: "bg-[#e2e0ea] text-muted",
+} as const;
+
+export function Board({
+	puzzle,
+	letters,
+	sel,
+	dir,
+	done,
+	hints,
+	onTap,
+}: Props) {
 	const number = new Map<string, number>();
 	for (const e of puzzle.entries) number.set(`${e.row}:${e.col}`, e.no);
 
@@ -35,12 +52,23 @@ export function Board({ puzzle, letters, sel, dir, done, onTap }: Props) {
 					cellOf(active, i),
 				).some((p) => p.row === r && p.col === c)
 			: false;
-	const isDone = (r: number, c: number) =>
-		[...done].some((e) =>
-			Array.from({ length: e.word.length }, (_, i) => cellOf(e, i)).some(
-				(p) => p.row === r && p.col === c,
-			),
-		);
+	/**
+	 * 正解済みマスの見た目。交差マスは一番ヒントの少ない単語に合わせる
+	 * （ヒントなしで解いた単語は最後まで緑のまま見せたい）
+	 */
+	const doneStyle = (r: number, c: number) => {
+		const rank = { none: 0, listen: 1, answer: 2 } as const;
+		let best: keyof typeof rank | undefined;
+		for (const e of done) {
+			const hit = Array.from({ length: e.word.length }, (_, i) =>
+				cellOf(e, i),
+			).some((p) => p.row === r && p.col === c);
+			if (!hit) continue;
+			const h = hints.get(e) ?? "none";
+			if (best === undefined || rank[h] < rank[best]) best = h;
+		}
+		return best && DONE_BG[best];
+	};
 
 	return (
 		<div className="overflow-x-auto pb-1">
@@ -61,11 +89,8 @@ export function Board({ puzzle, letters, sel, dir, done, onTap }: Props) {
 						const isSel = sel.row === r && sel.col === c;
 						const bg = isSel
 							? "bg-accent text-white"
-							: isDone(r, c)
-								? "bg-[#c9f5de]"
-								: inActive(r, c)
-									? "bg-[#ffe3f0]"
-									: "bg-panel";
+							: (doneStyle(r, c) ??
+								(inActive(r, c) ? "bg-[#ffe3f0]" : "bg-panel"));
 						return (
 							<button
 								key={key}

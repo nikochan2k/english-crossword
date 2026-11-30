@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Board } from "./Board";
 import { cellOf } from "./csv";
 import { Keyboard } from "./Keyboard";
-import type { Dir, Entry, Puzzle } from "./types";
+import type { Dir, Entry, Hint, Puzzle } from "./types";
 import { btnSmall, panel } from "./ui";
 
 type Props = {
@@ -18,6 +18,17 @@ type Pos = { row: number; col: number };
 const cells = (e: Entry): Pos[] =>
 	Array.from({ length: e.word.length }, (_, i) => cellOf(e, i));
 
+const canSpeak = typeof window !== "undefined" && "speechSynthesis" in window;
+
+/** 英単語を読み上げる。前の読み上げの後ろに並ぶ */
+const speak = (word: string) => {
+	if (!canSpeak) return;
+	const u = new SpeechSynthesisUtterance(word.toLowerCase());
+	u.lang = "en-US";
+	u.rate = 0.8;
+	speechSynthesis.speak(u);
+};
+
 export function Game({ puzzle, onClear, onQuit, onNext }: Props) {
 	const [letters, setLetters] = useState(() =>
 		puzzle.solution.map((line) => line.map(() => "")),
@@ -25,8 +36,14 @@ export function Game({ puzzle, onClear, onQuit, onNext }: Props) {
 	const first = puzzle.entries[0] as Entry;
 	const [sel, setSel] = useState<Pos>({ row: first.row, col: first.col });
 	const [dir, setDir] = useState<Dir>(first.dir);
-	/** 一度でも答えを見たらクリア扱いにしない */
+	/** 一度でも答えを見たか聞いたらクリア扱いにしない */
 	const [peeked, setPeeked] = useState(false);
+	/** 単語ごとに使ったヒント（答えは聞くより優先） */
+	const [hints, setHints] = useState<Map<Entry, Hint>>(() => new Map());
+	const addHint = (e: Entry, h: Hint) =>
+		setHints((prev) =>
+			prev.get(e) === "answer" ? prev : new Map(prev).set(e, h),
+		);
 
 	const entryAt = (p: Pos, d: Dir) =>
 		puzzle.entries.find(
@@ -46,6 +63,13 @@ export function Game({ puzzle, onClear, onQuit, onNext }: Props) {
 	);
 	const cleared = done.size === puzzle.entries.length;
 
+	// 新しく正解した単語を読み上げる（交差で2語同時に揃えば順に読む）
+	const prevDone = useRef(done);
+	useEffect(() => {
+		for (const e of done) if (!prevDone.current.has(e)) speak(e.word);
+		prevDone.current = done;
+	}, [done]);
+
 	// 親が毎回新しい関数を渡しても effect が再実行されないよう ref に逃がす
 	const onClearRef = useRef(onClear);
 	onClearRef.current = onClear;
@@ -54,10 +78,23 @@ export function Game({ puzzle, onClear, onQuit, onNext }: Props) {
 		if (cleared && !peeked) onClearRef.current(puzzle.id);
 	}, [cleared, peeked, puzzle.id]);
 
+	/** 選択中の単語を英語で読み上げる（答えを見たのと同じ扱い） */
+	const listen = () => {
+		if (!active || !canSpeak) return;
+		// 正解済みの単語を聞き直すのはヒント扱いにしない
+		if (!done.has(active)) {
+			addHint(active, "listen");
+			setPeeked(true);
+		}
+		speechSynthesis.cancel();
+		speak(active.word);
+	};
+
 	/** 選択中の単語だけ正解を入れる */
 	const reveal = () => {
 		if (!active) return;
 		setPeeked(true);
+		addHint(active, "answer");
 		const list = cells(active);
 		setLetters((prev) =>
 			prev.map((line, r) =>
@@ -81,6 +118,12 @@ export function Game({ puzzle, onClear, onQuit, onNext }: Props) {
 		if (!entryAt(p, dir)) setDir(dir === "A" ? "D" : "A");
 	};
 
+	/** 正解済みの単語に含まれるマス（交差マスも含む）は書き換え不可 */
+	const locked = (p: Pos) =>
+		[...done].some((e) =>
+			cells(e).some((c) => c.row === p.row && c.col === p.col),
+		);
+
 	const move = (step: 1 | -1) => {
 		if (!active) return;
 		const list = cells(active);
@@ -89,23 +132,36 @@ export function Game({ puzzle, onClear, onQuit, onNext }: Props) {
 		if (next) setSel(next);
 	};
 
-	const write = (ch: string) => {
-		if (cleared) return;
+	const write = (p: Pos, ch: string) => {
+		if (cleared || locked(p)) return;
 		setLetters((prev) =>
 			prev.map((line, r) =>
-				line.map((v, c) => (r === sel.row && c === sel.col ? ch : v)),
+				line.map((v, c) => (r === p.row && c === p.col ? ch : v)),
 			),
 		);
 	};
 
 	const onKey = (ch: string) => {
-		write(ch);
-		move(1);
+		if (!active) return;
+		const list = cells(active);
+		const i = list.findIndex((p) => p.row === sel.row && p.col === sel.col);
+		// 正解済みのマスに同じ文字を打ったら、なぞっただけとみなして進むのみ
+		const cur = list[i];
+		if (cur && locked(cur) && letters[cur.row]?.[cur.col] === ch) {
+			setSel(list[i + 1] ?? cur);
+			return;
+		}
+		// 違う文字なら正解済みのマスは飛ばして、次の書けるマスに入力する
+		const j = list.findIndex((p, k) => k >= i && !locked(p));
+		const target = list[j];
+		if (!target) return;
+		write(target, ch);
+		setSel(list[j + 1] ?? target);
 	};
 
 	const onBackspace = () => {
-		if (letters[sel.row]?.[sel.col]) {
-			write("");
+		if (letters[sel.row]?.[sel.col] && !locked(sel)) {
+			write(sel, "");
 		} else {
 			move(-1);
 		}
@@ -129,14 +185,24 @@ export function Game({ puzzle, onClear, onQuit, onNext }: Props) {
 				<span className="text-sm font-bold text-muted">
 					{done.size} / {puzzle.entries.length} 単語
 				</span>
-				<button
-					type="button"
-					className={btnSmall}
-					onClick={reveal}
-					disabled={cleared || !active || done.has(active)}
-				>
-					答えを見る
-				</button>
+				<div className="flex gap-1.5">
+					<button
+						type="button"
+						className={btnSmall}
+						onClick={listen}
+						disabled={!canSpeak || !active}
+					>
+						🔊 聞く
+					</button>
+					<button
+						type="button"
+						className={btnSmall}
+						onClick={reveal}
+						disabled={cleared || !active || done.has(active)}
+					>
+						👀 答え
+					</button>
+				</div>
 			</div>
 
 			<Board
@@ -145,6 +211,7 @@ export function Game({ puzzle, onClear, onQuit, onNext }: Props) {
 				sel={sel}
 				dir={dir}
 				done={done}
+				hints={hints}
 				onTap={tap}
 			/>
 
@@ -189,7 +256,7 @@ export function Game({ puzzle, onClear, onQuit, onNext }: Props) {
 						<>
 							<h2 className="mb-1 text-xl font-bold">ぜんぶ埋まった！</h2>
 							<p className="mb-2 text-sm text-muted">
-								答えを見たのでクリアにはならないよ
+								ヒントを使ったのでクリアにはならないよ
 							</p>
 						</>
 					) : (

@@ -1,5 +1,8 @@
 export type Dir = "A" | "D";
 
+/** 単語に使ったヒント */
+export type Hint = "listen" | "answer";
+
 export type Entry = {
 	/** 盤面上の番号（横・縦で開始マスが同じなら共通） */
 	no: number;
