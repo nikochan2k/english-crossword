@@ -1,0 +1,798 @@
+[
+	{
+		"word": "candid",
+		"clue": "率直な"
+	},
+	{
+		"word": "pallid",
+		"clue": "青白い"
+	},
+	{
+		"word": "sullen",
+		"clue": "不機嫌で黙りがちな"
+	},
+	{
+		"word": "frugal",
+		"clue": "倹約家の"
+	},
+	{
+		"word": "lucid",
+		"clue": "明晰な"
+	},
+	{
+		"word": "austere",
+		"clue": "質素で厳格な"
+	},
+	{
+		"word": "rancid",
+		"clue": "腐敗して酸っぱい"
+	},
+	{
+		"word": "pungent",
+		"clue": "鼻を刺す強い"
+	},
+	{
+		"word": "bland",
+		"clue": "味気ない"
+	},
+	{
+		"word": "savory",
+		"clue": "塩味の効いた"
+	},
+	{
+		"word": "acrid",
+		"clue": "刺激臭のある"
+	},
+	{
+		"word": "viscous",
+		"clue": "粘り気の強い"
+	},
+	{
+		"word": "brittle",
+		"clue": "もろい"
+	},
+	{
+		"word": "pliable",
+		"clue": "しなやかで曲げやすい"
+	},
+	{
+		"word": "buoyant",
+		"clue": "楽観的で活気ある"
+	},
+	{
+		"word": "placid",
+		"clue": "穏やかな"
+	},
+	{
+		"word": "hostile",
+		"clue": "敵対的な"
+	},
+	{
+		"word": "lethargy",
+		"clue": "無気力"
+	},
+	{
+		"word": "zealot",
+		"clue": "狂信者"
+	},
+	{
+		"word": "ascetic",
+		"clue": "禁欲主義者"
+	},
+	{
+		"word": "hedonist",
+		"clue": "快楽主義者"
+	},
+	{
+		"word": "pedant",
+		"clue": "細部にこだわる衒学者"
+	},
+	{
+		"word": "diatribe",
+		"clue": "痛烈な非難"
+	},
+	{
+		"word": "tirade",
+		"clue": "長い激しい非難"
+	},
+	{
+		"word": "rebuke",
+		"clue": "叱責"
+	},
+	{
+		"word": "enmity",
+		"clue": "敵意"
+	},
+	{
+		"word": "veneer",
+		"clue": "上辺の見せかけ"
+	},
+	{
+		"word": "facade",
+		"clue": "外観の見せかけ"
+	},
+	{
+		"word": "pretext",
+		"clue": "口実"
+	},
+	{
+		"word": "ruse",
+		"clue": "策略"
+	},
+	{
+		"word": "enigma",
+		"clue": "謎"
+	},
+	{
+		"word": "quandary",
+		"clue": "板挟み"
+	},
+	{
+		"word": "paradox",
+		"clue": "逆説"
+	},
+	{
+		"word": "anomaly",
+		"clue": "例外的な異常"
+	},
+	{
+		"word": "anecdote",
+		"clue": "逸話"
+	},
+	{
+		"word": "parable",
+		"clue": "教訓的な寓話"
+	},
+	{
+		"word": "eulogy",
+		"clue": "追悼の辞"
+	},
+	{
+		"word": "epitaph",
+		"clue": "墓碑銘"
+	},
+	{
+		"word": "laconic",
+		"clue": "口数の少ない"
+	},
+	{
+		"word": "verbose",
+		"clue": "冗長な"
+	},
+	{
+		"word": "eloquent",
+		"clue": "雄弁な"
+	},
+	{
+		"word": "cogent",
+		"clue": "説得力のある"
+	},
+	{
+		"word": "astute",
+		"clue": "抜け目のない"
+	},
+	{
+		"word": "nebulous",
+		"clue": "曖昧模糊とした"
+	},
+	{
+		"word": "abstruse",
+		"clue": "難解な"
+	},
+	{
+		"word": "cryptic",
+		"clue": "謎めいた"
+	},
+	{
+		"word": "lurid",
+		"clue": "扇情的で毒々しい"
+	},
+	{
+		"word": "squalid",
+		"clue": "不潔でみすぼらしい"
+	},
+	{
+		"word": "opulent",
+		"clue": "豪華で裕福な"
+	},
+	{
+		"word": "plinth",
+		"clue": "柱や像の台座"
+	},
+	{
+		"word": "gable",
+		"clue": "屋根の切妻部分"
+	},
+	{
+		"word": "parapet",
+		"clue": "屋上の胸壁"
+	},
+	{
+		"word": "sediment",
+		"clue": "液体中の沈殿物"
+	},
+	{
+		"word": "detritus",
+		"clue": "瓦礫や残骸"
+	},
+	{
+		"word": "piquant",
+		"clue": "舌を刺す風味の"
+	},
+	{
+		"word": "gourmand",
+		"clue": "大食で美食好きな人"
+	},
+	{
+		"word": "glutton",
+		"clue": "大食漢"
+	},
+	{
+		"word": "marinade",
+		"clue": "肉などの漬けダレ"
+	},
+	{
+		"word": "simmer",
+		"clue": "弱火でことこと煮る"
+	},
+	{
+		"word": "braise",
+		"clue": "蒸し煮にする"
+	},
+	{
+		"word": "feral",
+		"clue": "野生化した"
+	},
+	{
+		"word": "predator",
+		"clue": "捕食動物"
+	},
+	{
+		"word": "burrow",
+		"clue": "穴を掘って住む"
+	},
+	{
+		"word": "larva",
+		"clue": "昆虫の幼虫"
+	},
+	{
+		"word": "molt",
+		"clue": "脱皮する"
+	},
+	{
+		"word": "vocation",
+		"clue": "天職"
+	},
+	{
+		"word": "nepotism",
+		"clue": "身内びいき人事"
+	},
+	{
+		"word": "sinecure",
+		"clue": "名目だけの閑職"
+	},
+	{
+		"word": "mentor",
+		"clue": "指導者"
+	},
+	{
+		"word": "cadre",
+		"clue": "中核幹部"
+	},
+	{
+		"word": "timbre",
+		"clue": "音色"
+	},
+	{
+		"word": "cadence",
+		"clue": "旋律の終止"
+	},
+	{
+		"word": "requiem",
+		"clue": "鎮魂曲"
+	},
+	{
+		"word": "virtuoso",
+		"clue": "名演奏家"
+	},
+	{
+		"word": "libretto",
+		"clue": "歌劇の台本"
+	},
+	{
+		"word": "sojourn",
+		"clue": "一時的な滞在"
+	},
+	{
+		"word": "odyssey",
+		"clue": "長く冒険的な旅"
+	},
+	{
+		"word": "pilgrim",
+		"clue": "巡礼者"
+	},
+	{
+		"word": "isthmus",
+		"clue": "陸の狭い地峡"
+	},
+	{
+		"word": "oasis",
+		"clue": "砂漠の緑地"
+	},
+	{
+		"word": "abjure",
+		"clue": "誓って放棄する"
+	},
+	{
+		"word": "acumen",
+		"clue": "鋭い洞察力"
+	},
+	{
+		"word": "apathy",
+		"clue": "無関心"
+	},
+	{
+		"word": "arcane",
+		"clue": "秘密の、難解な"
+	},
+	{
+		"word": "ardor",
+		"clue": "熱情"
+	},
+	{
+		"word": "bombast",
+		"clue": "大げさな言葉"
+	},
+	{
+		"word": "candor",
+		"clue": "率直さ"
+	},
+	{
+		"word": "caustic",
+		"clue": "辛辣な"
+	},
+	{
+		"word": "coalesce",
+		"clue": "融合する"
+	},
+	{
+		"word": "covert",
+		"clue": "隠密の"
+	},
+	{
+		"word": "dogged",
+		"clue": "粘り強い"
+	},
+	{
+		"word": "dormant",
+		"clue": "休眠中の"
+	},
+	{
+		"word": "dulcet",
+		"clue": "耳に心地よい"
+	},
+	{
+		"word": "effigy",
+		"clue": "人形、肖像"
+	},
+	{
+		"word": "fervent",
+		"clue": "熱烈な"
+	},
+	{
+		"word": "fickle",
+		"clue": "気まぐれな"
+	},
+	{
+		"word": "gaudy",
+		"clue": "けばけばしい"
+	},
+	{
+		"word": "glib",
+		"clue": "口達者な"
+	},
+	{
+		"word": "hapless",
+		"clue": "不運な"
+	},
+	{
+		"word": "heresy",
+		"clue": "異端"
+	},
+	{
+		"word": "hubris",
+		"clue": "傲慢"
+	},
+	{
+		"word": "impetus",
+		"clue": "推進力"
+	},
+	{
+		"word": "inane",
+		"clue": "愚かな"
+	},
+	{
+		"word": "indolent",
+		"clue": "怠惰な"
+	},
+	{
+		"word": "insipid",
+		"clue": "味気ない"
+	},
+	{
+		"word": "intrepid",
+		"clue": "勇敢な"
+	},
+	{
+		"word": "jocular",
+		"clue": "冗談好きな"
+	},
+	{
+		"word": "lament",
+		"clue": "嘆く"
+	},
+	{
+		"word": "languid",
+		"clue": "物憂げな"
+	},
+	{
+		"word": "maudlin",
+		"clue": "感傷的な"
+	},
+	{
+		"word": "mollify",
+		"clue": "なだめる"
+	},
+	{
+		"word": "morose",
+		"clue": "陰うつな"
+	},
+	{
+		"word": "obdurate",
+		"clue": "頑固な"
+	},
+	{
+		"word": "penchant",
+		"clue": "嗜好"
+	},
+	{
+		"word": "pedantic",
+		"clue": "衒学的な"
+	},
+	{
+		"word": "perfidy",
+		"clue": "背信"
+	},
+	{
+		"word": "plaudit",
+		"clue": "称賛"
+	},
+	{
+		"word": "plethora",
+		"clue": "過多"
+	},
+	{
+		"word": "ponder",
+		"clue": "熟考する"
+	},
+	{
+		"word": "portend",
+		"clue": "前兆を示す"
+	},
+	{
+		"word": "prudent",
+		"clue": "慎重な"
+	},
+	{
+		"word": "quaint",
+		"clue": "風変わりで趣のある"
+	},
+	{
+		"word": "quixotic",
+		"clue": "非現実的な理想主義の"
+	},
+	{
+		"word": "rancor",
+		"clue": "恨み"
+	},
+	{
+		"word": "redolent",
+		"clue": "香りの、想起させる"
+	},
+	{
+		"word": "reticent",
+		"clue": "無口な"
+	},
+	{
+		"word": "rhetoric",
+		"clue": "修辞、雄弁術"
+	},
+	{
+		"word": "sagacity",
+		"clue": "賢明さ"
+	},
+	{
+		"word": "salient",
+		"clue": "顕著な"
+	},
+	{
+		"word": "sanguine",
+		"clue": "楽観的な"
+	},
+	{
+		"word": "sedulous",
+		"clue": "勤勉な"
+	},
+	{
+		"word": "servile",
+		"clue": "卑屈な"
+	},
+	{
+		"word": "shrewd",
+		"clue": "抜け目ない"
+	},
+	{
+		"word": "sordid",
+		"clue": "汚らわしい"
+	},
+	{
+		"word": "spurious",
+		"clue": "偽の"
+	},
+	{
+		"word": "stolid",
+		"clue": "無感動な"
+	},
+	{
+		"word": "strident",
+		"clue": "耳障りな"
+	},
+	{
+		"word": "stymie",
+		"clue": "妨げる"
+	},
+	{
+		"word": "surly",
+		"clue": "不機嫌な"
+	},
+	{
+		"word": "tacit",
+		"clue": "暗黙の"
+	},
+	{
+		"word": "tenuous",
+		"clue": "希薄な"
+	},
+	{
+		"word": "torpid",
+		"clue": "不活発な"
+	},
+	{
+		"word": "unctuous",
+		"clue": "慇懃な"
+	},
+	{
+		"word": "upbraid",
+		"clue": "叱責する"
+	},
+	{
+		"word": "vacuous",
+		"clue": "空虚な"
+	},
+	{
+		"word": "vapid",
+		"clue": "味気ない"
+	},
+	{
+		"word": "venal",
+		"clue": "金で動く"
+	},
+	{
+		"word": "veracity",
+		"clue": "真実性"
+	},
+	{
+		"word": "vex",
+		"clue": "悩ませる"
+	},
+	{
+		"word": "ardent",
+		"clue": "熱烈な"
+	},
+	{
+		"word": "sardonic",
+		"clue": "皮肉っぽい"
+	},
+	{
+		"word": "zealous",
+		"clue": "熱心すぎる"
+	},
+	{
+		"word": "wistful",
+		"clue": "物悲しげな"
+	},
+	{
+		"word": "tenacity",
+		"clue": "粘り強さ"
+	},
+	{
+		"word": "mundane",
+		"clue": "平凡でありふれた"
+	},
+	{
+		"word": "terse",
+		"clue": "簡潔すぎる"
+	},
+	{
+		"word": "taciturn",
+		"clue": "寡黙な"
+	},
+	{
+		"word": "replete",
+		"clue": "満ち満ちた"
+	},
+	{
+		"word": "sparse",
+		"clue": "まばらな"
+	},
+	{
+		"word": "dearth",
+		"clue": "不足、欠乏"
+	},
+	{
+		"word": "surfeit",
+		"clue": "過剰"
+	},
+	{
+		"word": "benign",
+		"clue": "害のない"
+	},
+	{
+		"word": "malign",
+		"clue": "悪意で中傷する"
+	},
+	{
+		"word": "rapport",
+		"clue": "信頼関係"
+	},
+	{
+		"word": "obtuse",
+		"clue": "鈍感な"
+	},
+	{
+		"word": "recant",
+		"clue": "前言を撤回する"
+	},
+	{
+		"word": "sporadic",
+		"clue": "散発的な"
+	},
+	{
+		"word": "wrath",
+		"clue": "激しい怒り"
+	},
+	{
+		"word": "zenith",
+		"clue": "頂点"
+	},
+	{
+		"word": "brusque",
+		"clue": "ぶっきらぼうな"
+	},
+	{
+		"word": "cajole",
+		"clue": "甘言でおだてる"
+	},
+	{
+		"word": "dogma",
+		"clue": "教義"
+	},
+	{
+		"word": "fervor",
+		"clue": "熱意"
+	},
+	{
+		"word": "jaded",
+		"clue": "飽きて疲れた"
+	},
+	{
+		"word": "languish",
+		"clue": "衰弱していく"
+	},
+	{
+		"word": "nascent",
+		"clue": "生まれたての"
+	},
+	{
+		"word": "panacea",
+		"clue": "万能薬"
+	},
+	{
+		"word": "rife",
+		"clue": "はびこる"
+	},
+	{
+		"word": "umbrage",
+		"clue": "不快感"
+	},
+	{
+		"word": "yearn",
+		"clue": "切望する"
+	},
+	{
+		"word": "gullible",
+		"clue": "だまされやすい"
+	},
+	{
+		"word": "ersatz",
+		"clue": "模造の"
+	},
+	{
+		"word": "fallacy",
+		"clue": "誤った推論"
+	},
+	{
+		"word": "jargon",
+		"clue": "専門用語"
+	},
+	{
+		"word": "moribund",
+		"clue": "死にかけの"
+	},
+	{
+		"word": "nuance",
+		"clue": "微妙な差異"
+	},
+	{
+		"word": "pensive",
+		"clue": "物思いにふける"
+	},
+	{
+		"word": "stoic",
+		"clue": "感情を表に出さない"
+	},
+	{
+		"word": "venerate",
+		"clue": "深く敬う"
+	},
+	{
+		"word": "jettison",
+		"clue": "投げ捨てる"
+	},
+	{
+		"word": "kitsch",
+		"clue": "俗悪な芸術"
+	},
+	{
+		"word": "mural",
+		"clue": "壁画"
+	},
+	{
+		"word": "tundra",
+		"clue": "凍土の荒れ地"
+	},
+	{
+		"word": "catalyst",
+		"clue": "触媒"
+	},
+	{
+		"word": "scarcity",
+		"clue": "希少性"
+	},
+	{
+		"word": "euphoria",
+		"clue": "陶酔"
+	},
+	{
+		"word": "remorse",
+		"clue": "後悔"
+	},
+	{
+		"word": "anguish",
+		"clue": "激しい苦悩"
+	},
+	{
+		"word": "solace",
+		"clue": "慰め"
+	}
+]

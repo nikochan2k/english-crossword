@@ -1,0 +1,858 @@
+[
+	{
+		"word": "economy",
+		"clue": "経済"
+	},
+	{
+		"word": "market",
+		"clue": "市場"
+	},
+	{
+		"word": "invest",
+		"clue": "投資する"
+	},
+	{
+		"word": "budget",
+		"clue": "予算"
+	},
+	{
+		"word": "profit",
+		"clue": "利益"
+	},
+	{
+		"word": "loss",
+		"clue": "損失"
+	},
+	{
+		"word": "tax",
+		"clue": "税金"
+	},
+	{
+		"word": "price",
+		"clue": "価格"
+	},
+	{
+		"word": "trade",
+		"clue": "貿易"
+	},
+	{
+		"word": "income",
+		"clue": "収入"
+	},
+	{
+		"word": "traffic",
+		"clue": "交通"
+	},
+	{
+		"word": "vehicle",
+		"clue": "乗り物"
+	},
+	{
+		"word": "station",
+		"clue": "駅"
+	},
+	{
+		"word": "route",
+		"clue": "道順"
+	},
+	{
+		"word": "engine",
+		"clue": "車を動かす発動機"
+	},
+	{
+		"word": "signal",
+		"clue": "信号"
+	},
+	{
+		"word": "bridge",
+		"clue": "橋"
+	},
+	{
+		"word": "harbor",
+		"clue": "港"
+	},
+	{
+		"word": "pilot",
+		"clue": "操縦士"
+	},
+	{
+		"word": "rider",
+		"clue": "乗客"
+	},
+	{
+		"word": "ticket",
+		"clue": "切符"
+	},
+	{
+		"word": "journey",
+		"clue": "旅行"
+	},
+	{
+		"word": "career",
+		"clue": "職業"
+	},
+	{
+		"word": "employ",
+		"clue": "雇う"
+	},
+	{
+		"word": "salary",
+		"clue": "給料"
+	},
+	{
+		"word": "manager",
+		"clue": "管理者"
+	},
+	{
+		"word": "office",
+		"clue": "事務所"
+	},
+	{
+		"word": "client",
+		"clue": "顧客"
+	},
+	{
+		"word": "partner",
+		"clue": "仕事仲間"
+	},
+	{
+		"word": "promote",
+		"clue": "昇進させる"
+	},
+	{
+		"word": "resign",
+		"clue": "辞職する"
+	},
+	{
+		"word": "training",
+		"clue": "訓練"
+	},
+	{
+		"word": "health",
+		"clue": "健康"
+	},
+	{
+		"word": "disease",
+		"clue": "病気"
+	},
+	{
+		"word": "symptom",
+		"clue": "症状"
+	},
+	{
+		"word": "medicine",
+		"clue": "薬"
+	},
+	{
+		"word": "injury",
+		"clue": "けが"
+	},
+	{
+		"word": "muscle",
+		"clue": "筋肉"
+	},
+	{
+		"word": "vitamin",
+		"clue": "体に必要な微量栄養素"
+	},
+	{
+		"word": "sleep",
+		"clue": "眠る"
+	},
+	{
+		"word": "exercise",
+		"clue": "運動"
+	},
+	{
+		"word": "recover",
+		"clue": "回復する"
+	},
+	{
+		"word": "dinner",
+		"clue": "夕食"
+	},
+	{
+		"word": "meal",
+		"clue": "食事"
+	},
+	{
+		"word": "sugar",
+		"clue": "砂糖"
+	},
+	{
+		"word": "butter",
+		"clue": "牛乳から作る黄色い油脂"
+	},
+	{
+		"word": "onion",
+		"clue": "たまねぎ"
+	},
+	{
+		"word": "cheese",
+		"clue": "牛乳を固めた発酵食品"
+	},
+	{
+		"word": "bitter",
+		"clue": "苦い"
+	},
+	{
+		"word": "sour",
+		"clue": "酸っぱい"
+	},
+	{
+		"word": "fresh",
+		"clue": "新鮮な"
+	},
+	{
+		"word": "cuisine",
+		"clue": "料理"
+	},
+	{
+		"word": "flavor",
+		"clue": "風味"
+	},
+	{
+		"word": "recipe",
+		"clue": "作り方"
+	},
+	{
+		"word": "create",
+		"clue": "創造する"
+	},
+	{
+		"word": "imagine",
+		"clue": "想像する"
+	},
+	{
+		"word": "curious",
+		"clue": "好奇心のある"
+	},
+	{
+		"word": "wisdom",
+		"clue": "知恵"
+	},
+	{
+		"word": "honest",
+		"clue": "正直な"
+	},
+	{
+		"word": "polite",
+		"clue": "礼儀正しい"
+	},
+	{
+		"word": "nervous",
+		"clue": "緊張した"
+	},
+	{
+		"word": "proud",
+		"clue": "誇らしい"
+	},
+	{
+		"word": "anxious",
+		"clue": "心配な"
+	},
+	{
+		"word": "generous",
+		"clue": "寛大な"
+	},
+	{
+		"word": "hobby",
+		"clue": "趣味"
+	},
+	{
+		"word": "festival",
+		"clue": "祭り"
+	},
+	{
+		"word": "culture",
+		"clue": "文化"
+	},
+	{
+		"word": "custom",
+		"clue": "慣習"
+	},
+	{
+		"word": "history",
+		"clue": "歴史"
+	},
+	{
+		"word": "ancient",
+		"clue": "古代の"
+	},
+	{
+		"word": "planet",
+		"clue": "惑星"
+	},
+	{
+		"word": "climate",
+		"clue": "気候"
+	},
+	{
+		"word": "weather",
+		"clue": "天気"
+	},
+	{
+		"word": "storm",
+		"clue": "嵐"
+	},
+	{
+		"word": "nature",
+		"clue": "自然"
+	},
+	{
+		"word": "forest",
+		"clue": "森"
+	},
+	{
+		"word": "ocean",
+		"clue": "海洋"
+	},
+	{
+		"word": "desert",
+		"clue": "砂漠"
+	},
+	{
+		"word": "volcano",
+		"clue": "火山"
+	},
+	{
+		"word": "energy",
+		"clue": "力、活力"
+	},
+	{
+		"word": "balance",
+		"clue": "釣り合い"
+	},
+	{
+		"word": "benefit",
+		"clue": "恩恵"
+	},
+	{
+		"word": "deliver",
+		"clue": "配達する"
+	},
+	{
+		"word": "request",
+		"clue": "要請する"
+	},
+	{
+		"word": "schedule",
+		"clue": "予定"
+	},
+	{
+		"word": "achieve",
+		"clue": "達成する"
+	},
+	{
+		"word": "contract",
+		"clue": "契約"
+	},
+	{
+		"word": "hygiene",
+		"clue": "衛生"
+	},
+	{
+		"word": "patient",
+		"clue": "患者"
+	},
+	{
+		"word": "stress",
+		"clue": "心身の緊張"
+	},
+	{
+		"word": "diet",
+		"clue": "食事療法"
+	},
+	{
+		"word": "empire",
+		"clue": "帝国"
+	},
+	{
+		"word": "region",
+		"clue": "地域"
+	},
+	{
+		"word": "colony",
+		"clue": "植民地"
+	},
+	{
+		"word": "monarch",
+		"clue": "君主"
+	},
+	{
+		"word": "revolt",
+		"clue": "反乱"
+	},
+	{
+		"word": "victory",
+		"clue": "勝利"
+	},
+	{
+		"word": "defeat",
+		"clue": "打ち負かす"
+	},
+	{
+		"word": "battle",
+		"clue": "戦闘"
+	},
+	{
+		"word": "soldier",
+		"clue": "兵士"
+	},
+	{
+		"word": "treaty",
+		"clue": "条約"
+	},
+	{
+		"word": "ruler",
+		"clue": "支配者"
+	},
+	{
+		"word": "painting",
+		"clue": "絵画"
+	},
+	{
+		"word": "statue",
+		"clue": "彫像"
+	},
+	{
+		"word": "musician",
+		"clue": "音楽家"
+	},
+	{
+		"word": "theater",
+		"clue": "劇場"
+	},
+	{
+		"word": "novel",
+		"clue": "小説"
+	},
+	{
+		"word": "poem",
+		"clue": "詩"
+	},
+	{
+		"word": "author",
+		"clue": "作家"
+	},
+	{
+		"word": "critic",
+		"clue": "批評家"
+	},
+	{
+		"word": "audience",
+		"clue": "観客"
+	},
+	{
+		"word": "stage",
+		"clue": "舞台"
+	},
+	{
+		"word": "costume",
+		"clue": "衣装"
+	},
+	{
+		"word": "fashion",
+		"clue": "流行"
+	},
+	{
+		"word": "luxury",
+		"clue": "贅沢"
+	},
+	{
+		"word": "discount",
+		"clue": "割引"
+	},
+	{
+		"word": "receipt",
+		"clue": "領収書"
+	},
+	{
+		"word": "refund",
+		"clue": "返金"
+	},
+	{
+		"word": "purchase",
+		"clue": "購入"
+	},
+	{
+		"word": "product",
+		"clue": "製品"
+	},
+	{
+		"word": "supply",
+		"clue": "供給"
+	},
+	{
+		"word": "demand",
+		"clue": "需要"
+	},
+	{
+		"word": "shelter",
+		"clue": "避難所"
+	},
+	{
+		"word": "hazard",
+		"clue": "危険"
+	},
+	{
+		"word": "rescue",
+		"clue": "救助"
+	},
+	{
+		"word": "thunder",
+		"clue": "雷鳴"
+	},
+	{
+		"word": "drought",
+		"clue": "干ばつ"
+	},
+	{
+		"word": "harvest",
+		"clue": "収穫"
+	},
+	{
+		"word": "canyon",
+		"clue": "峡谷"
+	},
+	{
+		"word": "glacier",
+		"clue": "氷河"
+	},
+	{
+		"word": "species",
+		"clue": "種"
+	},
+	{
+		"word": "habitat",
+		"clue": "生息地"
+	},
+	{
+		"word": "pollute",
+		"clue": "汚染する"
+	},
+	{
+		"word": "waste",
+		"clue": "廃棄物"
+	},
+	{
+		"word": "recycle",
+		"clue": "再利用する"
+	},
+	{
+		"word": "ritual",
+		"clue": "儀式"
+	},
+	{
+		"word": "ceremony",
+		"clue": "式典"
+	},
+	{
+		"word": "logic",
+		"clue": "論理"
+	},
+	{
+		"word": "theory",
+		"clue": "理論"
+	},
+	{
+		"word": "evidence",
+		"clue": "証拠"
+	},
+	{
+		"word": "observe",
+		"clue": "観察する"
+	},
+	{
+		"word": "estimate",
+		"clue": "見積もる"
+	},
+	{
+		"word": "ordinary",
+		"clue": "普通の"
+	},
+	{
+		"word": "attempt",
+		"clue": "試みる、挑戦する"
+	},
+	{
+		"word": "require",
+		"clue": "必要とする"
+	},
+	{
+		"word": "advance",
+		"clue": "前進、進歩"
+	},
+	{
+		"word": "afford",
+		"clue": "余裕がある、買える"
+	},
+	{
+		"word": "annual",
+		"clue": "毎年の、年一回の"
+	},
+	{
+		"word": "approve",
+		"clue": "承認する"
+	},
+	{
+		"word": "argue",
+		"clue": "議論する、主張する"
+	},
+	{
+		"word": "arrange",
+		"clue": "手配する、整える"
+	},
+	{
+		"word": "assist",
+		"clue": "手伝う、援助する"
+	},
+	{
+		"word": "attach",
+		"clue": "取り付ける、添付する"
+	},
+	{
+		"word": "avoid",
+		"clue": "避ける"
+	},
+	{
+		"word": "border",
+		"clue": "国境、境界"
+	},
+	{
+		"word": "burden",
+		"clue": "負担、重荷"
+	},
+	{
+		"word": "capture",
+		"clue": "捕らえる、捕獲する"
+	},
+	{
+		"word": "cargo",
+		"clue": "積み荷、貨物"
+	},
+	{
+		"word": "cautious",
+		"clue": "慎重な"
+	},
+	{
+		"word": "concept",
+		"clue": "概念、考え"
+	},
+	{
+		"word": "confirm",
+		"clue": "確認する"
+	},
+	{
+		"word": "consume",
+		"clue": "消費する"
+	},
+	{
+		"word": "contrast",
+		"clue": "対比、対照"
+	},
+	{
+		"word": "convey",
+		"clue": "伝える、運ぶ"
+	},
+	{
+		"word": "couple",
+		"clue": "二人組、一対"
+	},
+	{
+		"word": "delete",
+		"clue": "削除する"
+	},
+	{
+		"word": "descend",
+		"clue": "下りる、下降する"
+	},
+	{
+		"word": "devote",
+		"clue": "捧げる、充てる"
+	},
+	{
+		"word": "distant",
+		"clue": "遠くの、遠い"
+	},
+	{
+		"word": "domestic",
+		"clue": "国内の、家庭の"
+	},
+	{
+		"word": "dramatic",
+		"clue": "劇的な"
+	},
+	{
+		"word": "eject",
+		"clue": "追い出す、排出する"
+	},
+	{
+		"word": "elderly",
+		"clue": "年配の、高齢の"
+	},
+	{
+		"word": "embrace",
+		"clue": "抱きしめる、受け入れる"
+	},
+	{
+		"word": "emerge",
+		"clue": "現れる、浮かび上がる"
+	},
+	{
+		"word": "endure",
+		"clue": "耐える、我慢する"
+	},
+	{
+		"word": "enhance",
+		"clue": "高める、向上させる"
+	},
+	{
+		"word": "ethical",
+		"clue": "倫理的な"
+	},
+	{
+		"word": "exhibit",
+		"clue": "展示する、展示品"
+	},
+	{
+		"word": "expand",
+		"clue": "拡大する、広げる"
+	},
+	{
+		"word": "explore",
+		"clue": "探検する、調べる"
+	},
+	{
+		"word": "fabric",
+		"clue": "布地、織物"
+	},
+	{
+		"word": "faculty",
+		"clue": "能力、教員団"
+	},
+	{
+		"word": "fatigue",
+		"clue": "疲労"
+	},
+	{
+		"word": "feature",
+		"clue": "特徴、特色"
+	},
+	{
+		"word": "fierce",
+		"clue": "激しい、獰猛な"
+	},
+	{
+		"word": "flexible",
+		"clue": "柔軟な"
+	},
+	{
+		"word": "fluent",
+		"clue": "言葉がなめらかな"
+	},
+	{
+		"word": "foster",
+		"clue": "育てる、促進する"
+	},
+	{
+		"word": "fragile",
+		"clue": "壊れやすい、もろい"
+	},
+	{
+		"word": "gather",
+		"clue": "集める、集まる"
+	},
+	{
+		"word": "genuine",
+		"clue": "本物の、誠実な"
+	},
+	{
+		"word": "global",
+		"clue": "地球規模の、世界的な"
+	},
+	{
+		"word": "grasp",
+		"clue": "握る、理解する"
+	},
+	{
+		"word": "heritage",
+		"clue": "遺産、伝統"
+	},
+	{
+		"word": "hostile",
+		"clue": "敵対的な、敵意のある"
+	},
+	{
+		"word": "illusion",
+		"clue": "錯覚、幻想"
+	},
+	{
+		"word": "imitate",
+		"clue": "まねる、模倣する"
+	},
+	{
+		"word": "inherit",
+		"clue": "相続する、受け継ぐ"
+	},
+	{
+		"word": "insight",
+		"clue": "洞察、見識"
+	},
+	{
+		"word": "isolate",
+		"clue": "孤立させる、切り離す"
+	},
+	{
+		"word": "labor",
+		"clue": "労働、骨折り"
+	},
+	{
+		"word": "launch",
+		"clue": "打ち上げる、開始する"
+	},
+	{
+		"word": "liberal",
+		"clue": "寛大な、自由な"
+	},
+	{
+		"word": "mandate",
+		"clue": "権限、命令"
+	},
+	{
+		"word": "mature",
+		"clue": "成熟した、大人の"
+	},
+	{
+		"word": "mention",
+		"clue": "言及する、述べる"
+	},
+	{
+		"word": "migrate",
+		"clue": "移住する、移動する"
+	},
+	{
+		"word": "minimal",
+		"clue": "最小限の"
+	},
+	{
+		"word": "mineral",
+		"clue": "鉱物、無機物"
+	},
+	{
+		"word": "neglect",
+		"clue": "怠る、無視する"
+	},
+	{
+		"word": "nutrient",
+		"clue": "栄養素"
+	},
+	{
+		"word": "obstacle",
+		"clue": "障害、妨げ"
+	},
+	{
+		"word": "overcome",
+		"clue": "克服する、打ち勝つ"
+	}
+]

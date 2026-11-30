@@ -1,0 +1,678 @@
+[
+	{
+		"word": "debt",
+		"clue": "借金"
+	},
+	{
+		"word": "tariff",
+		"clue": "関税"
+	},
+	{
+		"word": "slump",
+		"clue": "不況"
+	},
+	{
+		"word": "profit",
+		"clue": "利益"
+	},
+	{
+		"word": "budget",
+		"clue": "予算"
+	},
+	{
+		"word": "import",
+		"clue": "輸入"
+	},
+	{
+		"word": "wage",
+		"clue": "賃金"
+	},
+	{
+		"word": "reform",
+		"clue": "改革"
+	},
+	{
+		"word": "freedom",
+		"clue": "自由"
+	},
+	{
+		"word": "justice",
+		"clue": "正義、司法"
+	},
+	{
+		"word": "heritage",
+		"clue": "遺産"
+	},
+	{
+		"word": "culture",
+		"clue": "文化"
+	},
+	{
+		"word": "novel",
+		"clue": "小説"
+	},
+	{
+		"word": "museum",
+		"clue": "博物館"
+	},
+	{
+		"word": "sculpt",
+		"clue": "彫刻する"
+	},
+	{
+		"word": "harmony",
+		"clue": "調和"
+	},
+	{
+		"word": "genre",
+		"clue": "作品の種類・分野"
+	},
+	{
+		"word": "hobby",
+		"clue": "趣味"
+	},
+	{
+		"word": "leisure",
+		"clue": "余暇"
+	},
+	{
+		"word": "pastime",
+		"clue": "娯楽"
+	},
+	{
+		"word": "vaccine",
+		"clue": "予防接種の薬"
+	},
+	{
+		"word": "symptom",
+		"clue": "症状"
+	},
+	{
+		"word": "fatigue",
+		"clue": "疲労"
+	},
+	{
+		"word": "insomnia",
+		"clue": "不眠症"
+	},
+	{
+		"word": "immunity",
+		"clue": "免疫"
+	},
+	{
+		"word": "nutrient",
+		"clue": "栄養素"
+	},
+	{
+		"word": "calorie",
+		"clue": "食べ物の熱量の単位"
+	},
+	{
+		"word": "protein",
+		"clue": "たんぱく質"
+	},
+	{
+		"word": "cuisine",
+		"clue": "料理"
+	},
+	{
+		"word": "flavor",
+		"clue": "風味"
+	},
+	{
+		"word": "aroma",
+		"clue": "香り"
+	},
+	{
+		"word": "texture",
+		"clue": "食感"
+	},
+	{
+		"word": "harvest",
+		"clue": "収穫"
+	},
+	{
+		"word": "fertile",
+		"clue": "肥沃な"
+	},
+	{
+		"word": "ecology",
+		"clue": "生態系"
+	},
+	{
+		"word": "habitat",
+		"clue": "生息地"
+	},
+	{
+		"word": "extinct",
+		"clue": "絶滅した"
+	},
+	{
+		"word": "wildlife",
+		"clue": "野生生物"
+	},
+	{
+		"word": "erosion",
+		"clue": "侵食"
+	},
+	{
+		"word": "glacier",
+		"clue": "氷河"
+	},
+	{
+		"word": "fossil",
+		"clue": "化石"
+	},
+	{
+		"word": "fuel",
+		"clue": "燃料"
+	},
+	{
+		"word": "hazard",
+		"clue": "危険"
+	},
+	{
+		"word": "disaster",
+		"clue": "災害"
+	},
+	{
+		"word": "evacuate",
+		"clue": "避難する"
+	},
+	{
+		"word": "tsunami",
+		"clue": "津波"
+	},
+	{
+		"word": "volcano",
+		"clue": "火山"
+	},
+	{
+		"word": "galaxy",
+		"clue": "銀河"
+	},
+	{
+		"word": "molecule",
+		"clue": "分子"
+	},
+	{
+		"word": "gravity",
+		"clue": "重力"
+	},
+	{
+		"word": "theory",
+		"clue": "理論"
+	},
+	{
+		"word": "analysis",
+		"clue": "分析"
+	},
+	{
+		"word": "survey",
+		"clue": "調査"
+	},
+	{
+		"word": "evidence",
+		"clue": "証拠"
+	},
+	{
+		"word": "scholar",
+		"clue": "学者"
+	},
+	{
+		"word": "thesis",
+		"clue": "論文"
+	},
+	{
+		"word": "syllabus",
+		"clue": "授業計画"
+	},
+	{
+		"word": "mentor",
+		"clue": "指導者"
+	},
+	{
+		"word": "ambition",
+		"clue": "野心"
+	},
+	{
+		"word": "dilemma",
+		"clue": "板ばさみ"
+	},
+	{
+		"word": "conflict",
+		"clue": "対立"
+	},
+	{
+		"word": "sanction",
+		"clue": "制裁"
+	},
+	{
+		"word": "treaty",
+		"clue": "条約"
+	},
+	{
+		"word": "diplomat",
+		"clue": "外交官"
+	},
+	{
+		"word": "refugee",
+		"clue": "難民"
+	},
+	{
+		"word": "asylum",
+		"clue": "亡命"
+	},
+	{
+		"word": "election",
+		"clue": "選挙"
+	},
+	{
+		"word": "pledge",
+		"clue": "誓約"
+	},
+	{
+		"word": "scandal",
+		"clue": "醜聞"
+	},
+	{
+		"word": "bribe",
+		"clue": "賄賂"
+	},
+	{
+		"word": "verdict",
+		"clue": "評決"
+	},
+	{
+		"word": "penalty",
+		"clue": "刑罰"
+	},
+	{
+		"word": "witness",
+		"clue": "目撃者"
+	},
+	{
+		"word": "privacy",
+		"clue": "私生活"
+	},
+	{
+		"word": "pollute",
+		"clue": "汚染する"
+	},
+	{
+		"word": "climate",
+		"clue": "気候"
+	},
+	{
+		"word": "drought",
+		"clue": "干ばつ"
+	},
+	{
+		"word": "famine",
+		"clue": "飢饉"
+	},
+	{
+		"word": "poverty",
+		"clue": "貧困"
+	},
+	{
+		"word": "emission",
+		"clue": "排出"
+	},
+	{
+		"word": "subsidy",
+		"clue": "政府補助金"
+	},
+	{
+		"word": "deficit",
+		"clue": "財政赤字"
+	},
+	{
+		"word": "surplus",
+		"clue": "黒字"
+	},
+	{
+		"word": "merger",
+		"clue": "企業合併"
+	},
+	{
+		"word": "bankrupt",
+		"clue": "破産した"
+	},
+	{
+		"word": "invest",
+		"clue": "投資する"
+	},
+	{
+		"word": "pension",
+		"clue": "年金"
+	},
+	{
+		"word": "export",
+		"clue": "輸出"
+	},
+	{
+		"word": "trade",
+		"clue": "貿易"
+	},
+	{
+		"word": "market",
+		"clue": "市場"
+	},
+	{
+		"word": "stock",
+		"clue": "株式"
+	},
+	{
+		"word": "bond",
+		"clue": "債券"
+	},
+	{
+		"word": "loan",
+		"clue": "融資"
+	},
+	{
+		"word": "smog",
+		"clue": "大気汚染の霧"
+	},
+	{
+		"word": "virus",
+		"clue": "病気を起こす微小な病原体"
+	},
+	{
+		"word": "genome",
+		"clue": "生物の全遺伝情報"
+	},
+	{
+		"word": "neuron",
+		"clue": "神経細胞"
+	},
+	{
+		"word": "enzyme",
+		"clue": "酵素"
+	},
+	{
+		"word": "particle",
+		"clue": "粒子"
+	},
+	{
+		"word": "quantum",
+		"clue": "量子"
+	},
+	{
+		"word": "species",
+		"clue": "生物の種"
+	},
+	{
+		"word": "migrate",
+		"clue": "移住する"
+	},
+	{
+		"word": "census",
+		"clue": "国勢調査"
+	},
+	{
+		"word": "ballot",
+		"clue": "投票用紙"
+	},
+	{
+		"word": "senate",
+		"clue": "上院"
+	},
+	{
+		"word": "embassy",
+		"clue": "大使館"
+	},
+	{
+		"word": "ally",
+		"clue": "同盟国"
+	},
+	{
+		"word": "rumor",
+		"clue": "うわさ"
+	},
+	{
+		"word": "censor",
+		"clue": "検閲する"
+	},
+	{
+		"word": "felony",
+		"clue": "重罪"
+	},
+	{
+		"word": "fraud",
+		"clue": "詐欺"
+	},
+	{
+		"word": "ethics",
+		"clue": "倫理"
+	},
+	{
+		"word": "sincere",
+		"clue": "誠実な"
+	},
+	{
+		"word": "hostile",
+		"clue": "敵対的な"
+	},
+	{
+		"word": "fragile",
+		"clue": "壊れやすい"
+	},
+	{
+		"word": "obscure",
+		"clue": "不明瞭な"
+	},
+	{
+		"word": "vivid",
+		"clue": "鮮明な"
+	},
+	{
+		"word": "tedious",
+		"clue": "退屈な"
+	},
+	{
+		"word": "eloquent",
+		"clue": "雄弁な"
+	},
+	{
+		"word": "candid",
+		"clue": "率直な"
+	},
+	{
+		"word": "arrogant",
+		"clue": "傲慢な"
+	},
+	{
+		"word": "hesitant",
+		"clue": "ためらいがちな"
+	},
+	{
+		"word": "anxious",
+		"clue": "不安な"
+	},
+	{
+		"word": "dispute",
+		"clue": "論争"
+	},
+	{
+		"word": "ritual",
+		"clue": "儀式"
+	},
+	{
+		"word": "literacy",
+		"clue": "読み書き能力"
+	},
+	{
+		"word": "lecture",
+		"clue": "講義"
+	},
+	{
+		"word": "oath",
+		"clue": "誓い"
+	},
+	{
+		"word": "vessel",
+		"clue": "船舶"
+	},
+	{
+		"word": "harbor",
+		"clue": "港"
+	},
+	{
+		"word": "cargo",
+		"clue": "積荷"
+	},
+	{
+		"word": "surge",
+		"clue": "急増"
+	},
+	{
+		"word": "curb",
+		"clue": "抑制する"
+	},
+	{
+		"word": "thrive",
+		"clue": "繁栄する"
+	},
+	{
+		"word": "bias",
+		"clue": "偏り"
+	},
+	{
+		"word": "testify",
+		"clue": "証言する"
+	},
+	{
+		"word": "humble",
+		"clue": "謙虚な"
+	},
+	{
+		"word": "hesitate",
+		"clue": "ためらう"
+	},
+	{
+		"word": "diligent",
+		"clue": "勤勉な"
+	},
+	{
+		"word": "meager",
+		"clue": "乏しい"
+	},
+	{
+		"word": "abundant",
+		"clue": "豊富な"
+	},
+	{
+		"word": "durable",
+		"clue": "耐久性のある"
+	},
+	{
+		"word": "erode",
+		"clue": "侵食する"
+	},
+	{
+		"word": "flood",
+		"clue": "洪水"
+	},
+	{
+		"word": "microbe",
+		"clue": "微生物"
+	},
+	{
+		"word": "asteroid",
+		"clue": "小惑星"
+	},
+	{
+		"word": "encrypt",
+		"clue": "暗号化する"
+	},
+	{
+		"word": "passport",
+		"clue": "旅券"
+	},
+	{
+		"word": "majority",
+		"clue": "過半数"
+	},
+	{
+		"word": "minority",
+		"clue": "少数派"
+	},
+	{
+		"word": "tyranny",
+		"clue": "専制政治"
+	},
+	{
+		"word": "revenue",
+		"clue": "歳入"
+	},
+	{
+		"word": "retire",
+		"clue": "退職する"
+	},
+	{
+		"word": "frugal",
+		"clue": "質素な"
+	},
+	{
+		"word": "lavish",
+		"clue": "豪華な"
+	},
+	{
+		"word": "monopoly",
+		"clue": "独占"
+	},
+	{
+		"word": "lenient",
+		"clue": "寛大な"
+	},
+	{
+		"word": "tranquil",
+		"clue": "穏やかな"
+	},
+	{
+		"word": "sympathy",
+		"clue": "同情"
+	},
+	{
+		"word": "apathy",
+		"clue": "無関心"
+	},
+	{
+		"word": "verbose",
+		"clue": "冗長な"
+	},
+	{
+		"word": "concise",
+		"clue": "簡潔な"
+	},
+	{
+		"word": "delicacy",
+		"clue": "珍味"
+	},
+	{
+		"word": "appetite",
+		"clue": "食欲"
+	},
+	{
+		"word": "obesity",
+		"clue": "肥満"
+	},
+	{
+		"word": "sterile",
+		"clue": "無菌の"
+	},
+	{
+		"word": "surgeon",
+		"clue": "外科医"
+	},
+	{
+		"word": "relapse",
+		"clue": "再発"
+	},
+	{
+		"word": "remedy",
+		"clue": "治療法"
+	}
+]

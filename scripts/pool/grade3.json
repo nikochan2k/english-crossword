@@ -1,0 +1,690 @@
+[
+	{
+		"word": "health",
+		"clue": "体と心の良い状態"
+	},
+	{
+		"word": "doctor",
+		"clue": "病気を診る医師"
+	},
+	{
+		"word": "hospital",
+		"clue": "病人を治療する施設"
+	},
+	{
+		"word": "medicine",
+		"clue": "病気を治す薬"
+	},
+	{
+		"word": "nurse",
+		"clue": "患者を看護する人"
+	},
+	{
+		"word": "music",
+		"clue": "音で表現する芸術"
+	},
+	{
+		"word": "piano",
+		"clue": "鍵盤のある楽器"
+	},
+	{
+		"word": "guitar",
+		"clue": "弦をはじく楽器"
+	},
+	{
+		"word": "concert",
+		"clue": "音楽の公演会"
+	},
+	{
+		"word": "singer",
+		"clue": "歌を歌う人"
+	},
+	{
+		"word": "happy",
+		"clue": "うれしい気持ち"
+	},
+	{
+		"word": "angry",
+		"clue": "腹を立てている"
+	},
+	{
+		"word": "sad",
+		"clue": "悲しみを感じる"
+	},
+	{
+		"word": "afraid",
+		"clue": "こわいと感じる"
+	},
+	{
+		"word": "worry",
+		"clue": "心配で不安になる"
+	},
+	{
+		"word": "lesson",
+		"clue": "教えを受ける時間"
+	},
+	{
+		"word": "school",
+		"clue": "子どもが学ぶ場所"
+	},
+	{
+		"word": "teacher",
+		"clue": "授業を教える人"
+	},
+	{
+		"word": "student",
+		"clue": "学校で学ぶ人"
+	},
+	{
+		"word": "subject",
+		"clue": "学校の教科"
+	},
+	{
+		"word": "exam",
+		"clue": "学力を測るテスト"
+	},
+	{
+		"word": "answer",
+		"clue": "問いへの返事"
+	},
+	{
+		"word": "question",
+		"clue": "答えを求める文"
+	},
+	{
+		"word": "novel",
+		"clue": "長い物語の本"
+	},
+	{
+		"word": "library",
+		"clue": "本を借りられる場所"
+	},
+	{
+		"word": "bread",
+		"clue": "小麦を焼いた食品"
+	},
+	{
+		"word": "cheese",
+		"clue": "牛乳から作る食品"
+	},
+	{
+		"word": "orange",
+		"clue": "橙色の柑橘類"
+	},
+	{
+		"word": "banana",
+		"clue": "黄色くて細長い果物"
+	},
+	{
+		"word": "sugar",
+		"clue": "甘味料の一つ"
+	},
+	{
+		"word": "weather",
+		"clue": "晴れや雨などの空模様"
+	},
+	{
+		"word": "winter",
+		"clue": "一年で最も寒い季節"
+	},
+	{
+		"word": "summer",
+		"clue": "一年で最も暑い季節"
+	},
+	{
+		"word": "forest",
+		"clue": "木が多く茂る場所"
+	},
+	{
+		"word": "river",
+		"clue": "地上を流れる水の道"
+	},
+	{
+		"word": "ocean",
+		"clue": "広く大きな海"
+	},
+	{
+		"word": "mountain",
+		"clue": "高くそびえる大地"
+	},
+	{
+		"word": "island",
+		"clue": "海に囲まれた陸地"
+	},
+	{
+		"word": "garden",
+		"clue": "草花を植えた庭"
+	},
+	{
+		"word": "window",
+		"clue": "壁にある開口部"
+	},
+	{
+		"word": "kitchen",
+		"clue": "料理をする場所"
+	},
+	{
+		"word": "blanket",
+		"clue": "寒いとき体を包む布"
+	},
+	{
+		"word": "pillow",
+		"clue": "頭をのせて寝る物"
+	},
+	{
+		"word": "mirror",
+		"clue": "姿を映す道具"
+	},
+	{
+		"word": "camera",
+		"clue": "写真を撮る機械"
+	},
+	{
+		"word": "phone",
+		"clue": "通話する機械"
+	},
+	{
+		"word": "message",
+		"clue": "言葉を送る文"
+	},
+	{
+		"word": "letter",
+		"clue": "郵便で送る文章"
+	},
+	{
+		"word": "mother",
+		"clue": "自分を生んだ女性"
+	},
+	{
+		"word": "father",
+		"clue": "男性の親"
+	},
+	{
+		"word": "brother",
+		"clue": "同じ親の息子"
+	},
+	{
+		"word": "sister",
+		"clue": "同じ親の娘"
+	},
+	{
+		"word": "friend",
+		"clue": "親しい仲間"
+	},
+	{
+		"word": "family",
+		"clue": "一緒に暮らす身内"
+	},
+	{
+		"word": "people",
+		"clue": "多くの人"
+	},
+	{
+		"word": "wonder",
+		"clue": "不思議に思う"
+	},
+	{
+		"word": "believe",
+		"clue": "本当だと思う"
+	},
+	{
+		"word": "forget",
+		"clue": "思い出せなくなる"
+	},
+	{
+		"word": "remember",
+		"clue": "記憶にとどめる"
+	},
+	{
+		"word": "pencil",
+		"clue": "黒い芯で書く道具"
+	},
+	{
+		"word": "scissors",
+		"clue": "紙を切る道具"
+	},
+	{
+		"word": "bottle",
+		"clue": "水を入れる容器"
+	},
+	{
+		"word": "basket",
+		"clue": "物を入れる編んだ容器"
+	},
+	{
+		"word": "cookie",
+		"clue": "甘い焼き菓子"
+	},
+	{
+		"word": "candle",
+		"clue": "火をともす棒"
+	},
+	{
+		"word": "stone",
+		"clue": "硬くて小さい鉱物"
+	},
+	{
+		"word": "silver",
+		"clue": "光る白っぽい金属"
+	},
+	{
+		"word": "golden",
+		"clue": "金の色をした"
+	},
+	{
+		"word": "nervous",
+		"clue": "緊張して落ち着かない"
+	},
+	{
+		"word": "gentle",
+		"clue": "おだやかで優しい"
+	},
+	{
+		"word": "polite",
+		"clue": "礼儀をわきまえた"
+	},
+	{
+		"word": "honest",
+		"clue": "うそをつかない"
+	},
+	{
+		"word": "silent",
+		"clue": "声や音がない"
+	},
+	{
+		"word": "speech",
+		"clue": "人前で話すこと"
+	},
+	{
+		"word": "bridge",
+		"clue": "川や谷を渡る設備"
+	},
+	{
+		"word": "tunnel",
+		"clue": "山の中を通る道"
+	},
+	{
+		"word": "engine",
+		"clue": "動力を生む機械"
+	},
+	{
+		"word": "wallet",
+		"clue": "お金を入れて持つ物"
+	},
+	{
+		"word": "tomato",
+		"clue": "赤くて丸い野菜"
+	},
+	{
+		"word": "pet",
+		"clue": "家で飼う動物"
+	},
+	{
+		"word": "illness",
+		"clue": "病気"
+	},
+	{
+		"word": "fever",
+		"clue": "発熱"
+	},
+	{
+		"word": "history",
+		"clue": "歴史"
+	},
+	{
+		"word": "culture",
+		"clue": "文化"
+	},
+	{
+		"word": "country",
+		"clue": "国"
+	},
+	{
+		"word": "nation",
+		"clue": "国家"
+	},
+	{
+		"word": "war",
+		"clue": "戦争"
+	},
+	{
+		"word": "peace",
+		"clue": "平和"
+	},
+	{
+		"word": "king",
+		"clue": "王"
+	},
+	{
+		"word": "queen",
+		"clue": "女王"
+	},
+	{
+		"word": "castle",
+		"clue": "城"
+	},
+	{
+		"word": "village",
+		"clue": "村"
+	},
+	{
+		"word": "market",
+		"clue": "市場"
+	},
+	{
+		"word": "shop",
+		"clue": "店"
+	},
+	{
+		"word": "money",
+		"clue": "お金"
+	},
+	{
+		"word": "price",
+		"clue": "値段"
+	},
+	{
+		"word": "cheap",
+		"clue": "安い"
+	},
+	{
+		"word": "costly",
+		"clue": "高価な"
+	},
+	{
+		"word": "butter",
+		"clue": "牛乳から作る黄色い油脂"
+	},
+	{
+		"word": "rice",
+		"clue": "米"
+	},
+	{
+		"word": "grape",
+		"clue": "ブドウ"
+	},
+	{
+		"word": "desert",
+		"clue": "砂漠"
+	},
+	{
+		"word": "rainy",
+		"clue": "雨降りの"
+	},
+	{
+		"word": "spring",
+		"clue": "春"
+	},
+	{
+		"word": "autumn",
+		"clue": "秋"
+	},
+	{
+		"word": "sunny",
+		"clue": "晴れの"
+	},
+	{
+		"word": "eraser",
+		"clue": "消しゴム"
+	},
+	{
+		"word": "paper",
+		"clue": "紙"
+	},
+	{
+		"word": "museum",
+		"clue": "博物館"
+	},
+	{
+		"word": "hobby",
+		"clue": "趣味"
+	},
+	{
+		"word": "picture",
+		"clue": "絵や写真"
+	},
+	{
+		"word": "ticket",
+		"clue": "切符"
+	},
+	{
+		"word": "flight",
+		"clue": "空の移動"
+	},
+	{
+		"word": "train",
+		"clue": "電車"
+	},
+	{
+		"word": "bicycle",
+		"clue": "自転車"
+	},
+	{
+		"word": "robot",
+		"clue": "人の代わりに動く機械"
+	},
+	{
+		"word": "planet",
+		"clue": "惑星"
+	},
+	{
+		"word": "moon",
+		"clue": "月"
+	},
+	{
+		"word": "comet",
+		"clue": "彗星"
+	},
+	{
+		"word": "flower",
+		"clue": "花"
+	},
+	{
+		"word": "leaf",
+		"clue": "葉"
+	},
+	{
+		"word": "animal",
+		"clue": "動物"
+	},
+	{
+		"word": "rabbit",
+		"clue": "ウサギ"
+	},
+	{
+		"word": "whale",
+		"clue": "クジラ"
+	},
+	{
+		"word": "apple",
+		"clue": "りんご"
+	},
+	{
+		"word": "honey",
+		"clue": "はちみつ"
+	},
+	{
+		"word": "hungry",
+		"clue": "空腹の"
+	},
+	{
+		"word": "tired",
+		"clue": "疲れた"
+	},
+	{
+		"word": "future",
+		"clue": "未来"
+	},
+	{
+		"word": "memory",
+		"clue": "記憶"
+	},
+	{
+		"word": "cloud",
+		"clue": "雲"
+	},
+	{
+		"word": "monkey",
+		"clue": "サル"
+	},
+	{
+		"word": "umbrella",
+		"clue": "傘"
+	},
+	{
+		"word": "station",
+		"clue": "駅"
+	},
+	{
+		"word": "shallow",
+		"clue": "浅い"
+	},
+	{
+		"word": "strong",
+		"clue": "強い"
+	},
+	{
+		"word": "scared",
+		"clue": "怖がった"
+	},
+	{
+		"word": "dinner",
+		"clue": "夕食"
+	},
+	{
+		"word": "lunch",
+		"clue": "昼食"
+	},
+	{
+		"word": "coffee",
+		"clue": "焙煎した豆で入れる黒い飲み物"
+	},
+	{
+		"word": "candy",
+		"clue": "飴"
+	},
+	{
+		"word": "coupon",
+		"clue": "割引券"
+	},
+	{
+		"word": "discount",
+		"clue": "割引"
+	},
+	{
+		"word": "receipt",
+		"clue": "領収書"
+	},
+	{
+		"word": "sale",
+		"clue": "特売"
+	},
+	{
+		"word": "return",
+		"clue": "返品する"
+	},
+	{
+		"word": "office",
+		"clue": "会社"
+	},
+	{
+		"word": "manager",
+		"clue": "管理者"
+	},
+	{
+		"word": "meeting",
+		"clue": "会議"
+	},
+	{
+		"word": "salary",
+		"clue": "給料"
+	},
+	{
+		"word": "career",
+		"clue": "経歴"
+	},
+	{
+		"word": "soccer",
+		"clue": "足でボールを蹴る球技"
+	},
+	{
+		"word": "tennis",
+		"clue": "ラケットで打ち合う球技"
+	},
+	{
+		"word": "camping",
+		"clue": "野外でテントに泊まること"
+	},
+	{
+		"word": "fishing",
+		"clue": "釣り"
+	},
+	{
+		"word": "movie",
+		"clue": "映画"
+	},
+	{
+		"word": "drama",
+		"clue": "劇"
+	},
+	{
+		"word": "puzzle",
+		"clue": "なぞ、難問"
+	},
+	{
+		"word": "picnic",
+		"clue": "野外で弁当を食べる遊び"
+	},
+	{
+		"word": "volcano",
+		"clue": "火山"
+	},
+	{
+		"word": "thunder",
+		"clue": "雷"
+	},
+	{
+		"word": "dessert",
+		"clue": "食後の甘いもの"
+	},
+	{
+		"word": "snowy",
+		"clue": "雪の"
+	},
+	{
+		"word": "tiger",
+		"clue": "トラ"
+	},
+	{
+		"word": "lion",
+		"clue": "百獣の王"
+	},
+	{
+		"word": "turtle",
+		"clue": "カメ"
+	},
+	{
+		"word": "dolphin",
+		"clue": "イルカ"
+	},
+	{
+		"word": "penguin",
+		"clue": "飛べない南極の鳥"
+	},
+	{
+		"word": "elephant",
+		"clue": "象"
+	},
+	{
+		"word": "chicken",
+		"clue": "鶏肉"
+	},
+	{
+		"word": "carrot",
+		"clue": "にんじん"
+	},
+	{
+		"word": "onion",
+		"clue": "たまねぎ"
+	}
+]

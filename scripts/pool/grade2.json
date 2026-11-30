@@ -1,0 +1,710 @@
+[
+	{
+		"word": "anxious",
+		"clue": "心配で落ち着かない"
+	},
+	{
+		"word": "furious",
+		"clue": "激しく怒る"
+	},
+	{
+		"word": "jealous",
+		"clue": "ねたむ、うらやましい"
+	},
+	{
+		"word": "curious",
+		"clue": "知りたがる、好奇心"
+	},
+	{
+		"word": "lonely",
+		"clue": "ひとりぼっちで寂しい"
+	},
+	{
+		"word": "nervous",
+		"clue": "緊張している"
+	},
+	{
+		"word": "grateful",
+		"clue": "感謝している"
+	},
+	{
+		"word": "ashamed",
+		"clue": "恥ずかしく思う"
+	},
+	{
+		"word": "relieved",
+		"clue": "ほっとした"
+	},
+	{
+		"word": "thrilled",
+		"clue": "わくわくした"
+	},
+	{
+		"word": "bored",
+		"clue": "退屈している"
+	},
+	{
+		"word": "sympathy",
+		"clue": "同情、思いやり"
+	},
+	{
+		"word": "storm",
+		"clue": "暴風雨"
+	},
+	{
+		"word": "drought",
+		"clue": "日照り、干ばつ"
+	},
+	{
+		"word": "humid",
+		"clue": "湿気の多い"
+	},
+	{
+		"word": "thunder",
+		"clue": "雷鳴"
+	},
+	{
+		"word": "breeze",
+		"clue": "そよ風"
+	},
+	{
+		"word": "frost",
+		"clue": "霜"
+	},
+	{
+		"word": "typhoon",
+		"clue": "台風"
+	},
+	{
+		"word": "flood",
+		"clue": "洪水"
+	},
+	{
+		"word": "blizzard",
+		"clue": "吹雪"
+	},
+	{
+		"word": "lecture",
+		"clue": "講義"
+	},
+	{
+		"word": "semester",
+		"clue": "学期"
+	},
+	{
+		"word": "tuition",
+		"clue": "授業料"
+	},
+	{
+		"word": "campus",
+		"clue": "大学の構内"
+	},
+	{
+		"word": "essay",
+		"clue": "小論文、随筆"
+	},
+	{
+		"word": "scholar",
+		"clue": "学者"
+	},
+	{
+		"word": "textbook",
+		"clue": "教科書"
+	},
+	{
+		"word": "graduate",
+		"clue": "卒業する"
+	},
+	{
+		"word": "forest",
+		"clue": "森林"
+	},
+	{
+		"word": "glacier",
+		"clue": "氷河"
+	},
+	{
+		"word": "volcano",
+		"clue": "火山"
+	},
+	{
+		"word": "canyon",
+		"clue": "峡谷"
+	},
+	{
+		"word": "meadow",
+		"clue": "草原"
+	},
+	{
+		"word": "pollen",
+		"clue": "花粉"
+	},
+	{
+		"word": "wetland",
+		"clue": "湿地"
+	},
+	{
+		"word": "desert",
+		"clue": "砂漠"
+	},
+	{
+		"word": "species",
+		"clue": "生物の種"
+	},
+	{
+		"word": "toxic",
+		"clue": "有毒な"
+	},
+	{
+		"word": "recycle",
+		"clue": "再利用する"
+	},
+	{
+		"word": "emission",
+		"clue": "排出、排ガス"
+	},
+	{
+		"word": "carbon",
+		"clue": "炭素"
+	},
+	{
+		"word": "fossil",
+		"clue": "化石、化石燃料"
+	},
+	{
+		"word": "landfill",
+		"clue": "埋め立て地"
+	},
+	{
+		"word": "habitat",
+		"clue": "生息地"
+	},
+	{
+		"word": "ecology",
+		"clue": "生態系、生態学"
+	},
+	{
+		"word": "erosion",
+		"clue": "浸食"
+	},
+	{
+		"word": "extinct",
+		"clue": "絶滅した"
+	},
+	{
+		"word": "conserve",
+		"clue": "保全する"
+	},
+	{
+		"word": "climate",
+		"clue": "気候"
+	},
+	{
+		"word": "software",
+		"clue": "プログラム類"
+	},
+	{
+		"word": "hardware",
+		"clue": "コンピュータの機械部分"
+	},
+	{
+		"word": "network",
+		"clue": "通信網"
+	},
+	{
+		"word": "robot",
+		"clue": "自動で動く機械"
+	},
+	{
+		"word": "sensor",
+		"clue": "感知装置"
+	},
+	{
+		"word": "battery",
+		"clue": "電池"
+	},
+	{
+		"word": "charger",
+		"clue": "充電器"
+	},
+	{
+		"word": "database",
+		"clue": "データ保管庫"
+	},
+	{
+		"word": "internet",
+		"clue": "世界規模の通信網"
+	},
+	{
+		"word": "wireless",
+		"clue": "無線の"
+	},
+	{
+		"word": "digital",
+		"clue": "数値で情報を表す"
+	},
+	{
+		"word": "encrypt",
+		"clue": "暗号化する"
+	},
+	{
+		"word": "gadget",
+		"clue": "小型の便利な機器"
+	},
+	{
+		"word": "engine",
+		"clue": "動力を生む機関"
+	},
+	{
+		"word": "election",
+		"clue": "選挙"
+	},
+	{
+		"word": "census",
+		"clue": "国勢調査"
+	},
+	{
+		"word": "customs",
+		"clue": "慣習、税関"
+	},
+	{
+		"word": "economy",
+		"clue": "経済"
+	},
+	{
+		"word": "welfare",
+		"clue": "福祉"
+	},
+	{
+		"word": "poverty",
+		"clue": "貧困"
+	},
+	{
+		"word": "citizen",
+		"clue": "市民"
+	},
+	{
+		"word": "crime",
+		"clue": "犯罪"
+	},
+	{
+		"word": "refugee",
+		"clue": "難民"
+	},
+	{
+		"word": "budget",
+		"clue": "予算"
+	},
+	{
+		"word": "policy",
+		"clue": "政策"
+	},
+	{
+		"word": "export",
+		"clue": "輸出する"
+	},
+	{
+		"word": "industry",
+		"clue": "産業"
+	},
+	{
+		"word": "factory",
+		"clue": "工場"
+	},
+	{
+		"word": "consumer",
+		"clue": "消費者"
+	},
+	{
+		"word": "merchant",
+		"clue": "商人"
+	},
+	{
+		"word": "energy",
+		"clue": "力、活力"
+	},
+	{
+		"word": "vehicle",
+		"clue": "乗り物"
+	},
+	{
+		"word": "program",
+		"clue": "番組、計画"
+	},
+	{
+		"word": "signal",
+		"clue": "信号"
+	},
+	{
+		"word": "medicine",
+		"clue": "薬、医学"
+	},
+	{
+		"word": "disease",
+		"clue": "病気"
+	},
+	{
+		"word": "vaccine",
+		"clue": "予防接種の薬"
+	},
+	{
+		"word": "hospital",
+		"clue": "病院"
+	},
+	{
+		"word": "surgeon",
+		"clue": "外科医"
+	},
+	{
+		"word": "nurse",
+		"clue": "看護師"
+	},
+	{
+		"word": "patient",
+		"clue": "患者"
+	},
+	{
+		"word": "symptom",
+		"clue": "症状"
+	},
+	{
+		"word": "injury",
+		"clue": "負傷"
+	},
+	{
+		"word": "weather",
+		"clue": "天気"
+	},
+	{
+		"word": "quake",
+		"clue": "地震"
+	},
+	{
+		"word": "eruption",
+		"clue": "噴火"
+	},
+	{
+		"word": "ocean",
+		"clue": "海洋"
+	},
+	{
+		"word": "fuel",
+		"clue": "燃料"
+	},
+	{
+		"word": "solar",
+		"clue": "太陽の"
+	},
+	{
+		"word": "turbine",
+		"clue": "羽根車で動く原動機"
+	},
+	{
+		"word": "nuclear",
+		"clue": "原子力の"
+	},
+	{
+		"word": "oxygen",
+		"clue": "酸素"
+	},
+	{
+		"word": "ozone",
+		"clue": "紫外線を防ぐ層の気体"
+	},
+	{
+		"word": "waste",
+		"clue": "廃棄物"
+	},
+	{
+		"word": "plastic",
+		"clue": "石油から作る合成樹脂"
+	},
+	{
+		"word": "resource",
+		"clue": "資源"
+	},
+	{
+		"word": "sustain",
+		"clue": "持続させる"
+	},
+	{
+		"word": "culture",
+		"clue": "文化"
+	},
+	{
+		"word": "religion",
+		"clue": "宗教"
+	},
+	{
+		"word": "ethnic",
+		"clue": "民族の"
+	},
+	{
+		"word": "income",
+		"clue": "収入"
+	},
+	{
+		"word": "profit",
+		"clue": "利益"
+	},
+	{
+		"word": "market",
+		"clue": "市場"
+	},
+	{
+		"word": "tariff",
+		"clue": "関税"
+	},
+	{
+		"word": "tunnel",
+		"clue": "山や地下を通る穴"
+	},
+	{
+		"word": "traffic",
+		"clue": "交通"
+	},
+	{
+		"word": "pilot",
+		"clue": "操縦士"
+	},
+	{
+		"word": "arrival",
+		"clue": "到着"
+	},
+	{
+		"word": "luggage",
+		"clue": "手荷物"
+	},
+	{
+		"word": "ticket",
+		"clue": "切符"
+	},
+	{
+		"word": "journey",
+		"clue": "旅"
+	},
+	{
+		"word": "tourist",
+		"clue": "観光客"
+	},
+	{
+		"word": "heritage",
+		"clue": "遺産"
+	},
+	{
+		"word": "monument",
+		"clue": "記念碑"
+	},
+	{
+		"word": "museum",
+		"clue": "博物館"
+	},
+	{
+		"word": "gallery",
+		"clue": "画廊"
+	},
+	{
+		"word": "painter",
+		"clue": "画家"
+	},
+	{
+		"word": "novel",
+		"clue": "小説"
+	},
+	{
+		"word": "theater",
+		"clue": "劇場"
+	},
+	{
+		"word": "melody",
+		"clue": "旋律"
+	},
+	{
+		"word": "audience",
+		"clue": "観客"
+	},
+	{
+		"word": "diploma",
+		"clue": "卒業証書"
+	},
+	{
+		"word": "library",
+		"clue": "図書館"
+	},
+	{
+		"word": "glossary",
+		"clue": "用語集"
+	},
+	{
+		"word": "surgery",
+		"clue": "体を切って行う治療"
+	},
+	{
+		"word": "hygiene",
+		"clue": "清潔を保つこと"
+	},
+	{
+		"word": "therapy",
+		"clue": "病気や障害の治療"
+	},
+	{
+		"word": "fatigue",
+		"clue": "心身の疲れ"
+	},
+	{
+		"word": "allergy",
+		"clue": "特定物質への過敏反応"
+	},
+	{
+		"word": "diet",
+		"clue": "日々の食事内容"
+	},
+	{
+		"word": "remedy",
+		"clue": "病気を治す手段"
+	},
+	{
+		"word": "wound",
+		"clue": "体の受けた傷"
+	},
+	{
+		"word": "cure",
+		"clue": "病気を治すこと"
+	},
+	{
+		"word": "molecule",
+		"clue": "物質を構成する最小単位"
+	},
+	{
+		"word": "particle",
+		"clue": "非常に小さな粒"
+	},
+	{
+		"word": "gravity",
+		"clue": "物体を引き寄せる力"
+	},
+	{
+		"word": "friction",
+		"clue": "物体同士の擦れる抵抗"
+	},
+	{
+		"word": "electron",
+		"clue": "原子内の負の粒子"
+	},
+	{
+		"word": "element",
+		"clue": "物質を構成する基本成分"
+	},
+	{
+		"word": "theory",
+		"clue": "理屈による仮説体系"
+	},
+	{
+		"word": "mineral",
+		"clue": "自然界の無機結晶"
+	},
+	{
+		"word": "crystal",
+		"clue": "規則的に並んだ固体"
+	},
+	{
+		"word": "orbit",
+		"clue": "天体の回る道筋"
+	},
+	{
+		"word": "density",
+		"clue": "単位体積あたりの質量"
+	},
+	{
+		"word": "velocity",
+		"clue": "速さと向きをもつ量"
+	},
+	{
+		"word": "sewage",
+		"clue": "生活排水や汚水"
+	},
+	{
+		"word": "circuit",
+		"clue": "電流が流れる経路"
+	},
+	{
+		"word": "module",
+		"clue": "機能単位の部品"
+	},
+	{
+		"word": "protocol",
+		"clue": "通信の決まりごと"
+	},
+	{
+		"word": "storage",
+		"clue": "データを蓄える装置"
+	},
+	{
+		"word": "antenna",
+		"clue": "電波を送受信する装置"
+	},
+	{
+		"word": "device",
+		"clue": "特定機能を持つ道具"
+	},
+	{
+		"word": "invent",
+		"clue": "新しい物を考え出す"
+	},
+	{
+		"word": "deficit",
+		"clue": "支出が収入を上回ること"
+	},
+	{
+		"word": "surplus",
+		"clue": "余った分"
+	},
+	{
+		"word": "import",
+		"clue": "国外から商品を取り入れる"
+	},
+	{
+		"word": "tax",
+		"clue": "国や自治体に納める金"
+	},
+	{
+		"word": "wage",
+		"clue": "働いた対価として受け取る金"
+	},
+	{
+		"word": "labor",
+		"clue": "仕事をすること"
+	},
+	{
+		"word": "scarce",
+		"clue": "数が少なく手に入りにくい"
+	},
+	{
+		"word": "reform",
+		"clue": "制度を改めること"
+	},
+	{
+		"word": "treaty",
+		"clue": "国同士の取り決め"
+	},
+	{
+		"word": "famine",
+		"clue": "食糧不足による大飢饉"
+	},
+	{
+		"word": "hesitate",
+		"clue": "決断を迷う"
+	},
+	{
+		"word": "modest",
+		"clue": "控えめで出しゃばらない"
+	},
+	{
+		"word": "stubborn",
+		"clue": "自分の考えを曲げない"
+	},
+	{
+		"word": "evidence",
+		"clue": "事実を裏づける材料"
+	}
+]

@@ -1,0 +1,614 @@
+[
+	{
+		"word": "abandon",
+		"clue": "見捨てる"
+	},
+	{
+		"word": "absorb",
+		"clue": "吸収する"
+	},
+	{
+		"word": "accurate",
+		"clue": "正確な"
+	},
+	{
+		"word": "achieve",
+		"clue": "達成する"
+	},
+	{
+		"word": "adopt",
+		"clue": "採用する"
+	},
+	{
+		"word": "advance",
+		"clue": "前進する"
+	},
+	{
+		"word": "ancient",
+		"clue": "古代の"
+	},
+	{
+		"word": "anxious",
+		"clue": "心配な"
+	},
+	{
+		"word": "athlete",
+		"clue": "運動選手"
+	},
+	{
+		"word": "attempt",
+		"clue": "試み"
+	},
+	{
+		"word": "region",
+		"clue": "地域"
+	},
+	{
+		"word": "bonus",
+		"clue": "特別手当"
+	},
+	{
+		"word": "bargain",
+		"clue": "掘り出し物"
+	},
+	{
+		"word": "boast",
+		"clue": "自慢する"
+	},
+	{
+		"word": "boundary",
+		"clue": "境界"
+	},
+	{
+		"word": "calm",
+		"clue": "穏やかな"
+	},
+	{
+		"word": "capacity",
+		"clue": "収容能力"
+	},
+	{
+		"word": "cargo",
+		"clue": "積み荷"
+	},
+	{
+		"word": "cautious",
+		"clue": "用心深い"
+	},
+	{
+		"word": "ceremony",
+		"clue": "式典"
+	},
+	{
+		"word": "chamber",
+		"clue": "議場"
+	},
+	{
+		"word": "chemical",
+		"clue": "化学物質"
+	},
+	{
+		"word": "clumsy",
+		"clue": "不器用な"
+	},
+	{
+		"word": "rival",
+		"clue": "競争相手"
+	},
+	{
+		"word": "concrete",
+		"clue": "具体的な"
+	},
+	{
+		"word": "consume",
+		"clue": "消費する"
+	},
+	{
+		"word": "contrast",
+		"clue": "対照"
+	},
+	{
+		"word": "cosmetic",
+		"clue": "化粧品"
+	},
+	{
+		"word": "curious",
+		"clue": "好奇心の強い"
+	},
+	{
+		"word": "defend",
+		"clue": "守る"
+	},
+	{
+		"word": "delicate",
+		"clue": "繊細な"
+	},
+	{
+		"word": "deliver",
+		"clue": "届ける"
+	},
+	{
+		"word": "demand",
+		"clue": "需要"
+	},
+	{
+		"word": "describe",
+		"clue": "描写する"
+	},
+	{
+		"word": "disaster",
+		"clue": "災害"
+	},
+	{
+		"word": "domestic",
+		"clue": "国内の"
+	},
+	{
+		"word": "drought",
+		"clue": "干ばつ"
+	},
+	{
+		"word": "economy",
+		"clue": "経済"
+	},
+	{
+		"word": "embrace",
+		"clue": "抱きしめる"
+	},
+	{
+		"word": "emerge",
+		"clue": "現れる"
+	},
+	{
+		"word": "fragile",
+		"clue": "壊れやすい"
+	},
+	{
+		"word": "vital",
+		"clue": "不可欠な"
+	},
+	{
+		"word": "exhibit",
+		"clue": "展示する"
+	},
+	{
+		"word": "extinct",
+		"clue": "絶滅した"
+	},
+	{
+		"word": "fatigue",
+		"clue": "疲労"
+	},
+	{
+		"word": "feature",
+		"clue": "特徴"
+	},
+	{
+		"word": "fluent",
+		"clue": "流暢な"
+	},
+	{
+		"word": "forecast",
+		"clue": "予報"
+	},
+	{
+		"word": "fortune",
+		"clue": "財産"
+	},
+	{
+		"word": "genuine",
+		"clue": "本物の"
+	},
+	{
+		"word": "gravity",
+		"clue": "重力"
+	},
+	{
+		"word": "hesitate",
+		"clue": "ためらう"
+	},
+	{
+		"word": "hostile",
+		"clue": "敵対的な"
+	},
+	{
+		"word": "ignore",
+		"clue": "無視する"
+	},
+	{
+		"word": "imitate",
+		"clue": "真似する"
+	},
+	{
+		"word": "impulse",
+		"clue": "衝動"
+	},
+	{
+		"word": "incident",
+		"clue": "出来事"
+	},
+	{
+		"word": "indicate",
+		"clue": "示す"
+	},
+	{
+		"word": "infant",
+		"clue": "乳児"
+	},
+	{
+		"word": "inherit",
+		"clue": "相続する"
+	},
+	{
+		"word": "innocent",
+		"clue": "無実の"
+	},
+	{
+		"word": "instinct",
+		"clue": "本能"
+	},
+	{
+		"word": "interval",
+		"clue": "間隔"
+	},
+	{
+		"word": "label",
+		"clue": "品名などの表示札"
+	},
+	{
+		"word": "liberty",
+		"clue": "自由"
+	},
+	{
+		"word": "luxury",
+		"clue": "贅沢"
+	},
+	{
+		"word": "marine",
+		"clue": "海の"
+	},
+	{
+		"word": "moderate",
+		"clue": "適度な"
+	},
+	{
+		"word": "oppose",
+		"clue": "反対する"
+	},
+	{
+		"word": "obvious",
+		"clue": "明白な"
+	},
+	{
+		"word": "orbit",
+		"clue": "軌道"
+	},
+	{
+		"word": "outcome",
+		"clue": "結果"
+	},
+	{
+		"word": "pollute",
+		"clue": "汚染する"
+	},
+	{
+		"word": "bias",
+		"clue": "偏見"
+	},
+	{
+		"word": "preserve",
+		"clue": "保存する"
+	},
+	{
+		"word": "profit",
+		"clue": "利益"
+	},
+	{
+		"word": "prompt",
+		"clue": "迅速な"
+	},
+	{
+		"word": "rapid",
+		"clue": "急速な"
+	},
+	{
+		"word": "reject",
+		"clue": "拒絶する"
+	},
+	{
+		"word": "remedy",
+		"clue": "治療法"
+	},
+	{
+		"word": "currency",
+		"clue": "通貨"
+	},
+	{
+		"word": "deficit",
+		"clue": "赤字・不足額"
+	},
+	{
+		"word": "tariff",
+		"clue": "輸入品にかける税"
+	},
+	{
+		"word": "wage",
+		"clue": "賃金"
+	},
+	{
+		"word": "invest",
+		"clue": "資金を出して増やす"
+	},
+	{
+		"word": "budget",
+		"clue": "予算"
+	},
+	{
+		"word": "revenue",
+		"clue": "歳入・総収入"
+	},
+	{
+		"word": "merchant",
+		"clue": "商人"
+	},
+	{
+		"word": "bankrupt",
+		"clue": "破産した"
+	},
+	{
+		"word": "shortage",
+		"clue": "不足"
+	},
+	{
+		"word": "consumer",
+		"clue": "消費者"
+	},
+	{
+		"word": "export",
+		"clue": "輸出"
+	},
+	{
+		"word": "surplus",
+		"clue": "黒字・余剰"
+	},
+	{
+		"word": "device",
+		"clue": "機器"
+	},
+	{
+		"word": "sensor",
+		"clue": "感知装置"
+	},
+	{
+		"word": "robot",
+		"clue": "自動で動く機械"
+	},
+	{
+		"word": "signal",
+		"clue": "信号"
+	},
+	{
+		"word": "battery",
+		"clue": "電池"
+	},
+	{
+		"word": "program",
+		"clue": "コンピュータへの命令"
+	},
+	{
+		"word": "network",
+		"clue": "通信でつながる網"
+	},
+	{
+		"word": "software",
+		"clue": "コンピュータの動作指示"
+	},
+	{
+		"word": "wireless",
+		"clue": "ケーブルを使わない"
+	},
+	{
+		"word": "browser",
+		"clue": "ウェブを閲覧する道具"
+	},
+	{
+		"word": "encrypt",
+		"clue": "暗号化する"
+	},
+	{
+		"word": "virtual",
+		"clue": "仮想の"
+	},
+	{
+		"word": "storage",
+		"clue": "データの保管場所"
+	},
+	{
+		"word": "upload",
+		"clue": "データを送信する"
+	},
+	{
+		"word": "circuit",
+		"clue": "回路"
+	},
+	{
+		"word": "module",
+		"clue": "まとまった機能単位"
+	},
+	{
+		"word": "lecture",
+		"clue": "講義"
+	},
+	{
+		"word": "scholar",
+		"clue": "学者"
+	},
+	{
+		"word": "tutor",
+		"clue": "家庭教師"
+	},
+	{
+		"word": "diploma",
+		"clue": "修了証書"
+	},
+	{
+		"word": "semester",
+		"clue": "学期"
+	},
+	{
+		"word": "essay",
+		"clue": "小論文"
+	},
+	{
+		"word": "quiz",
+		"clue": "小テスト"
+	},
+	{
+		"word": "graduate",
+		"clue": "卒業する"
+	},
+	{
+		"word": "literacy",
+		"clue": "読み書きの能力"
+	},
+	{
+		"word": "textbook",
+		"clue": "教科書"
+	},
+	{
+		"word": "exam",
+		"clue": "試験"
+	},
+	{
+		"word": "assign",
+		"clue": "割り当てる"
+	},
+	{
+		"word": "resource",
+		"clue": "資源・教材"
+	},
+	{
+		"word": "skill",
+		"clue": "技能"
+	},
+	{
+		"word": "seminar",
+		"clue": "演習・ゼミ"
+	},
+	{
+		"word": "ambition",
+		"clue": "大志・野心"
+	},
+	{
+		"word": "melody",
+		"clue": "旋律"
+	},
+	{
+		"word": "rhythm",
+		"clue": "拍子の流れ"
+	},
+	{
+		"word": "chorus",
+		"clue": "合唱"
+	},
+	{
+		"word": "harmony",
+		"clue": "和音・調和"
+	},
+	{
+		"word": "concert",
+		"clue": "演奏会"
+	},
+	{
+		"word": "tempo",
+		"clue": "速度・テンポ"
+	},
+	{
+		"word": "lyric",
+		"clue": "歌詞"
+	},
+	{
+		"word": "pitch",
+		"clue": "音の高さ"
+	},
+	{
+		"word": "vocal",
+		"clue": "声の・歌の"
+	},
+	{
+		"word": "album",
+		"clue": "作品集"
+	},
+	{
+		"word": "compose",
+		"clue": "作曲する"
+	},
+	{
+		"word": "guitar",
+		"clue": "弦楽器の一種"
+	},
+	{
+		"word": "glacier",
+		"clue": "氷河"
+	},
+	{
+		"word": "erosion",
+		"clue": "侵食"
+	},
+	{
+		"word": "habitat",
+		"clue": "生息地"
+	},
+	{
+		"word": "species",
+		"clue": "生物の種類"
+	},
+	{
+		"word": "fossil",
+		"clue": "化石"
+	},
+	{
+		"word": "volcano",
+		"clue": "火山"
+	},
+	{
+		"word": "tornado",
+		"clue": "竜巻"
+	},
+	{
+		"word": "generous",
+		"clue": "気前がよい"
+	},
+	{
+		"word": "sincere",
+		"clue": "誠実な"
+	},
+	{
+		"word": "crowded",
+		"clue": "混雑した"
+	},
+	{
+		"word": "elderly",
+		"clue": "高齢の"
+	},
+	{
+		"word": "bizarre",
+		"clue": "奇妙な"
+	},
+	{
+		"word": "vivid",
+		"clue": "鮮明な"
+	},
+	{
+		"word": "subtle",
+		"clue": "微妙な"
+	},
+	{
+		"word": "modest",
+		"clue": "控えめな"
+	},
+	{
+		"word": "awkward",
+		"clue": "気まずい"
+	}
+]
