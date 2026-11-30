@@ -2,24 +2,29 @@ import { useState } from "react";
 import { parsePuzzles } from "./csv";
 import { Game } from "./Game";
 import { LEVELS } from "./levels";
+import { Progress } from "./Progress";
+import { loadCleared, saveCleared } from "./storage";
 import type { Level, Puzzle } from "./types";
 import { btnLevel, levelColors, panel } from "./ui";
 
 type Screen =
 	| { name: "menu" }
+	| { name: "level"; level: Level; puzzles: Puzzle[] }
 	| { name: "game"; level: Level; puzzles: Puzzle[]; index: number };
 
 export function App() {
 	const [screen, setScreen] = useState<Screen>({ name: "menu" });
 	const [loading, setLoading] = useState(false);
+	const [cleared, setCleared] = useState<Set<string>>(new Set());
 
-	const start = async (level: Level) => {
+	const open = async (level: Level) => {
 		if (loading) return;
 		setLoading(true);
 		try {
 			const puzzles = parsePuzzles(await level.load());
 			if (puzzles.length === 0) return;
-			setScreen({ name: "game", level, puzzles, index: 0 });
+			setCleared(loadCleared(level.id));
+			setScreen({ name: "level", level, puzzles });
 		} catch (e) {
 			console.error(e);
 			alert("クロスワードデータの読み込みに失敗しました");
@@ -44,7 +49,7 @@ export function App() {
 									type="button"
 									className={`${btnLevel} ${levelColors[i % levelColors.length]}`}
 									disabled={loading}
-									onClick={() => start(level)}
+									onClick={() => open(level)}
 								>
 									英検{level.name}
 								</button>
@@ -54,17 +59,37 @@ export function App() {
 				</>
 			)}
 
+			{screen.name === "level" && (
+				<Progress
+					level={screen.level}
+					puzzles={screen.puzzles}
+					cleared={cleared}
+					onBack={() => setScreen({ name: "menu" })}
+					onPick={(index) => setScreen({ ...screen, name: "game", index })}
+				/>
+			)}
+
 			{screen.name === "game" && (
 				<Game
 					// 問題ごとに状態をリセット
 					key={screen.puzzles[screen.index]?.id}
 					puzzle={screen.puzzles[screen.index] as Puzzle}
-					onQuit={() => setScreen({ name: "menu" })}
-					onNext={() =>
+					onClear={(id) => setCleared(saveCleared(screen.level.id, id))}
+					onQuit={() =>
 						setScreen({
-							...screen,
-							index: (screen.index + 1) % screen.puzzles.length,
+							name: "level",
+							level: screen.level,
+							puzzles: screen.puzzles,
 						})
+					}
+					onNext={() =>
+						screen.index + 1 < screen.puzzles.length
+							? setScreen({ ...screen, index: screen.index + 1 })
+							: setScreen({
+									name: "level",
+									level: screen.level,
+									puzzles: screen.puzzles,
+								})
 					}
 				/>
 			)}

@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Board } from "./Board";
 import { cellOf } from "./csv";
 import { Keyboard } from "./Keyboard";
@@ -7,6 +7,8 @@ import { btnSmall, panel } from "./ui";
 
 type Props = {
 	puzzle: Puzzle;
+	/** クリアした瞬間に一度だけ呼ばれる */
+	onClear: (puzzleId: string) => void;
 	onQuit: () => void;
 	onNext: () => void;
 };
@@ -16,13 +18,15 @@ type Pos = { row: number; col: number };
 const cells = (e: Entry): Pos[] =>
 	Array.from({ length: e.word.length }, (_, i) => cellOf(e, i));
 
-export function Game({ puzzle, onQuit, onNext }: Props) {
+export function Game({ puzzle, onClear, onQuit, onNext }: Props) {
 	const [letters, setLetters] = useState(() =>
 		puzzle.solution.map((line) => line.map(() => "")),
 	);
 	const first = puzzle.entries[0] as Entry;
 	const [sel, setSel] = useState<Pos>({ row: first.row, col: first.col });
 	const [dir, setDir] = useState<Dir>(first.dir);
+	/** 一度でも答えを見たらクリア扱いにしない */
+	const [peeked, setPeeked] = useState(false);
 
 	const entryAt = (p: Pos, d: Dir) =>
 		puzzle.entries.find(
@@ -41,6 +45,29 @@ export function Game({ puzzle, onQuit, onNext }: Props) {
 		[puzzle, letters],
 	);
 	const cleared = done.size === puzzle.entries.length;
+
+	// 親が毎回新しい関数を渡しても effect が再実行されないよう ref に逃がす
+	const onClearRef = useRef(onClear);
+	onClearRef.current = onClear;
+	// 確定後は入力できないので、クリアは一度しか起きない
+	useEffect(() => {
+		if (cleared && !peeked) onClearRef.current(puzzle.id);
+	}, [cleared, peeked, puzzle.id]);
+
+	/** 選択中の単語だけ正解を入れる */
+	const reveal = () => {
+		if (!active) return;
+		setPeeked(true);
+		const list = cells(active);
+		setLetters((prev) =>
+			prev.map((line, r) =>
+				line.map((v, c) => {
+					const i = list.findIndex((p) => p.row === r && p.col === c);
+					return i < 0 ? v : (active.word[i] as string);
+				}),
+			),
+		);
+	};
 
 	const tap = (row: number, col: number) => {
 		const p = { row, col };
@@ -102,6 +129,14 @@ export function Game({ puzzle, onQuit, onNext }: Props) {
 				<span className="text-sm font-bold text-muted">
 					{done.size} / {puzzle.entries.length} 単語
 				</span>
+				<button
+					type="button"
+					className={btnSmall}
+					onClick={reveal}
+					disabled={cleared || !active || done.has(active)}
+				>
+					答えを見る
+				</button>
 			</div>
 
 			<Board
@@ -150,9 +185,18 @@ export function Game({ puzzle, onQuit, onNext }: Props) {
 
 			{cleared ? (
 				<div className={`${panel} text-center`}>
-					<h2 className="mb-2 text-xl font-bold">クリア！🎉</h2>
+					{peeked ? (
+						<>
+							<h2 className="mb-1 text-xl font-bold">ぜんぶ埋まった！</h2>
+							<p className="mb-2 text-sm text-muted">
+								答えを見たのでクリアにはならないよ
+							</p>
+						</>
+					) : (
+						<h2 className="mb-2 text-xl font-bold">クリア！🎉</h2>
+					)}
 					<button type="button" className={btnSmall} onClick={onNext}>
-						次の問題
+						次の問題へ
 					</button>
 				</div>
 			) : (
