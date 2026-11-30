@@ -16,11 +16,13 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.5.15",
+		"@ttsc/graph": "^0.38.5",
 		"@types/bun": "^1.4.3",
 		"@types/react": "^19.3.0",
 		"@types/react-dom": "^19.3.0",
 		"bun-plugin-tailwind": "^0.1.2",
 		"tailwindcss": "^4.3.3",
+		"ttsc": "^0.38.5",
 		"typescript": "^7.0.2"
 	}
 }
