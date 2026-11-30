@@ -1,0 +1,322 @@
+[
+	{
+		"word": "apple",
+		"clue": "赤や緑の果物"
+	},
+	{
+		"word": "dog",
+		"clue": "人になつく動物"
+	},
+	{
+		"word": "bird",
+		"clue": "空を飛ぶ生き物"
+	},
+	{
+		"word": "fish",
+		"clue": "水中に住む生き物"
+	},
+	{
+		"word": "rabbit",
+		"clue": "長い耳の動物"
+	},
+	{
+		"word": "horse",
+		"clue": "たてがみのある動物"
+	},
+	{
+		"word": "monkey",
+		"clue": "木に登る動物"
+	},
+	{
+		"word": "tiger",
+		"clue": "しま模様の大型ネコ科"
+	},
+	{
+		"word": "bear",
+		"clue": "冬眠する大型動物"
+	},
+	{
+		"word": "duck",
+		"clue": "水面をおよぐ鳥"
+	},
+	{
+		"word": "egg",
+		"clue": "鳥が産む丸いもの"
+	},
+	{
+		"word": "milk",
+		"clue": "牛からとれる白い飲み物"
+	},
+	{
+		"word": "bread",
+		"clue": "小麦粉で焼いた食品"
+	},
+	{
+		"word": "rice",
+		"clue": "和食の主食"
+	},
+	{
+		"word": "meat",
+		"clue": "食用の動物の肉"
+	},
+	{
+		"word": "water",
+		"clue": "飲める透明な液体"
+	},
+	{
+		"word": "juice",
+		"clue": "果物をしぼった飲料"
+	},
+	{
+		"word": "cake",
+		"clue": "誕生日に食べる菓子"
+	},
+	{
+		"word": "candy",
+		"clue": "なめる甘い菓子"
+	},
+	{
+		"word": "pizza",
+		"clue": "チーズとトマトの料理"
+	},
+	{
+		"word": "school",
+		"clue": "子どもが通う学びの場"
+	},
+	{
+		"word": "teacher",
+		"clue": "授業をする人"
+	},
+	{
+		"word": "student",
+		"clue": "学校で学ぶ人"
+	},
+	{
+		"word": "desk",
+		"clue": "勉強やしごとに使う台"
+	},
+	{
+		"word": "pencil",
+		"clue": "字を書く道具"
+	},
+	{
+		"word": "eraser",
+		"clue": "書いた字を消す道具"
+	},
+	{
+		"word": "notebook",
+		"clue": "書き込むための冊子"
+	},
+	{
+		"word": "library",
+		"clue": "本を借りる場所"
+	},
+	{
+		"word": "homework",
+		"clue": "家でする勉強"
+	},
+	{
+		"word": "test",
+		"clue": "学力をはかる試験"
+	},
+	{
+		"word": "lesson",
+		"clue": "一回ぶんの授業"
+	},
+	{
+		"word": "class",
+		"clue": "同じ教室で学ぶ組"
+	},
+	{
+		"word": "answer",
+		"clue": "問題への答え"
+	},
+	{
+		"word": "question",
+		"clue": "答えを求める問い"
+	},
+	{
+		"word": "paper",
+		"clue": "字を書く薄い材料"
+	},
+	{
+		"word": "letter",
+		"clue": "文字や手紙"
+	},
+	{
+		"word": "word",
+		"clue": "言葉の一つ"
+	},
+	{
+		"word": "language",
+		"clue": "国ごとの話しことば"
+	},
+	{
+		"word": "study",
+		"clue": "知識を得るために学ぶ"
+	},
+	{
+		"word": "practice",
+		"clue": "くり返し鍛える"
+	},
+	{
+		"word": "father",
+		"clue": "家庭の男の親"
+	},
+	{
+		"word": "mother",
+		"clue": "家庭の女の親"
+	},
+	{
+		"word": "brother",
+		"clue": "男のきょうだい"
+	},
+	{
+		"word": "sister",
+		"clue": "女のきょうだい"
+	},
+	{
+		"word": "grandma",
+		"clue": "親の母"
+	},
+	{
+		"word": "uncle",
+		"clue": "親の男のきょうだい"
+	},
+	{
+		"word": "aunt",
+		"clue": "親の女のきょうだい"
+	},
+	{
+		"word": "family",
+		"clue": "一緒に暮らす家の人々"
+	},
+	{
+		"word": "friend",
+		"clue": "親しい仲間"
+	},
+	{
+		"word": "doctor",
+		"clue": "病気を治す仕事の人"
+	},
+	{
+		"word": "nurse",
+		"clue": "病院で世話する人"
+	},
+	{
+		"word": "hospital",
+		"clue": "病気を治す施設"
+	},
+	{
+		"word": "police",
+		"clue": "安全を守る人"
+	},
+	{
+		"word": "farmer",
+		"clue": "畑で作物を作る人"
+	},
+	{
+		"word": "baby",
+		"clue": "生まれたての子"
+	},
+	{
+		"word": "happy",
+		"clue": "うれしい気持ち"
+	},
+	{
+		"word": "sad",
+		"clue": "悲しい気持ち"
+	},
+	{
+		"word": "angry",
+		"clue": "腹を立てている"
+	},
+	{
+		"word": "tired",
+		"clue": "疲れている"
+	},
+	{
+		"word": "sick",
+		"clue": "体調が悪い"
+	},
+	{
+		"word": "hungry",
+		"clue": "おなかがすいた"
+	},
+	{
+		"word": "cold",
+		"clue": "温度が低い"
+	},
+	{
+		"word": "hot",
+		"clue": "温度が高い"
+	},
+	{
+		"word": "big",
+		"clue": "平均より大きい"
+	},
+	{
+		"word": "small",
+		"clue": "平均より小さい"
+	},
+	{
+		"word": "long",
+		"clue": "端から端が遠い"
+	},
+	{
+		"word": "short",
+		"clue": "端から端が近い"
+	},
+	{
+		"word": "new",
+		"clue": "できて間もない"
+	},
+	{
+		"word": "old",
+		"clue": "作られて長い時間がたつ"
+	},
+	{
+		"word": "fast",
+		"clue": "速く動く様子"
+	},
+	{
+		"word": "slow",
+		"clue": "動きがのろい"
+	},
+	{
+		"word": "red",
+		"clue": "りんごの色"
+	},
+	{
+		"word": "blue",
+		"clue": "空の色"
+	},
+	{
+		"word": "green",
+		"clue": "草の色"
+	},
+	{
+		"word": "yellow",
+		"clue": "レモンの色"
+	},
+	{
+		"word": "white",
+		"clue": "雪の色"
+	},
+	{
+		"word": "money",
+		"clue": "買い物で払うもの"
+	},
+	{
+		"word": "train",
+		"clue": "線路を走る乗り物"
+	},
+	{
+		"word": "sleep",
+		"clue": "体を休める"
+	},
+	{
+		"word": "walk",
+		"clue": "足で進む"
+	}
+]
