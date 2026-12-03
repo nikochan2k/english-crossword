@@ -1,32 +1,32 @@
 [
 	{
 		"word": "anxious",
-		"clue": "心配で落ち着かない",
+		"clue": "心配な、不安な",
 		"clue_en": "worried and unable to relax"
 	},
 	{
 		"word": "furious",
-		"clue": "激しく怒る",
+		"clue": "激怒した",
 		"clue_en": "extremely angry"
 	},
 	{
 		"word": "jealous",
-		"clue": "ねたむ、うらやましい",
+		"clue": "嫉妬した、ねたんだ",
 		"clue_en": "feeling angry that someone else has what you want"
 	},
 	{
 		"word": "curious",
-		"clue": "知りたがる、好奇心",
+		"clue": "好奇心の強い",
 		"clue_en": "eager to know or learn about something"
 	},
 	{
 		"word": "lonely",
-		"clue": "ひとりぼっちで寂しい",
+		"clue": "寂しい、孤独な",
 		"clue_en": "sad because you have no one to be with"
 	},
 	{
 		"word": "nervous",
-		"clue": "緊張している",
+		"clue": "緊張した、不安な",
 		"clue_en": "feeling tense and afraid about something"
 	},
 	{
@@ -36,12 +36,12 @@
 	},
 	{
 		"word": "ashamed",
-		"clue": "恥ずかしく思う",
+		"clue": "恥じている",
 		"clue_en": "feeling bad about something wrong you did"
 	},
 	{
 		"word": "relieved",
-		"clue": "ほっとした",
+		"clue": "ほっとした、安心した",
 		"clue_en": "happy that a worry or problem has ended"
 	},
 	{
@@ -51,7 +51,7 @@
 	},
 	{
 		"word": "bored",
-		"clue": "退屈している",
+		"clue": "退屈した",
 		"clue_en": "tired and uninterested because nothing is happening"
 	},
 	{
@@ -61,12 +61,12 @@
 	},
 	{
 		"word": "storm",
-		"clue": "暴風雨",
+		"clue": "嵐、暴風雨",
 		"clue_en": "bad weather with heavy rain and strong winds"
 	},
 	{
 		"word": "drought",
-		"clue": "日照り、干ばつ",
+		"clue": "干ばつ、日照り",
 		"clue_en": "long period with little or no rain"
 	},
 	{
@@ -76,7 +76,7 @@
 	},
 	{
 		"word": "thunder",
-		"clue": "雷鳴",
+		"clue": "雷、雷鳴",
 		"clue_en": "loud noise that follows a flash of lightning"
 	},
 	{
@@ -121,12 +121,12 @@
 	},
 	{
 		"word": "campus",
-		"clue": "大学の構内",
+		"clue": "大学構内",
 		"clue_en": "the grounds and buildings of a college"
 	},
 	{
 		"word": "essay",
-		"clue": "小論文、随筆",
+		"clue": "随筆、小論文",
 		"clue_en": "a short piece of writing about one topic"
 	},
 	{
@@ -146,7 +146,7 @@
 	},
 	{
 		"word": "forest",
-		"clue": "森林",
+		"clue": "森林、森",
 		"clue_en": "a large area thickly covered with trees"
 	},
 	{
@@ -166,7 +166,7 @@
 	},
 	{
 		"word": "meadow",
-		"clue": "草原",
+		"clue": "草原、牧草地",
 		"clue_en": "a field covered with grass and wildflowers"
 	},
 	{
@@ -186,7 +186,7 @@
 	},
 	{
 		"word": "species",
-		"clue": "生物の種",
+		"clue": "種",
 		"clue_en": "a group of living things that can breed together"
 	},
 	{
@@ -201,7 +201,7 @@
 	},
 	{
 		"word": "emission",
-		"clue": "排出、排ガス",
+		"clue": "排出",
 		"clue_en": "gas or substance released into the air"
 	},
 	{
@@ -211,7 +211,7 @@
 	},
 	{
 		"word": "fossil",
-		"clue": "化石、化石燃料",
+		"clue": "化石",
 		"clue_en": "remains of ancient plants or animals in rock"
 	},
 	{
@@ -226,7 +226,7 @@
 	},
 	{
 		"word": "ecology",
-		"clue": "生態系、生態学",
+		"clue": "生態学",
 		"clue_en": "the study of living things and their environment"
 	},
 	{
@@ -241,7 +241,7 @@
 	},
 	{
 		"word": "conserve",
-		"clue": "保全する",
+		"clue": "保護する、保存する",
 		"clue_en": "to protect nature and use resources carefully"
 	},
 	{
@@ -251,7 +251,7 @@
 	},
 	{
 		"word": "software",
-		"clue": "プログラム類",
+		"clue": "コンピュータを動かす命令",
 		"clue_en": "instructions that tell a computer what to do"
 	},
 	{
@@ -271,7 +271,7 @@
 	},
 	{
 		"word": "sensor",
-		"clue": "感知装置",
+		"clue": "感知器",
 		"clue_en": "a device that detects heat, light, or motion"
 	},
 	{
@@ -286,7 +286,7 @@
 	},
 	{
 		"word": "database",
-		"clue": "データ保管庫",
+		"clue": "整理された情報の集まり",
 		"clue_en": "organized collection of stored information on a computer"
 	},
 	{
@@ -316,7 +316,7 @@
 	},
 	{
 		"word": "engine",
-		"clue": "動力を生む機関",
+		"clue": "発動機、機関",
 		"clue_en": "a machine that produces power to move something"
 	},
 	{
@@ -331,7 +331,7 @@
 	},
 	{
 		"word": "customs",
-		"clue": "慣習、税関",
+		"clue": "慣習、風習",
 		"clue_en": "traditions and habits of a society"
 	},
 	{
@@ -401,12 +401,12 @@
 	},
 	{
 		"word": "energy",
-		"clue": "力、活力",
+		"clue": "活力、精力",
 		"clue_en": "strength or power to do things; vigor"
 	},
 	{
 		"word": "vehicle",
-		"clue": "乗り物",
+		"clue": "乗り物、車両",
 		"clue_en": "machine used to carry people or goods, like a car"
 	},
 	{
@@ -421,7 +421,7 @@
 	},
 	{
 		"word": "medicine",
-		"clue": "薬、医学",
+		"clue": "薬",
 		"clue_en": "a substance used to treat illness"
 	},
 	{
@@ -461,7 +461,7 @@
 	},
 	{
 		"word": "injury",
-		"clue": "負傷",
+		"clue": "けが、負傷",
 		"clue_en": "physical harm to the body"
 	},
 	{
@@ -481,7 +481,7 @@
 	},
 	{
 		"word": "ocean",
-		"clue": "海洋",
+		"clue": "海洋、大洋",
 		"clue_en": "huge body of salt water covering most of earth"
 	},
 	{
@@ -501,7 +501,7 @@
 	},
 	{
 		"word": "nuclear",
-		"clue": "原子力の",
+		"clue": "原子力の、核の",
 		"clue_en": "of atomic energy from splitting atoms"
 	},
 	{
@@ -516,12 +516,12 @@
 	},
 	{
 		"word": "waste",
-		"clue": "廃棄物",
+		"clue": "廃棄物、ごみ",
 		"clue_en": "unwanted materials that are thrown away"
 	},
 	{
 		"word": "plastic",
-		"clue": "石油から作る合成樹脂",
+		"clue": "合成樹脂",
 		"clue_en": "light, strong synthetic material made from oil"
 	},
 	{
@@ -531,7 +531,7 @@
 	},
 	{
 		"word": "sustain",
-		"clue": "持続させる",
+		"clue": "持続させる、維持する",
 		"clue_en": "keep something going for a long time"
 	},
 	{
@@ -596,12 +596,12 @@
 	},
 	{
 		"word": "ticket",
-		"clue": "切符",
+		"clue": "切符、乗車券",
 		"clue_en": "small paper or card that allows entry or travel"
 	},
 	{
 		"word": "journey",
-		"clue": "旅",
+		"clue": "旅、旅行",
 		"clue_en": "a trip from one place to another"
 	},
 	{
@@ -626,7 +626,7 @@
 	},
 	{
 		"word": "gallery",
-		"clue": "画廊",
+		"clue": "画廊、美術館",
 		"clue_en": "a place where paintings are shown to the public"
 	},
 	{
@@ -651,7 +651,7 @@
 	},
 	{
 		"word": "audience",
-		"clue": "観客",
+		"clue": "観客、聴衆",
 		"clue_en": "people watching or listening to a show"
 	},
 	{
@@ -671,22 +671,22 @@
 	},
 	{
 		"word": "surgery",
-		"clue": "体を切って行う治療",
+		"clue": "手術",
 		"clue_en": "medical treatment by cutting open the body"
 	},
 	{
 		"word": "hygiene",
-		"clue": "清潔を保つこと",
+		"clue": "衛生",
 		"clue_en": "practices that keep you clean and healthy"
 	},
 	{
 		"word": "therapy",
-		"clue": "病気や障害の治療",
+		"clue": "療法、治療",
 		"clue_en": "treatment to cure an illness or disorder"
 	},
 	{
 		"word": "fatigue",
-		"clue": "心身の疲れ",
+		"clue": "疲労",
 		"clue_en": "extreme tiredness of body or mind"
 	},
 	{
@@ -696,107 +696,107 @@
 	},
 	{
 		"word": "diet",
-		"clue": "日々の食事内容",
+		"clue": "日常の食事",
 		"clue_en": "the food that a person usually eats"
 	},
 	{
 		"word": "remedy",
-		"clue": "病気を治す手段",
+		"clue": "治療法、改善策",
 		"clue_en": "something that cures an illness or problem"
 	},
 	{
 		"word": "wound",
-		"clue": "体の受けた傷",
+		"clue": "傷、負傷",
 		"clue_en": "injury where skin or flesh is cut or broken"
 	},
 	{
 		"word": "cure",
-		"clue": "病気を治すこと",
+		"clue": "治療法",
 		"clue_en": "a treatment that makes a sick person well"
 	},
 	{
 		"word": "molecule",
-		"clue": "物質を構成する最小単位",
+		"clue": "分子",
 		"clue_en": "the smallest unit of a substance keeping its properties"
 	},
 	{
 		"word": "particle",
-		"clue": "非常に小さな粒",
+		"clue": "粒子",
 		"clue_en": "very small piece of matter"
 	},
 	{
 		"word": "gravity",
-		"clue": "物体を引き寄せる力",
+		"clue": "重力",
 		"clue_en": "force that pulls objects toward each other"
 	},
 	{
 		"word": "friction",
-		"clue": "物体同士の擦れる抵抗",
+		"clue": "摩擦",
 		"clue_en": "force that resists one object moving over another"
 	},
 	{
 		"word": "electron",
-		"clue": "原子内の負の粒子",
+		"clue": "電子",
 		"clue_en": "tiny negatively charged piece inside an atom"
 	},
 	{
 		"word": "element",
-		"clue": "物質を構成する基本成分",
+		"clue": "元素",
 		"clue_en": "a pure substance made of one kind of atom"
 	},
 	{
 		"word": "theory",
-		"clue": "理屈による仮説体系",
+		"clue": "理論",
 		"clue_en": "system of ideas explaining facts through reasoning"
 	},
 	{
 		"word": "mineral",
-		"clue": "自然界の無機結晶",
+		"clue": "鉱物",
 		"clue_en": "natural solid substance found in rock or earth"
 	},
 	{
 		"word": "crystal",
-		"clue": "規則的に並んだ固体",
+		"clue": "結晶",
 		"clue_en": "solid with atoms arranged in an orderly pattern"
 	},
 	{
 		"word": "orbit",
-		"clue": "天体の回る道筋",
+		"clue": "軌道",
 		"clue_en": "curved path of an object circling a planet or star"
 	},
 	{
 		"word": "density",
-		"clue": "単位体積あたりの質量",
+		"clue": "密度",
 		"clue_en": "amount of mass in a given volume"
 	},
 	{
 		"word": "velocity",
-		"clue": "速さと向きをもつ量",
+		"clue": "速度",
 		"clue_en": "speed of something in a particular direction"
 	},
 	{
 		"word": "sewage",
-		"clue": "生活排水や汚水",
+		"clue": "下水、汚水",
 		"clue_en": "waste water and dirty liquid from homes and factories"
 	},
 	{
 		"word": "circuit",
-		"clue": "電流が流れる経路",
+		"clue": "回路",
 		"clue_en": "a closed path that electric current flows through"
 	},
 	{
 		"word": "module",
-		"clue": "機能単位の部品",
+		"clue": "構成単位",
 		"clue_en": "separate unit that forms part of a larger system"
 	},
 	{
 		"word": "protocol",
-		"clue": "通信の決まりごと",
+		"clue": "通信規約",
 		"clue_en": "set of rules for sending data between computers"
 	},
 	{
 		"word": "storage",
-		"clue": "データを蓄える装置",
+		"clue": "保管、記憶装置",
 		"clue_en": "device or space used for keeping data or items"
 	},
 	{
@@ -806,82 +806,82 @@
 	},
 	{
 		"word": "device",
-		"clue": "特定機能を持つ道具",
+		"clue": "装置",
 		"clue_en": "tool made for a specific function"
 	},
 	{
 		"word": "invent",
-		"clue": "新しい物を考え出す",
+		"clue": "発明する",
 		"clue_en": "create something new that did not exist before"
 	},
 	{
 		"word": "deficit",
-		"clue": "支出が収入を上回ること",
+		"clue": "赤字、不足額",
 		"clue_en": "amount by which spending is more than income"
 	},
 	{
 		"word": "surplus",
-		"clue": "余った分",
+		"clue": "余剰、黒字",
 		"clue_en": "amount left over after needs are met"
 	},
 	{
 		"word": "import",
-		"clue": "国外から商品を取り入れる",
+		"clue": "輸入する",
 		"clue_en": "to bring goods into a country from abroad"
 	},
 	{
 		"word": "tax",
-		"clue": "国や自治体に納める金",
+		"clue": "税、税金",
 		"clue_en": "money people must pay to the government"
 	},
 	{
 		"word": "wage",
-		"clue": "働いた対価として受け取る金",
+		"clue": "賃金",
 		"clue_en": "money paid to workers for their work"
 	},
 	{
 		"word": "labor",
-		"clue": "仕事をすること",
+		"clue": "労働",
 		"clue_en": "hard work, especially physical work"
 	},
 	{
 		"word": "scarce",
-		"clue": "数が少なく手に入りにくい",
+		"clue": "乏しい、不足した",
 		"clue_en": "hard to find; not enough in supply"
 	},
 	{
 		"word": "reform",
-		"clue": "制度を改めること",
+		"clue": "改革",
 		"clue_en": "change made to improve a system"
 	},
 	{
 		"word": "treaty",
-		"clue": "国同士の取り決め",
+		"clue": "条約",
 		"clue_en": "a formal agreement between countries"
 	},
 	{
 		"word": "famine",
-		"clue": "食糧不足による大飢饉",
+		"clue": "飢饉",
 		"clue_en": "a time when many people lack food"
 	},
 	{
 		"word": "hesitate",
-		"clue": "決断を迷う",
+		"clue": "ためらう",
 		"clue_en": "to pause before deciding or acting"
 	},
 	{
 		"word": "modest",
-		"clue": "控えめで出しゃばらない",
+		"clue": "謙虚な、控えめな",
 		"clue_en": "not proud or boastful about your abilities"
 	},
 	{
 		"word": "stubborn",
-		"clue": "自分の考えを曲げない",
+		"clue": "頑固な",
 		"clue_en": "refusing to change one's opinion or behavior"
 	},
 	{
 		"word": "evidence",
-		"clue": "事実を裏づける材料",
+		"clue": "証拠",
 		"clue_en": "facts that prove something is true"
 	}
 ]

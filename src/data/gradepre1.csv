@@ -4,23 +4,23 @@ gradepre1-001,SCULPT,彫刻する,"to shape stone, wood or clay into art",0,3,D
 gradepre1-001,SURVEY,調査,questions given to many people to gather information,0,5,D
 gradepre1-001,VERDICT,評決,a judgment decided by a jury in a trial,1,7,D
 gradepre1-001,FRAUD,詐欺,crime of cheating someone to get money or property,3,0,D
-gradepre1-001,FLAVOR,風味,the taste of food or drink,3,2,A
+gradepre1-001,FLAVOR,風味、味,the taste of food or drink,3,2,A
 gradepre1-001,APATHY,無関心,lack of interest or concern about things,5,0,A
-gradepre1-001,IMPORT,輸入,a product brought into a country from abroad,7,2,A
-gradepre1-002,CONFLICT,対立,a serious disagreement or fight between people or groups,0,0,A
-gradepre1-002,FRUGAL,質素な,careful not to waste money or resources,0,3,D
+gradepre1-001,IMPORT,輸入品,a product brought into a country from abroad,7,2,A
+gradepre1-002,CONFLICT,対立、紛争,a serious disagreement or fight between people or groups,0,0,A
+gradepre1-002,FRUGAL,質素な、倹約的な,careful not to waste money or resources,0,3,D
 gradepre1-002,PROFIT,利益,money gained after costs are paid,2,0,D
 gradepre1-002,BUDGET,予算,a plan for how much money to spend,2,2,A
 gradepre1-002,GALAXY,銀河,a huge system of billions of stars in space,2,5,D
-gradepre1-002,TEXTURE,食感,the way a surface feels to touch,2,7,D
+gradepre1-002,TEXTURE,手触り、質感,the way a surface feels to touch,2,7,D
 gradepre1-002,FUEL,燃料,a material burned to produce heat or power,5,0,A
 gradepre1-002,TREATY,条約,a formal written agreement between countries,7,0,A
-gradepre1-003,TRADE,貿易,buying and selling of goods or services,0,6,D
+gradepre1-003,TRADE,貿易、取引,buying and selling of goods or services,0,6,D
 gradepre1-003,GLACIER,氷河,a huge slow-moving mass of ice on land,1,0,A
 gradepre1-003,GRAVITY,重力,the force that pulls objects toward the earth,1,0,D
 gradepre1-003,INSOMNIA,不眠症,a condition of being unable to sleep,1,4,D
 gradepre1-003,BRIBE,賄賂,money or a gift given secretly to get a favor,3,2,D
-gradepre1-003,VERBOSE,冗長な,using more words than are needed,4,0,A
+gradepre1-003,VERBOSE,冗長な、くどい,using more words than are needed,4,0,A
 gradepre1-003,BOND,債券,a debt certificate paying fixed interest to its holder,6,2,A
 gradepre1-003,WAGE,賃金,money paid regularly for work done,8,3,A
 gradepre1-004,MICROBE,微生物,a tiny living organism seen only with a lens,0,3,D
@@ -28,76 +28,76 @@ gradepre1-004,APPETITE,食欲,a desire for food,0,5,D
 gradepre1-004,DISASTER,災害,a sudden event causing great damage or loss,1,1,D
 gradepre1-004,ENZYME,酵素,a protein that speeds up chemical reactions in living things,2,7,D
 gradepre1-004,SURGEON,外科医,a doctor who performs operations,3,1,A
-gradepre1-004,SUBSIDY,政府補助金,money a government gives to help an industry,5,1,A
-gradepre1-004,AROMA,香り,a pleasant smell,8,0,A
+gradepre1-004,SUBSIDY,補助金,money a government gives to help an industry,5,1,A
+gradepre1-004,AROMA,香り、芳香,a pleasant smell,8,0,A
 gradepre1-005,EVACUATE,避難する,to leave a dangerous place for safety,0,2,D
 gradepre1-005,NOVEL,小説,a long fictional story in a book,1,0,A
-gradepre1-005,LENIENT,寛大な,not strict in punishing or judging,1,4,D
-gradepre1-005,MUSEUM,博物館,a building where art or historical objects are displayed,1,7,D
+gradepre1-005,LENIENT,寛大な、甘い,not strict in punishing or judging,1,4,D
+gradepre1-005,MUSEUM,博物館、美術館,a building where art or historical objects are displayed,1,7,D
 gradepre1-005,CENSUS,国勢調査,an official count of a country's population,3,2,A
-gradepre1-005,MEAGER,乏しい,small in amount and not enough,5,0,A
-gradepre1-005,MENTOR,指導者,a trusted adviser who guides a less experienced person,7,1,A
+gradepre1-005,MEAGER,乏しい、わずかな,small in amount and not enough,5,0,A
+gradepre1-005,MENTOR,指導者、助言者,a trusted adviser who guides a less experienced person,7,1,A
 gradepre1-006,CLIMATE,気候,the typical weather of a place over many years,0,5,D
-gradepre1-006,REMEDY,治療法,a treatment that cures or relieves an illness,0,7,D
+gradepre1-006,REMEDY,治療法、治療薬,a treatment that cures or relieves an illness,0,7,D
 gradepre1-006,VIRUS,病気を起こす微小な病原体,a tiny infectious agent that causes disease,1,0,D
-gradepre1-006,VESSEL,船舶,a ship or large boat,1,0,A
+gradepre1-006,VESSEL,船、船舶,a ship or large boat,1,0,A
 gradepre1-006,REFORM,改革,a change made to improve a system,3,0,A
 gradepre1-006,FAMINE,飢饉,a period when many people starve for lack of food,3,2,D
 gradepre1-006,SYMPATHY,同情,feeling of care for another's suffering,5,0,A
-gradepre1-006,SPECIES,生物の種,a group of living things that can breed together,8,0,A
+gradepre1-006,SPECIES,種,a group of living things that can breed together,8,0,A
 gradepre1-007,STERILE,無菌の,completely free of germs,0,0,A
-gradepre1-007,SLUMP,不況,a sharp fall in business or the economy,0,0,D
-gradepre1-007,ECOLOGY,生態系,the study of living things and their environment,0,6,D
+gradepre1-007,SLUMP,不況、不振,a sharp fall in business or the economy,0,0,D
+gradepre1-007,ECOLOGY,生態学,the study of living things and their environment,0,6,D
 gradepre1-007,CANDID,率直な,honest and open in speech,2,2,D
-gradepre1-007,TSUNAMI,津波,a huge sea wave caused by an earthquake,2,4,D
+gradepre1-007,TSUNAMI,地震で起こる大波,a huge sea wave caused by an earthquake,2,4,D
 gradepre1-007,NEURON,神経細胞,a cell that carries nerve signals in the brain,4,2,A
 gradepre1-007,PRIVACY,私生活,the state of being free from public attention,6,0,A
-gradepre1-007,BIAS,偏り,an unfair preference for or against something,8,3,A
+gradepre1-007,BIAS,偏見、偏り,an unfair preference for or against something,8,3,A
 gradepre1-008,HABITAT,生息地,the natural home of a plant or animal,0,5,D
 gradepre1-008,HOBBY,趣味,an activity done for fun in free time,1,0,D
 gradepre1-008,HESITANT,ためらいがちな,slow to act because of doubt,1,0,A
-gradepre1-008,PLEDGE,誓約,a serious promise to do something,3,2,D
-gradepre1-008,GENOME,生物の全遺伝情報,the full set of DNA instructions in an organism,3,7,D
+gradepre1-008,PLEDGE,誓約、公約,a serious promise to do something,3,2,D
+gradepre1-008,GENOME,全遺伝情報,the full set of DNA instructions in an organism,3,7,D
 gradepre1-008,BALLOT,投票用紙,a paper used to vote secretly,4,0,A
 gradepre1-008,DEBT,借金,money owed to a lender,6,2,A
 gradepre1-008,LEISURE,余暇,free time when one is not working,8,1,A
 gradepre1-009,JUSTICE,正義、司法,fair treatment under law; the legal system,0,0,A
-gradepre1-009,CARGO,積荷,"goods transported by a ship, plane, or truck",0,5,D
+gradepre1-009,CARGO,積荷、貨物,"goods transported by a ship, plane, or truck",0,5,D
 gradepre1-009,CALORIE,食べ物の熱量の単位,unit measuring the energy in food,2,1,A
-gradepre1-009,GENRE,作品の種類・分野,"a category of art, music or literature",3,0,D
+gradepre1-009,GENRE,分野、部門,"a category of art, music or literature",3,0,D
 gradepre1-009,EROSION,侵食,gradual wearing away of land by water or wind,4,0,A
-gradepre1-009,SURGE,急増,a sudden large increase,4,3,D
+gradepre1-009,SURGE,急増、急騰,a sudden large increase,4,3,D
 gradepre1-009,RUMOR,うわさ,"a story spread by people, maybe untrue",6,3,A
 gradepre1-009,FREEDOM,自由,the power to act without restraint or control,8,1,A
-gradepre1-010,HUMBLE,謙虚な,"modest, not proud or boastful",0,2,D
-gradepre1-010,ARROGANT,傲慢な,showing too much pride and looking down on others,0,6,D
+gradepre1-010,HUMBLE,謙虚な、控えめな,"modest, not proud or boastful",0,2,D
+gradepre1-010,ARROGANT,傲慢な、横柄な,showing too much pride and looking down on others,0,6,D
 gradepre1-010,CULTURE,文化,"the customs, arts and beliefs of a society",1,1,A
-gradepre1-010,LAVISH,豪華な,extremely expensive and luxurious,2,0,D
-gradepre1-010,AMBITION,野心,a strong desire to achieve success or power,3,0,A
+gradepre1-010,LAVISH,豪華な、ぜいたくな,extremely expensive and luxurious,2,0,D
+gradepre1-010,AMBITION,野心、大望,a strong desire to achieve success or power,3,0,A
 gradepre1-010,THEORY,理論,a general idea explaining how something works,3,4,D
-gradepre1-010,LOAN,融資,"money provided by a bank, to be paid back later",6,3,A
+gradepre1-010,LOAN,貸付金、融資,"money provided by a bank, to be paid back later",6,3,A
 gradepre1-010,ALLY,同盟国,a nation joined with another in a common cause,8,1,A
 gradepre1-011,EVIDENCE,証拠,facts or objects that prove something is true,0,1,D
 gradepre1-011,EXPORT,輸出,sending goods abroad for sale,0,1,A
 gradepre1-011,PENSION,年金,regular payment received after leaving work,0,3,D
-gradepre1-011,WITNESS,目撃者,person who saw an event happen,2,0,A
+gradepre1-011,WITNESS,目撃者、証人,person who saw an event happen,2,0,A
 gradepre1-011,SCHOLAR,学者,a person who studies a subject in depth,2,6,D
 gradepre1-011,SCANDAL,醜聞,shocking event that damages a person's reputation,6,0,A
 gradepre1-011,HAZARD,危険,something that may cause harm or danger,8,2,A
-gradepre1-012,TYRANNY,専制政治,cruel rule by a single powerful ruler,0,0,A
+gradepre1-012,TYRANNY,専制政治、暴政,cruel rule by a single powerful ruler,0,0,A
 gradepre1-012,TESTIFY,証言する,to make a formal statement in court,0,0,D
 gradepre1-012,ASTEROID,小惑星,small rocky body orbiting the sun,0,3,D
 gradepre1-012,RELAPSE,再発,return of an illness after recovering,2,7,D
-gradepre1-012,RETIRE,退職する,"to stop working permanently, usually due to age",3,2,A
+gradepre1-012,RETIRE,引退する、退職する,"to stop working permanently, usually due to age",3,2,A
 gradepre1-012,FLOOD,洪水,a large amount of water covering land,5,0,A
 gradepre1-012,TEDIOUS,退屈な,"boring and slow, lasting too long",7,1,A
 gradepre1-013,ETHICS,倫理,principles of right and wrong in conduct,0,0,D
 gradepre1-013,CURB,抑制する,to restrain or limit something harmful,0,2,D
-gradepre1-013,PASTIME,娯楽,activity done for fun in one's spare time,1,5,D
+gradepre1-013,PASTIME,娯楽、気晴らし,activity done for fun in one's spare time,1,5,D
 gradepre1-013,FELONY,重罪,"serious crime, more severe than a misdemeanor",1,7,D
 gradepre1-013,HERITAGE,遺産,traditions and buildings handed down from the past,2,0,A
 gradepre1-013,SANCTION,制裁,a penalty or restriction imposed on a nation,5,0,A
-gradepre1-013,THRIVE,繁栄する,to grow strongly and flourish,7,0,A
+gradepre1-013,THRIVE,繁栄する、栄える,to grow strongly and flourish,7,0,A
 gradepre1-014,DROUGHT,干ばつ,long period with little or no rain,0,0,D
 gradepre1-014,DILEMMA,板ばさみ,a difficult choice between two bad options,0,0,A
 gradepre1-014,HARVEST,収穫,the gathering of ripe crops,1,7,D
@@ -105,15 +105,15 @@ gradepre1-014,PROTEIN,たんぱく質,substance in meat and beans that builds mu
 gradepre1-014,HARBOR,港,sheltered area of water where ships dock,3,2,A
 gradepre1-014,HESITATE,ためらう,to pause because one is unsure,5,0,A
 gradepre1-014,EXTINCT,絶滅した,no longer living; having died out entirely,7,1,A
-gradepre1-015,STOCK,株式,"share of ownership in a company, bought and sold",0,0,D
+gradepre1-015,STOCK,株、株式,"share of ownership in a company, bought and sold",0,0,D
 gradepre1-015,ABUNDANT,豊富な,existing in large amounts; plentiful,0,2,D
-gradepre1-015,ASYLUM,亡命,protection given to refugees fleeing danger,0,2,A
+gradepre1-015,ASYLUM,亡命、保護,protection given to refugees fleeing danger,0,2,A
 gradepre1-015,SINCERE,誠実な,honest and genuine in feelings and speech,2,4,D
 gradepre1-015,CONCISE,簡潔な,"brief and clear, using few words",3,0,A
 gradepre1-015,VACCINE,予防接種の薬,medicine given to prevent a disease,5,1,A
 gradepre1-015,TARIFF,関税,tax on goods brought across a border,7,2,A
 gradepre1-016,MARKET,市場,place or system where goods are bought and sold,0,3,D
-gradepre1-016,OATH,誓い,a solemn promise to be true or faithful,0,7,D
+gradepre1-016,OATH,誓い、宣誓,a solemn promise to be true or faithful,0,7,D
 gradepre1-016,NUTRIENT,栄養素,substance a living thing needs to grow,2,0,A
 gradepre1-016,EMBASSY,大使館,office of a diplomat representing a country abroad,2,5,D
 gradepre1-016,ERODE,侵食する,to gradually wear away rock or soil,4,1,D
@@ -124,24 +124,24 @@ gradepre1-017,POLLUTE,汚染する,"make air, water, or soil dirty with harmful 
 gradepre1-017,HARMONY,調和,peaceful agreement among people or groups,1,0,A
 gradepre1-017,REFUGEE,難民,person who flees home to escape war or persecution,2,7,D
 gradepre1-017,WILDLIFE,野生生物,animals and plants living freely in nature,3,0,A
-gradepre1-017,MERGER,企業合併,joining of two companies into one,6,0,A
+gradepre1-017,MERGER,合併,joining of two companies into one,6,0,A
 gradepre1-017,FERTILE,肥沃な,producing abundant crops or offspring,8,1,A
-gradepre1-018,VIVID,鮮明な,very bright or clear in color or memory,0,0,A
-gradepre1-018,DISPUTE,論争,"argument or disagreement, often a formal one",0,4,D
-gradepre1-018,TRANQUIL,穏やかな,"calm, quiet, and peaceful",1,6,D
+gradepre1-018,VIVID,鮮やかな、鮮明な,very bright or clear in color or memory,0,0,A
+gradepre1-018,DISPUTE,論争、紛争,"argument or disagreement, often a formal one",0,4,D
+gradepre1-018,TRANQUIL,静かな、穏やかな,"calm, quiet, and peaceful",1,6,D
 gradepre1-018,CENSOR,検閲する,"examine and remove parts of books, films, or news",2,1,A
 gradepre1-018,ELOQUENT,雄弁な,good at speaking clearly and persuasively,4,0,A
-gradepre1-018,REVENUE,歳入,income received by a government or business,6,1,A
+gradepre1-018,REVENUE,歳入、収益,income received by a government or business,6,1,A
 gradepre1-018,HOSTILE,敵対的な,unfriendly and ready to fight or oppose,8,1,A
-gradepre1-019,ANXIOUS,不安な,worried and nervous about something uncertain,0,1,A
+gradepre1-019,ANXIOUS,不安な、心配な,worried and nervous about something uncertain,0,1,A
 gradepre1-019,OBESITY,肥満,"condition of being extremely overweight, a health problem",0,5,D
 gradepre1-019,SYLLABUS,授業計画,outline of topics covered in a course,0,7,D
-gradepre1-019,PASTIME,娯楽,activity done for fun in one's spare time,1,0,D
+gradepre1-019,PASTIME,娯楽、気晴らし,activity done for fun in one's spare time,1,0,D
 gradepre1-019,POVERTY,貧困,state of having little money and few possessions,2,3,D
 gradepre1-019,FOSSIL,化石,remains or traces of ancient plants or animals in rock,3,2,A
 gradepre1-019,INVEST,投資する,put money into a business or property to earn profit,5,0,A
 gradepre1-020,MIGRATE,移住する,move from one country or region to live elsewhere,0,3,D
-gradepre1-020,DURABLE,耐久性のある,strong and able to last a long time,0,7,D
+gradepre1-020,DURABLE,耐久性のある、丈夫な,strong and able to last a long time,0,7,D
 gradepre1-020,BANKRUPT,破産した,legally declared unable to pay one's debts,1,5,D
 gradepre1-020,TEDIOUS,退屈な,"boring and slow, lasting too long",2,1,D
 gradepre1-020,NEURON,神経細胞,a cell that carries nerve signals in the brain,3,0,A
@@ -149,20 +149,20 @@ gradepre1-020,MOLECULE,分子,smallest unit of a substance made of atoms bonded 
 gradepre1-020,SENATE,上院,upper house of a national legislature,8,1,A
 gradepre1-021,PENSION,年金,regular payment received after leaving work,0,0,A
 gradepre1-021,SCANDAL,醜聞,shocking event that damages a person's reputation,0,3,D
-gradepre1-021,DELICACY,珍味,"rare, expensive, or special food",1,7,D
+gradepre1-021,DELICACY,珍味、ごちそう,"rare, expensive, or special food",1,7,D
 gradepre1-021,FRAGILE,壊れやすい,easily broken or damaged,2,1,A
 gradepre1-021,INVEST,投資する,put money into a business or property to earn profit,2,5,D
 gradepre1-021,SENATE,上院,upper house of a national legislature,5,0,A
-gradepre1-021,SMOG,大気汚染の霧,"thick, dirty haze of air over a city",5,0,D
+gradepre1-021,SMOG,都市を覆う汚れた霧,"thick, dirty haze of air over a city",5,0,D
 gradepre1-022,WILDLIFE,野生生物,animals and plants living freely in nature,0,3,D
 gradepre1-022,HESITATE,ためらう,to pause because one is unsure,0,7,D
-gradepre1-022,ANXIOUS,不安な,worried and nervous about something uncertain,1,1,D
+gradepre1-022,ANXIOUS,不安な、心配な,worried and nervous about something uncertain,1,1,D
 gradepre1-022,ANALYSIS,分析,detailed examination of something to understand it,2,0,A
 gradepre1-022,SYMPTOM,症状,sign of illness felt or noticed in the body,2,5,D
 gradepre1-022,DIPLOMAT,外交官,official who represents a country abroad,4,0,A
 gradepre1-022,ERODE,侵食する,to gradually wear away rock or soil,7,3,A
 gradepre1-023,QUANTUM,量子,smallest possible unit of energy in physics,0,1,D
-gradepre1-023,OATH,誓い,a solemn promise to be true or faithful,0,4,A
+gradepre1-023,OATH,誓い、宣誓,a solemn promise to be true or faithful,0,4,A
 gradepre1-023,HARMONY,調和,peaceful agreement among people or groups,0,7,D
 gradepre1-023,BALLOT,投票用紙,a paper used to vote secretly,2,0,A
 gradepre1-023,LECTURE,講義,talk given to teach a class or audience,2,3,D
@@ -174,51 +174,51 @@ gradepre1-024,VOLCANO,火山,mountain with an opening that erupts lava and ash,1
 gradepre1-024,VIRUS,病気を起こす微小な病原体,a tiny infectious agent that causes disease,1,1,D
 gradepre1-024,ASTEROID,小惑星,small rocky body orbiting the sun,1,5,D
 gradepre1-024,PROFIT,利益,money gained after costs are paid,3,0,A
-gradepre1-024,FLAVOR,風味,the taste of food or drink,3,3,D
-gradepre1-024,MAJORITY,過半数,more than half of a group,7,0,A
+gradepre1-024,FLAVOR,風味、味,the taste of food or drink,3,3,D
+gradepre1-024,MAJORITY,過半数、大多数,more than half of a group,7,0,A
 gradepre1-025,REFORM,改革,a change made to improve a system,0,2,A
 gradepre1-025,FRAGILE,壊れやすい,easily broken or damaged,0,4,D
 gradepre1-025,CLIMATE,気候,the typical weather of a place over many years,2,2,D
 gradepre1-025,DILIGENT,勤勉な,careful and hardworking in doing one's work,3,0,A
 gradepre1-025,DEBT,借金,money owed to a lender,3,0,D
 gradepre1-025,TREATY,条約,a formal written agreement between countries,3,7,D
-gradepre1-025,TRADE,貿易,buying and selling of goods or services,6,0,A
-gradepre1-025,PENALTY,刑罰,punishment for breaking a law or rule,8,1,A
-gradepre1-026,VESSEL,船舶,a ship or large boat,0,0,A
-gradepre1-026,EMISSION,排出,gas or substance released into the air,0,4,D
-gradepre1-026,GENRE,作品の種類・分野,"a category of art, music or literature",1,7,D
+gradepre1-025,TRADE,貿易、取引,buying and selling of goods or services,6,0,A
+gradepre1-025,PENALTY,罰、刑罰,punishment for breaking a law or rule,8,1,A
+gradepre1-026,VESSEL,船、船舶,a ship or large boat,0,0,A
+gradepre1-026,EMISSION,排出、排出物,gas or substance released into the air,0,4,D
+gradepre1-026,GENRE,分野、部門,"a category of art, music or literature",1,7,D
 gradepre1-026,PARTICLE,粒子,very small piece of matter,2,0,A
 gradepre1-026,DISASTER,災害,a sudden event causing great damage or loss,4,0,A
-gradepre1-026,SURGE,急増,a sudden large increase,4,2,D
+gradepre1-026,SURGE,急増、急騰,a sudden large increase,4,2,D
 gradepre1-026,HARBOR,港,sheltered area of water where ships dock,6,0,A
-gradepre1-027,SLUMP,不況,a sharp fall in business or the economy,0,0,D
+gradepre1-027,SLUMP,不況、不振,a sharp fall in business or the economy,0,0,D
 gradepre1-027,FERTILE,肥沃な,producing abundant crops or offspring,0,7,D
 gradepre1-027,FAMINE,飢饉,a period when many people starve for lack of food,1,2,A
 gradepre1-027,IMMUNITY,免疫,body's ability to resist disease,1,5,D
-gradepre1-027,MUSEUM,博物館,a building where art or historical objects are displayed,3,0,A
+gradepre1-027,MUSEUM,博物館、美術館,a building where art or historical objects are displayed,3,0,A
 gradepre1-027,FUEL,燃料,a material burned to produce heat or power,5,2,D
 gradepre1-027,CUISINE,料理,style of cooking characteristic of a country or region,6,1,A
 gradepre1-027,GALAXY,銀河,a huge system of billions of stars in space,8,0,A
 gradepre1-028,POLLUTE,汚染する,"make air, water, or soil dirty with harmful substances",0,1,A
-gradepre1-028,LOAN,融資,"money provided by a bank, to be paid back later",0,3,D
-gradepre1-028,ECOLOGY,生態系,the study of living things and their environment,0,7,D
+gradepre1-028,LOAN,貸付金、融資,"money provided by a bank, to be paid back later",0,3,D
+gradepre1-028,ECOLOGY,生態学,the study of living things and their environment,0,7,D
 gradepre1-028,EXTINCT,絶滅した,no longer living; having died out entirely,1,0,D
-gradepre1-028,SURPLUS,黒字,amount left over after needs are met,2,5,D
-gradepre1-028,TRANQUIL,穏やかな,"calm, quiet, and peaceful",3,0,A
-gradepre1-028,ASYLUM,亡命,protection given to refugees fleeing danger,3,2,D
+gradepre1-028,SURPLUS,余剰、黒字,amount left over after needs are met,2,5,D
+gradepre1-028,TRANQUIL,静かな、穏やかな,"calm, quiet, and peaceful",3,0,A
+gradepre1-028,ASYLUM,亡命、保護,protection given to refugees fleeing danger,3,2,D
 gradepre1-028,ALLY,同盟国,a nation joined with another in a common cause,6,4,A
 gradepre1-029,MIGRATE,移住する,move from one country or region to live elsewhere,0,1,D
 gradepre1-029,TARIFF,関税,tax on goods brought across a border,0,7,D
 gradepre1-029,SANCTION,制裁,a penalty or restriction imposed on a nation,1,3,D
 gradepre1-029,MINORITY,少数派,"smaller part of a group, less than half",1,5,D
 gradepre1-029,GLACIER,氷河,a huge slow-moving mass of ice on land,2,1,A
-gradepre1-029,DEFICIT,財政赤字,amount by which spending is greater than income,6,0,A
+gradepre1-029,DEFICIT,赤字、不足額,amount by which spending is greater than income,6,0,A
 gradepre1-029,ENZYME,酵素,a protein that speeds up chemical reactions in living things,8,2,A
 gradepre1-030,NOVEL,小説,a long fictional story in a book,0,1,A
 gradepre1-030,LEISURE,余暇,free time when one is not working,0,5,D
-gradepre1-030,LENIENT,寛大な,not strict in punishing or judging,0,7,D
+gradepre1-030,LENIENT,寛大な、甘い,not strict in punishing or judging,0,7,D
 gradepre1-030,LECTURE,講義,talk given to teach a class or audience,1,0,D
 gradepre1-030,ELECTION,選挙,formal vote to choose people for public office,2,0,A
 gradepre1-030,CONCISE,簡潔な,"brief and clear, using few words",2,3,D
-gradepre1-030,RETIRE,退職する,"to stop working permanently, usually due to age",6,0,A
-gradepre1-030,PLEDGE,誓約,a serious promise to do something,8,1,A
+gradepre1-030,RETIRE,引退する、退職する,"to stop working permanently, usually due to age",6,0,A
+gradepre1-030,PLEDGE,誓約、公約,a serious promise to do something,8,1,A

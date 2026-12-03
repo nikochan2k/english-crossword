@@ -36,7 +36,7 @@
 	},
 	{
 		"word": "anxious",
-		"clue": "心配な",
+		"clue": "心配な、不安な",
 		"clue_en": "feeling worried about something that might happen"
 	},
 	{
@@ -56,7 +56,7 @@
 	},
 	{
 		"word": "bonus",
-		"clue": "特別手当",
+		"clue": "賞与、特別手当",
 		"clue_en": "extra money given as a reward"
 	},
 	{
@@ -76,37 +76,37 @@
 	},
 	{
 		"word": "calm",
-		"clue": "穏やかな",
+		"clue": "穏やかな、落ち着いた",
 		"clue_en": "quiet and peaceful; not nervous or upset"
 	},
 	{
 		"word": "capacity",
-		"clue": "収容能力",
+		"clue": "収容能力、容量",
 		"clue_en": "the largest amount a place can hold"
 	},
 	{
 		"word": "cargo",
-		"clue": "積み荷",
+		"clue": "積み荷、貨物",
 		"clue_en": "goods moved by ship, plane, or truck"
 	},
 	{
 		"word": "cautious",
-		"clue": "用心深い",
+		"clue": "用心深い、慎重な",
 		"clue_en": "careful to avoid danger or risk"
 	},
 	{
 		"word": "ceremony",
-		"clue": "式典",
+		"clue": "式典、儀式",
 		"clue_en": "a formal event held for a special occasion"
 	},
 	{
 		"word": "chamber",
-		"clue": "議場",
+		"clue": "議場、議院",
 		"clue_en": "room where a lawmaking group meets"
 	},
 	{
 		"word": "chemical",
-		"clue": "化学物質",
+		"clue": "化学物質、化学薬品",
 		"clue_en": "a substance made in a lab or factory"
 	},
 	{
@@ -116,7 +116,7 @@
 	},
 	{
 		"word": "rival",
-		"clue": "競争相手",
+		"clue": "競争相手、好敵手",
 		"clue_en": "person who competes with you for the same goal"
 	},
 	{
@@ -131,7 +131,7 @@
 	},
 	{
 		"word": "contrast",
-		"clue": "対照",
+		"clue": "対照、対比",
 		"clue_en": "a clear difference between two things"
 	},
 	{
@@ -146,17 +146,17 @@
 	},
 	{
 		"word": "defend",
-		"clue": "守る",
+		"clue": "守る、防御する",
 		"clue_en": "to protect someone or something from harm or attack"
 	},
 	{
 		"word": "delicate",
-		"clue": "繊細な",
+		"clue": "繊細な、壊れやすい",
 		"clue_en": "easily damaged and very fine or gentle"
 	},
 	{
 		"word": "deliver",
-		"clue": "届ける",
+		"clue": "届ける、配達する",
 		"clue_en": "to take goods or letters to a place"
 	},
 	{
@@ -166,12 +166,12 @@
 	},
 	{
 		"word": "describe",
-		"clue": "描写する",
+		"clue": "描写する、説明する",
 		"clue_en": "tell in words what something is like"
 	},
 	{
 		"word": "disaster",
-		"clue": "災害",
+		"clue": "災害、惨事",
 		"clue_en": "a sudden event that causes great damage or loss"
 	},
 	{
@@ -196,17 +196,17 @@
 	},
 	{
 		"word": "emerge",
-		"clue": "現れる",
+		"clue": "現れる、出てくる",
 		"clue_en": "come out from a hidden or closed place"
 	},
 	{
 		"word": "fragile",
-		"clue": "壊れやすい",
+		"clue": "壊れやすい、もろい",
 		"clue_en": "easily broken or damaged"
 	},
 	{
 		"word": "vital",
-		"clue": "不可欠な",
+		"clue": "不可欠な、極めて重要な",
 		"clue_en": "absolutely necessary; very important"
 	},
 	{
@@ -241,7 +241,7 @@
 	},
 	{
 		"word": "fortune",
-		"clue": "財産",
+		"clue": "財産、富",
 		"clue_en": "a large amount of money or property"
 	},
 	{
@@ -261,7 +261,7 @@
 	},
 	{
 		"word": "hostile",
-		"clue": "敵対的な",
+		"clue": "敵対的な、敵意のある",
 		"clue_en": "unfriendly and ready to fight or argue"
 	},
 	{
@@ -271,7 +271,7 @@
 	},
 	{
 		"word": "imitate",
-		"clue": "真似する",
+		"clue": "真似する、模倣する",
 		"clue_en": "to copy what someone else does"
 	},
 	{
@@ -281,17 +281,17 @@
 	},
 	{
 		"word": "incident",
-		"clue": "出来事",
+		"clue": "出来事、事件",
 		"clue_en": "an event, especially one that is unpleasant or unusual"
 	},
 	{
 		"word": "indicate",
-		"clue": "示す",
+		"clue": "示す、指し示す",
 		"clue_en": "to show or point out something"
 	},
 	{
 		"word": "infant",
-		"clue": "乳児",
+		"clue": "乳児、幼児",
 		"clue_en": "very young child or baby"
 	},
 	{
@@ -301,7 +301,7 @@
 	},
 	{
 		"word": "innocent",
-		"clue": "無実の",
+		"clue": "無実の、潔白な",
 		"clue_en": "not guilty of a crime"
 	},
 	{
@@ -316,7 +316,7 @@
 	},
 	{
 		"word": "label",
-		"clue": "品名などの表示札",
+		"clue": "札、貼り札",
 		"clue_en": "small tag giving information about a product"
 	},
 	{
@@ -346,7 +346,7 @@
 	},
 	{
 		"word": "obvious",
-		"clue": "明白な",
+		"clue": "明白な、明らかな",
 		"clue_en": "easy to see or understand"
 	},
 	{
@@ -371,7 +371,7 @@
 	},
 	{
 		"word": "preserve",
-		"clue": "保存する",
+		"clue": "保存する、保護する",
 		"clue_en": "to keep something safe from decay or damage"
 	},
 	{
@@ -381,22 +381,22 @@
 	},
 	{
 		"word": "prompt",
-		"clue": "迅速な",
+		"clue": "迅速な、即座の",
 		"clue_en": "done quickly and without delay"
 	},
 	{
 		"word": "rapid",
-		"clue": "急速な",
+		"clue": "急速な、速い",
 		"clue_en": "very fast"
 	},
 	{
 		"word": "reject",
-		"clue": "拒絶する",
+		"clue": "拒絶する、拒否する",
 		"clue_en": "refuse to accept or agree to something"
 	},
 	{
 		"word": "remedy",
-		"clue": "治療法",
+		"clue": "治療法、治療薬",
 		"clue_en": "medicine or treatment that cures an illness"
 	},
 	{
@@ -406,12 +406,12 @@
 	},
 	{
 		"word": "deficit",
-		"clue": "赤字・不足額",
+		"clue": "赤字、不足額",
 		"clue_en": "the amount by which spending is more than income"
 	},
 	{
 		"word": "tariff",
-		"clue": "輸入品にかける税",
+		"clue": "関税",
 		"clue_en": "a tax charged on goods imported from abroad"
 	},
 	{
@@ -421,7 +421,7 @@
 	},
 	{
 		"word": "invest",
-		"clue": "資金を出して増やす",
+		"clue": "投資する",
 		"clue_en": "to put money into something to get more money back later"
 	},
 	{
@@ -431,7 +431,7 @@
 	},
 	{
 		"word": "revenue",
-		"clue": "歳入・総収入",
+		"clue": "歳入、収入",
 		"clue_en": "total income of a government or company"
 	},
 	{
@@ -456,32 +456,32 @@
 	},
 	{
 		"word": "export",
-		"clue": "輸出",
+		"clue": "輸出品",
 		"clue_en": "goods sold to another country"
 	},
 	{
 		"word": "surplus",
-		"clue": "黒字・余剰",
+		"clue": "黒字、余剰",
 		"clue_en": "an extra amount left over after all needs are met"
 	},
 	{
 		"word": "device",
-		"clue": "機器",
+		"clue": "装置、機器",
 		"clue_en": "machine or tool made for a special purpose"
 	},
 	{
 		"word": "sensor",
-		"clue": "感知装置",
+		"clue": "感知器",
 		"clue_en": "a device that detects heat, light, or movement"
 	},
 	{
 		"word": "robot",
-		"clue": "自動で動く機械",
+		"clue": "自分で作業する機械",
 		"clue_en": "a machine that can do tasks by itself"
 	},
 	{
 		"word": "signal",
-		"clue": "信号",
+		"clue": "信号、合図",
 		"clue_en": "a light or sound that gives a warning"
 	},
 	{
@@ -496,22 +496,22 @@
 	},
 	{
 		"word": "network",
-		"clue": "通信でつながる網",
+		"clue": "通信網",
 		"clue_en": "a group of computers connected together"
 	},
 	{
 		"word": "software",
-		"clue": "コンピュータの動作指示",
+		"clue": "コンピュータを動かす命令",
 		"clue_en": "digital instructions that make a computer work"
 	},
 	{
 		"word": "wireless",
-		"clue": "ケーブルを使わない",
+		"clue": "無線の",
 		"clue_en": "using radio signals rather than cables"
 	},
 	{
 		"word": "browser",
-		"clue": "ウェブを閲覧する道具",
+		"clue": "ウェブページを見る道具",
 		"clue_en": "a program used to view web pages"
 	},
 	{
@@ -526,12 +526,12 @@
 	},
 	{
 		"word": "storage",
-		"clue": "データの保管場所",
+		"clue": "保管場所、記憶装置",
 		"clue_en": "a place where data or files are kept"
 	},
 	{
 		"word": "upload",
-		"clue": "データを送信する",
+		"clue": "ネットへデータを送る",
 		"clue_en": "send data from your computer to a network"
 	},
 	{
@@ -541,7 +541,7 @@
 	},
 	{
 		"word": "module",
-		"clue": "まとまった機能単位",
+		"clue": "構成単位",
 		"clue_en": "a separate unit that is part of a larger system"
 	},
 	{
@@ -556,12 +556,12 @@
 	},
 	{
 		"word": "tutor",
-		"clue": "家庭教師",
+		"clue": "家庭教師、個人教師",
 		"clue_en": "a private teacher who helps one student"
 	},
 	{
 		"word": "diploma",
-		"clue": "修了証書",
+		"clue": "卒業証書、修了証書",
 		"clue_en": "official paper showing you finished a school course"
 	},
 	{
@@ -571,7 +571,7 @@
 	},
 	{
 		"word": "essay",
-		"clue": "小論文",
+		"clue": "小論文、随筆",
 		"clue_en": "short piece of writing on one subject"
 	},
 	{
@@ -586,7 +586,7 @@
 	},
 	{
 		"word": "literacy",
-		"clue": "読み書きの能力",
+		"clue": "読み書き能力",
 		"clue_en": "the ability to read and write"
 	},
 	{
@@ -606,7 +606,7 @@
 	},
 	{
 		"word": "resource",
-		"clue": "資源・教材",
+		"clue": "資源、教材",
 		"clue_en": "materials or supplies that help people learn or work"
 	},
 	{
@@ -616,12 +616,12 @@
 	},
 	{
 		"word": "seminar",
-		"clue": "演習・ゼミ",
+		"clue": "演習",
 		"clue_en": "a class where students discuss a topic with a teacher"
 	},
 	{
 		"word": "ambition",
-		"clue": "大志・野心",
+		"clue": "野心、大志",
 		"clue_en": "a strong wish to achieve great success"
 	},
 	{
@@ -631,7 +631,7 @@
 	},
 	{
 		"word": "rhythm",
-		"clue": "拍子の流れ",
+		"clue": "拍子、律動",
 		"clue_en": "a regular pattern of beats in music"
 	},
 	{
@@ -641,7 +641,7 @@
 	},
 	{
 		"word": "harmony",
-		"clue": "和音・調和",
+		"clue": "調和、和音",
 		"clue_en": "pleasing combination of musical notes sounding together"
 	},
 	{
@@ -651,7 +651,7 @@
 	},
 	{
 		"word": "tempo",
-		"clue": "速度・テンポ",
+		"clue": "曲を演奏する速さ",
 		"clue_en": "the speed at which a piece of music is played"
 	},
 	{
@@ -666,12 +666,12 @@
 	},
 	{
 		"word": "vocal",
-		"clue": "声の・歌の",
+		"clue": "声の",
 		"clue_en": "relating to the voice; spoken or sung"
 	},
 	{
 		"word": "album",
-		"clue": "作品集",
+		"clue": "曲をまとめた作品集",
 		"clue_en": "a collection of songs released together on a disc"
 	},
 	{
@@ -681,7 +681,7 @@
 	},
 	{
 		"word": "guitar",
-		"clue": "弦楽器の一種",
+		"clue": "弦をはじく楽器",
 		"clue_en": "a musical instrument with strings you pluck"
 	},
 	{
@@ -691,7 +691,7 @@
 	},
 	{
 		"word": "erosion",
-		"clue": "侵食",
+		"clue": "浸食",
 		"clue_en": "the gradual wearing away of land by water or wind"
 	},
 	{
@@ -701,7 +701,7 @@
 	},
 	{
 		"word": "species",
-		"clue": "生物の種類",
+		"clue": "種",
 		"clue_en": "a group of animals or plants that can breed together"
 	},
 	{
@@ -721,7 +721,7 @@
 	},
 	{
 		"word": "generous",
-		"clue": "気前がよい",
+		"clue": "気前のよい",
 		"clue_en": "happy to give money or help to others"
 	},
 	{
@@ -736,7 +736,7 @@
 	},
 	{
 		"word": "elderly",
-		"clue": "高齢の",
+		"clue": "年配の、高齢の",
 		"clue_en": "old, usually past retirement age"
 	},
 	{
@@ -746,17 +746,17 @@
 	},
 	{
 		"word": "vivid",
-		"clue": "鮮明な",
+		"clue": "鮮やかな、鮮明な",
 		"clue_en": "very bright and clear with strong colors or images"
 	},
 	{
 		"word": "subtle",
-		"clue": "微妙な",
+		"clue": "微妙な、かすかな",
 		"clue_en": "small and hard to notice"
 	},
 	{
 		"word": "modest",
-		"clue": "控えめな",
+		"clue": "謙虚な、控えめな",
 		"clue_en": "not proud and not showing off about yourself"
 	},
 	{

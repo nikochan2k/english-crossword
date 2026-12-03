@@ -1,250 +1,250 @@
 id,word,clue,clue_en,row,col,dir
 g5-001,BOOK,本,a set of printed pages bound together,0,0,A
 g5-001,BIRD,鳥,an animal with wings that can fly in the sky,0,0,D
-g5-001,KITE,たこ,a toy flown in the wind on a string,0,3,D
+g5-001,KITE,凧,a toy flown in the wind on a string,0,3,D
 g5-001,REST,休む,to stop working and relax,2,0,A
 g5-002,APPLE,りんご,a round red or green fruit,0,0,A
-g5-002,ANT,あり,a small insect that lives in large groups,0,0,D
-g5-002,PET,家で飼う動物,an animal kept at home for company,0,2,D
-g5-002,EGG,たまご,a round thing laid by birds,0,4,D
-g5-002,TAG,値札・名札,a small label with a price or name on it,2,2,A
-grade5-003,GRANDMA,親の母,the mother of your mother or father,0,2,D
-grade5-003,TIGER,しま模様の大型ネコ科,a large wild cat with black stripes,0,7,D
-grade5-003,PENCIL,字を書く道具,"a tool for writing, with a lead inside",1,4,D
-grade5-003,CAKE,誕生日に食べる菓子,a sweet food often eaten on birthdays,2,1,A
-grade5-003,FAST,速く動く様子,"moving quickly, not slow",4,0,D
-grade5-003,DOCTOR,病気を治す仕事の人,a person who treats sick people,4,2,A
-grade5-003,OLD,作られて長い時間がたつ,having existed for a long time,4,6,D
-grade5-003,SMALL,平均より小さい,not large in size,6,0,A
-grade5-004,WALK,足で進む,to move on foot step by step,0,1,D
-grade5-004,LONG,端から端が遠い,far from one end to the other,2,1,A
-grade5-004,NEW,できて間もない,made or started recently,2,3,D
-grade5-004,LETTER,文字や手紙,a written message sent to someone,2,6,D
-grade5-004,WHITE,雪の色,the color of snow or milk,4,3,A
-grade5-004,HORSE,たてがみのある動物,a large animal with a mane that you can ride,4,4,D
-grade5-004,NURSE,病院で世話する人,a person who cares for patients in a hospital,6,2,A
-grade5-004,FARMER,畑で作物を作る人,a person who grows crops in the fields,8,0,A
-grade5-005,QUESTION,答えを求める問い,something you ask to get an answer,0,0,A
-grade5-005,UNCLE,親の男のきょうだい,the brother of your mother or father,0,1,D
-grade5-005,SHORT,端から端が近い,having a small distance from end to end,0,3,D
-grade5-005,SCHOOL,子どもが通う学びの場,a place where children go to learn,2,0,A
-grade5-005,MEAT,食用の動物の肉,the flesh of animals used as food,4,0,A
-grade5-005,ANGRY,腹を立てている,feeling mad and upset,4,2,D
-grade5-005,SLOW,動きがのろい,not quick in movement,5,7,D
-grade5-005,YELLOW,レモンの色,the color of a lemon,8,2,A
-grade5-006,SLEEP,体を休める,to rest with your eyes closed at night,0,1,A
-grade5-006,POLICE,安全を守る人,people who keep safe and catch criminals,0,5,D
-grade5-006,BLUE,空の色,the color of the sky,2,4,A
-grade5-006,BEAR,冬眠する大型動物,a large wild animal that sleeps all winter,4,1,D
-grade5-006,STUDY,知識を得るために学ぶ,to learn about something by reading and working,4,3,D
-grade5-006,SICK,体調が悪い,not well; having a disease or illness,4,3,A
-grade5-006,TEST,学力をはかる試験,a set of questions to check what you learned,5,0,A
-grade5-006,RED,りんごの色,the color of a tomato or apple,7,1,A
-grade5-007,MOTHER,家庭の女の親,a woman who has a child,0,1,D
-grade5-007,SAD,悲しい気持ち,not happy; feeling unhappy,0,5,D
-grade5-007,PRACTICE,くり返し鍛える,to do something again and again to improve,1,3,D
-grade5-007,TIRED,疲れている,needing sleep or rest; not having energy,2,1,A
-grade5-007,BREAD,小麦粉で焼いた食品,food made from flour and baked,3,6,D
-grade5-007,TEACHER,授業をする人,a person who gives lessons in a school,4,0,A
-grade5-007,PIZZA,チーズとトマトの料理,a flat round food with cheese and tomato on top,6,2,A
-grade5-007,FRIEND,親しい仲間,a person you like and spend time with,8,0,A
-grade5-008,COLD,温度が低い,having a low temperature; not warm,0,0,A
-grade5-008,CLASS,同じ教室で学ぶ組,a group of students in one room to learn,0,0,D
-grade5-008,DOG,人になつく動物,an animal that likes people and barks,0,3,D
-grade5-008,MONKEY,木に登る動物,an animal that climbs trees and eats bananas,2,5,D
-grade5-008,STUDENT,学校で学ぶ人,a person who learns at a school,4,0,A
-grade5-008,TRAIN,線路を走る乗り物,a vehicle that runs on rails,4,1,D
-grade5-008,DESK,勉強やしごとに使う台,a table where you read and write,4,3,D
-grade5-008,ANSWER,問題への答え,something you say to a question,6,1,A
-grade5-009,HOMEWORK,家でする勉強,lessons you do at your house after school,0,3,D
-grade5-009,RED,りんごの色,the color of a tomato or apple,0,5,D
-grade5-009,DOG,人になつく動物,an animal that likes people and barks,1,0,D
-grade5-009,MONEY,買い物で払うもの,coins and bills used to buy things,1,2,A
-grade5-009,GREEN,草の色,the color of grass,3,0,A
-grade5-009,RABBIT,長い耳の動物,a small animal with long ears that hops,3,1,D
-grade5-009,BROTHER,男のきょうだい,a boy or man who has the same parents as you,5,1,A
-grade5-009,MILK,牛からとれる白い飲み物,a white liquid that comes from cows,7,0,A
-grade5-010,ERASER,書いた字を消す道具,a thing used to rub out pencil marks,0,3,D
-grade5-010,HOSPITAL,病気を治す施設,a place where sick people are cared for and treated,1,1,D
-grade5-010,HORSE,たてがみのある動物,a large animal with a mane that you can ride,1,1,A
-grade5-010,SISTER,女のきょうだい,a girl or woman who has the same parents as you,3,1,A
-grade5-010,LIBRARY,本を借りる場所,a place where you can borrow books,5,0,A
-grade5-010,RICE,和食の主食,a small white grain cooked and eaten as a main food,5,5,D
-grade5-010,WALK,足で進む,to move on foot step by step,7,0,A
-grade5-010,NEW,できて間もない,made or started recently,8,4,A
-grade5-011,SLOW,動きがのろい,not quick in movement,0,1,D
-grade5-011,GRANDMA,親の母,the mother of your mother or father,0,7,D
-grade5-011,SLEEP,体を休める,to rest with your eyes closed at night,1,0,A
-grade5-011,BROTHER,男のきょうだい,a boy or man who has the same parents as you,2,5,D
-grade5-011,WATER,飲める透明な液体,a clear liquid we drink,3,1,A
-grade5-011,TRAIN,線路を走る乗り物,a vehicle that runs on rails,3,3,D
-grade5-011,OLD,作られて長い時間がたつ,having existed for a long time,4,5,A
-grade5-011,FAST,速く動く様子,"moving quickly, not slow",5,2,A
-grade5-012,BLUE,空の色,the color of the sky,0,0,D
-grade5-012,AUNT,親の女のきょうだい,the sister of your mother or father,0,4,D
-grade5-012,LANGUAGE,国ごとの話しことば,the speech of people in one country,1,0,A
-grade5-012,GREEN,草の色,the color of grass,1,6,D
-grade5-012,FATHER,家庭の男の親,a man who is the parent of a child,3,2,A
-grade5-012,ANSWER,問題への答え,something you say to a question,3,3,D
-grade5-012,LESSON,一回ぶんの授業,a period of time when students learn something,5,1,A
-grade5-012,YELLOW,レモンの色,the color of a lemon,7,2,A
-grade5-013,NOTEBOOK,書き込むための冊子,a set of blank pages tied together for writing notes,0,7,D
-grade5-013,QUESTION,答えを求める問い,something you ask to get an answer,1,1,D
-grade5-013,WHITE,雪の色,the color of snow or milk,1,5,D
-grade5-013,HOT,温度が高い,having a high temperature,2,5,A
-grade5-013,MOTHER,家庭の女の親,a woman who has a child,3,3,D
-grade5-013,SHORT,端から端が近い,having a small distance from end to end,4,1,A
-grade5-013,FISH,水中に住む生き物,an animal that lives in water and swims,6,0,A
-grade5-013,NURSE,病院で世話する人,a person who cares for patients in a hospital,8,1,A
-grade5-014,SISTER,女のきょうだい,a girl or woman who has the same parents as you,0,4,D
-grade5-014,MEAT,食用の動物の肉,the flesh of animals used as food,0,7,D
-grade5-014,FAMILY,一緒に暮らす家の人々,people in a home who are related to each other,1,2,D
-grade5-014,CLASS,同じ教室で学ぶ組,a group of students in one room to learn,2,0,A
-grade5-014,TEST,学力をはかる試験,a set of questions to check what you learned,3,4,A
-grade5-014,STUDY,知識を得るために学ぶ,to learn about something by reading and working,3,6,D
-grade5-014,JUICE,果物をしぼった飲料,a drink made from squeezed fruit,4,0,A
-grade5-014,BABY,生まれたての子,a very young child,7,3,A
-grade5-015,UNCLE,親の男のきょうだい,the brother of your mother or father,0,0,D
-grade5-015,SCHOOL,子どもが通う学びの場,a place where children go to learn,0,4,D
-grade5-015,DUCK,水面をおよぐ鳥,a bird that swims on water and says quack,1,2,A
-grade5-015,DESK,勉強やしごとに使う台,a table where you read and write,1,2,D
-grade5-015,LESSON,一回ぶんの授業,a period of time when students learn something,3,0,A
-grade5-015,TIGER,しま模様の大型ネコ科,a large wild cat with black stripes,3,7,D
-grade5-015,LONG,端から端が遠い,far from one end to the other,5,4,A
-grade5-015,LETTER,文字や手紙,a written message sent to someone,7,2,A
-grade5-016,PAPER,字を書く薄い材料,thin material used for writing or drawing on,0,0,D
-grade5-016,FRIEND,親しい仲間,a person you like and spend time with,0,4,D
-grade5-016,FISH,水中に住む生き物,an animal that lives in water and swims,0,4,A
-grade5-016,HAPPY,うれしい気持ち,feeling good and pleased,0,7,D
-grade5-016,PENCIL,字を書く道具,"a tool for writing, with a lead inside",2,0,A
-grade5-016,MONKEY,木に登る動物,an animal that climbs trees and eats bananas,4,2,A
-grade5-016,MONEY,買い物で払うもの,coins and bills used to buy things,4,2,D
-grade5-016,BEAR,冬眠する大型動物,a large wild animal that sleeps all winter,7,1,A
-grade5-017,FATHER,家庭の男の親,a man who is the parent of a child,0,2,D
-grade5-017,SAD,悲しい気持ち,not happy; feeling unhappy,0,6,D
-grade5-017,PRACTICE,くり返し鍛える,to do something again and again to improve,1,4,D
-grade5-017,TIRED,疲れている,needing sleep or rest; not having energy,2,2,A
-grade5-017,BREAD,小麦粉で焼いた食品,food made from flour and baked,3,7,D
-grade5-017,TEACHER,授業をする人,a person who gives lessons in a school,4,1,A
-grade5-017,PIZZA,チーズとトマトの料理,a flat round food with cheese and tomato on top,6,3,A
-grade5-017,STUDENT,学校で学ぶ人,a person who learns at a school,8,0,A
-grade5-018,DUCK,水面をおよぐ鳥,a bird that swims on water and says quack,0,7,D
-grade5-018,LANGUAGE,国ごとの話しことば,the speech of people in one country,1,0,D
-grade5-018,HOT,温度が高い,having a high temperature,1,2,D
-grade5-018,MONEY,買い物で払うもの,coins and bills used to buy things,2,5,D
-grade5-018,NOTEBOOK,書き込むための冊子,a set of blank pages tied together for writing notes,3,0,A
-grade5-018,ERASER,書いた字を消す道具,a thing used to rub out pencil marks,3,3,D
-grade5-018,CAKE,誕生日に食べる菓子,a sweet food often eaten on birthdays,5,2,A
-grade5-018,GREEN,草の色,the color of grass,7,0,A
-grade5-019,FATHER,家庭の男の親,a man who is the parent of a child,0,2,A
-grade5-019,ANGRY,腹を立てている,feeling mad and upset,0,3,D
-grade5-019,HOSPITAL,病気を治す施設,a place where sick people are cared for and treated,0,5,D
-grade5-019,RABBIT,長い耳の動物,a small animal with long ears that hops,0,7,D
-grade5-019,BIG,平均より大きい,large in size,2,1,A
-grade5-019,BEAR,冬眠する大型動物,a large wild animal that sleeps all winter,2,1,D
-grade5-019,BABY,生まれたての子,a very young child,4,0,A
-grade5-019,OLD,作られて長い時間がたつ,having existed for a long time,7,4,A
-grade5-020,SHORT,端から端が近い,having a small distance from end to end,0,4,D
-grade5-020,SICK,体調が悪い,not well; having a disease or illness,0,4,A
-grade5-020,COLD,温度が低い,having a low temperature; not warm,0,6,D
-grade5-020,SMALL,平均より小さい,not large in size,2,1,D
-grade5-020,RED,りんごの色,the color of a tomato or apple,3,4,A
-grade5-020,AUNT,親の女のきょうだい,the sister of your mother or father,4,1,A
-grade5-020,NEW,できて間もない,made or started recently,4,3,D
-grade5-020,SLOW,動きがのろい,not quick in movement,6,0,A
-grade5-021,MILK,牛からとれる白い飲み物,a white liquid that comes from cows,0,2,D
-grade5-021,YELLOW,レモンの色,the color of a lemon,0,4,D
-grade5-021,JUICE,果物をしぼった飲料,a drink made from squeezed fruit,1,0,A
-grade5-021,HUNGRY,おなかがすいた,feeling that you want to eat,1,6,D
-grade5-021,LONG,端から端が遠い,far from one end to the other,3,4,A
-grade5-021,HOMEWORK,家でする勉強,lessons you do at your house after school,5,0,A
-grade5-021,HOT,温度が高い,having a high temperature,5,0,D
-grade5-021,EGG,鳥が産む丸いもの,a round thing laid by birds,5,3,D
-grade5-022,CAKE,誕生日に食べる菓子,a sweet food often eaten on birthdays,0,3,D
-grade5-022,BIRD,空を飛ぶ生き物,an animal with wings that can fly in the sky,1,0,D
-grade5-022,WATER,飲める透明な液体,a clear liquid we drink,1,2,A
-grade5-022,RICE,和食の主食,a small white grain cooked and eaten as a main food,3,0,A
-grade5-022,CLASS,同じ教室で学ぶ組,a group of students in one room to learn,3,2,D
-grade5-022,TIGER,しま模様の大型ネコ科,a large wild cat with black stripes,4,4,D
-grade5-022,FAMILY,一緒に暮らす家の人々,people in a home who are related to each other,5,1,A
-grade5-022,SISTER,女のきょうだい,a girl or woman who has the same parents as you,7,0,A
-grade5-023,WALK,足で進む,to move on foot step by step,0,4,D
-grade5-023,CANDY,なめる甘い菓子,a small sweet food that you suck on,1,3,A
-grade5-023,DOCTOR,病気を治す仕事の人,a person who treats sick people,1,6,D
-grade5-023,SCHOOL,子どもが通う学びの場,a place where children go to learn,3,1,D
-grade5-023,SICK,体調が悪い,not well; having a disease or illness,3,1,A
-grade5-023,TEST,学力をはかる試験,a set of questions to check what you learned,5,3,D
-grade5-023,HOMEWORK,家でする勉強,lessons you do at your house after school,6,0,A
-grade5-023,LETTER,文字や手紙,a written message sent to someone,8,1,A
-grade5-024,AUNT,親の女のきょうだい,the sister of your mother or father,0,4,D
-grade5-024,STUDENT,学校で学ぶ人,a person who learns at a school,1,0,D
-grade5-024,TRAIN,線路を走る乗り物,a vehicle that runs on rails,2,0,A
-grade5-024,ANSWER,問題への答え,something you say to a question,2,2,D
-grade5-024,DESK,勉強やしごとに使う台,a table where you read and write,4,0,A
-grade5-024,FAST,速く動く様子,"moving quickly, not slow",4,5,D
-grade5-024,WORD,言葉の一つ,a unit of language that has meaning,4,7,D
-grade5-024,ERASER,書いた字を消す道具,a thing used to rub out pencil marks,6,2,A
-grade5-025,BIG,平均より大きい,large in size,0,2,D
-grade5-025,PAPER,字を書く薄い材料,thin material used for writing or drawing on,0,5,D
-grade5-025,LIBRARY,本を借りる場所,a place where you can borrow books,1,1,A
-grade5-025,SMALL,平均より小さい,not large in size,4,1,D
-grade5-025,WORD,言葉の一つ,a unit of language that has meaning,4,3,A
-grade5-025,WHITE,雪の色,the color of snow or milk,4,3,D
-grade5-025,FAMILY,一緒に暮らす家の人々,people in a home who are related to each other,6,0,A
-grade5-025,SLEEP,体を休める,to rest with your eyes closed at night,8,0,A
-grade5-026,RABBIT,長い耳の動物,a small animal with long ears that hops,0,0,A
-grade5-026,BROTHER,男のきょうだい,a boy or man who has the same parents as you,0,3,D
-grade5-026,BREAD,小麦粉で焼いた食品,food made from flour and baked,1,7,D
-grade5-026,MOTHER,家庭の女の親,a woman who has a child,2,2,A
-grade5-026,HUNGRY,おなかがすいた,feeling that you want to eat,2,5,D
-grade5-026,MILK,牛からとれる白い飲み物,a white liquid that comes from cows,3,1,D
-grade5-026,FISH,水中に住む生き物,an animal that lives in water and swims,4,0,A
-grade5-026,EGG,鳥が産む丸いもの,a round thing laid by birds,5,3,A
-grade5-027,HORSE,たてがみのある動物,a large animal with a mane that you can ride,0,1,A
-grade5-027,STUDY,知識を得るために学ぶ,to learn about something by reading and working,0,4,D
-grade5-027,BIG,平均より大きい,large in size,2,2,D
-grade5-027,BLUE,空の色,the color of the sky,2,2,A
-grade5-027,HAPPY,うれしい気持ち,feeling good and pleased,3,0,D
-grade5-027,ANGRY,腹を立てている,feeling mad and upset,4,0,A
-grade5-027,RICE,和食の主食,a small white grain cooked and eaten as a main food,4,3,D
-grade5-027,PENCIL,字を書く道具,"a tool for writing, with a lead inside",6,0,A
-grade5-028,DUCK,水面をおよぐ鳥,a bird that swims on water and says quack,0,2,A
-grade5-028,UNCLE,親の男のきょうだい,the brother of your mother or father,0,3,D
-grade5-028,CANDY,なめる甘い菓子,a small sweet food that you suck on,2,0,D
-grade5-028,POLICE,安全を守る人,people who keep safe and catch criminals,3,6,D
-grade5-028,NOTEBOOK,書き込むための冊子,a set of blank pages tied together for writing notes,4,0,A
-grade5-028,TIRED,疲れている,needing sleep or rest; not having energy,4,2,D
-grade5-028,BABY,生まれたての子,a very young child,4,4,D
-grade5-028,RABBIT,長い耳の動物,a small animal with long ears that hops,6,2,A
-grade5-029,COLD,温度が低い,having a low temperature; not warm,0,4,D
-grade5-029,DOCTOR,病気を治す仕事の人,a person who treats sick people,1,0,A
-grade5-029,DOG,人になつく動物,an animal that likes people and barks,1,0,D
-grade5-029,CLASS,同じ教室で学ぶ組,a group of students in one room to learn,1,2,D
-grade5-029,GRANDMA,親の母,the mother of your mother or father,3,0,A
-grade5-029,MONEY,買い物で払うもの,coins and bills used to buy things,3,5,D
-grade5-029,LESSON,一回ぶんの授業,a period of time when students learn something,5,0,A
-grade5-029,LONG,端から端が遠い,far from one end to the other,5,0,D
-grade5-030,HOSPITAL,病気を治す施設,a place where sick people are cared for and treated,0,0,D
-grade5-030,TEACHER,授業をする人,a person who gives lessons in a school,1,4,D
-grade5-030,SHORT,端から端が近い,having a small distance from end to end,1,7,D
-grade5-030,SISTER,女のきょうだい,a girl or woman who has the same parents as you,2,0,A
-grade5-030,SAD,悲しい気持ち,not happy; feeling unhappy,2,2,D
-grade5-030,DOCTOR,病気を治す仕事の人,a person who treats sick people,4,2,A
-grade5-030,APPLE,赤や緑の果物,a round red or green fruit,6,0,A
-grade5-030,RED,りんごの色,the color of a tomato or apple,7,4,A
-grade5-031,PRACTICE,くり返し鍛える,to do something again and again to improve,0,2,D
-grade5-031,LESSON,一回ぶんの授業,a period of time when students learn something,0,4,D
-grade5-031,MONKEY,木に登る動物,an animal that climbs trees and eats bananas,0,7,D
-grade5-031,FARMER,畑で作物を作る人,a person who grows crops in the fields,1,0,A
-grade5-031,SICK,体調が悪い,not well; having a disease or illness,3,4,A
-grade5-031,FRIEND,親しい仲間,a person you like and spend time with,5,0,A
-grade5-031,DESK,勉強やしごとに使う台,a table where you read and write,5,5,D
-grade5-031,ERASER,書いた字を消す道具,a thing used to rub out pencil marks,7,2,A
-grade5-032,NEW,できて間もない,made or started recently,0,5,A
-grade5-032,WORD,言葉の一つ,a unit of language that has meaning,0,7,D
-grade5-032,LANGUAGE,国ごとの話しことば,the speech of people in one country,1,3,D
-grade5-032,FARMER,畑で作物を作る人,a person who grows crops in the fields,2,2,A
-grade5-032,MONKEY,木に登る動物,an animal that climbs trees and eats bananas,2,5,D
-grade5-032,BLUE,空の色,the color of the sky,5,1,D
-grade5-032,EGG,鳥が産む丸いもの,a round thing laid by birds,6,5,A
-grade5-032,HUNGRY,おなかがすいた,feeling that you want to eat,7,0,A
+g5-002,ANT,蟻,a small insect that lives in large groups,0,0,D
+g5-002,PET,愛玩動物,an animal kept at home for company,0,2,D
+g5-002,EGG,卵,a round thing laid by birds,0,4,D
+g5-002,TAG,札、値札,a small label with a price or name on it,2,2,A
+grade5-003,GRANDMA,おばあちゃん,the mother of your mother or father,0,2,D
+grade5-003,TIGER,虎,a large wild cat with black stripes,0,7,D
+grade5-003,PENCIL,鉛筆,"a tool for writing, with a lead inside",1,4,D
+grade5-003,CAKE,誕生日に食べる洋菓子,a sweet food often eaten on birthdays,2,1,A
+grade5-003,FAST,速い,"moving quickly, not slow",4,0,D
+grade5-003,DOCTOR,医者,a person who treats sick people,4,2,A
+grade5-003,OLD,古い,having existed for a long time,4,6,D
+grade5-003,SMALL,小さい,not large in size,6,0,A
+grade5-004,WALK,歩く,to move on foot step by step,0,1,D
+grade5-004,LONG,長い,far from one end to the other,2,1,A
+grade5-004,NEW,新しい,made or started recently,2,3,D
+grade5-004,LETTER,手紙,a written message sent to someone,2,6,D
+grade5-004,WHITE,白,the color of snow or milk,4,3,A
+grade5-004,HORSE,馬,a large animal with a mane that you can ride,4,4,D
+grade5-004,NURSE,看護師,a person who cares for patients in a hospital,6,2,A
+grade5-004,FARMER,農家,a person who grows crops in the fields,8,0,A
+grade5-005,QUESTION,質問,something you ask to get an answer,0,0,A
+grade5-005,UNCLE,おじ,the brother of your mother or father,0,1,D
+grade5-005,SHORT,短い,having a small distance from end to end,0,3,D
+grade5-005,SCHOOL,学校,a place where children go to learn,2,0,A
+grade5-005,MEAT,肉,the flesh of animals used as food,4,0,A
+grade5-005,ANGRY,怒った,feeling mad and upset,4,2,D
+grade5-005,SLOW,遅い、のろい,not quick in movement,5,7,D
+grade5-005,YELLOW,黄色,the color of a lemon,8,2,A
+grade5-006,SLEEP,眠る,to rest with your eyes closed at night,0,1,A
+grade5-006,POLICE,警察,people who keep safe and catch criminals,0,5,D
+grade5-006,BLUE,青,the color of the sky,2,4,A
+grade5-006,BEAR,熊,a large wild animal that sleeps all winter,4,1,D
+grade5-006,STUDY,勉強する,to learn about something by reading and working,4,3,D
+grade5-006,SICK,病気の,not well; having a disease or illness,4,3,A
+grade5-006,TEST,試験,a set of questions to check what you learned,5,0,A
+grade5-006,RED,赤,the color of a tomato or apple,7,1,A
+grade5-007,MOTHER,母,a woman who has a child,0,1,D
+grade5-007,SAD,悲しい,not happy; feeling unhappy,0,5,D
+grade5-007,PRACTICE,練習する,to do something again and again to improve,1,3,D
+grade5-007,TIRED,疲れた,needing sleep or rest; not having energy,2,1,A
+grade5-007,BREAD,小麦粉を焼いた主食,food made from flour and baked,3,6,D
+grade5-007,TEACHER,先生、教師,a person who gives lessons in a school,4,0,A
+grade5-007,PIZZA,チーズをのせた焼き料理,a flat round food with cheese and tomato on top,6,2,A
+grade5-007,FRIEND,友達,a person you like and spend time with,8,0,A
+grade5-008,COLD,寒い、冷たい,having a low temperature; not warm,0,0,A
+grade5-008,CLASS,学級、組,a group of students in one room to learn,0,0,D
+grade5-008,DOG,犬,an animal that likes people and barks,0,3,D
+grade5-008,MONKEY,猿,an animal that climbs trees and eats bananas,2,5,D
+grade5-008,STUDENT,生徒、学生,a person who learns at a school,4,0,A
+grade5-008,TRAIN,列車、電車,a vehicle that runs on rails,4,1,D
+grade5-008,DESK,机,a table where you read and write,4,3,D
+grade5-008,ANSWER,答え,something you say to a question,6,1,A
+grade5-009,HOMEWORK,宿題,lessons you do at your house after school,0,3,D
+grade5-009,RED,赤,the color of a tomato or apple,0,5,D
+grade5-009,DOG,犬,an animal that likes people and barks,1,0,D
+grade5-009,MONEY,お金,coins and bills used to buy things,1,2,A
+grade5-009,GREEN,緑,the color of grass,3,0,A
+grade5-009,RABBIT,うさぎ,a small animal with long ears that hops,3,1,D
+grade5-009,BROTHER,兄弟、兄、弟,a boy or man who has the same parents as you,5,1,A
+grade5-009,MILK,牛乳,a white liquid that comes from cows,7,0,A
+grade5-010,ERASER,消しゴム,a thing used to rub out pencil marks,0,3,D
+grade5-010,HOSPITAL,病院,a place where sick people are cared for and treated,1,1,D
+grade5-010,HORSE,馬,a large animal with a mane that you can ride,1,1,A
+grade5-010,SISTER,姉妹、姉、妹,a girl or woman who has the same parents as you,3,1,A
+grade5-010,LIBRARY,図書館,a place where you can borrow books,5,0,A
+grade5-010,RICE,米、ご飯,a small white grain cooked and eaten as a main food,5,5,D
+grade5-010,WALK,歩く,to move on foot step by step,7,0,A
+grade5-010,NEW,新しい,made or started recently,8,4,A
+grade5-011,SLOW,遅い、のろい,not quick in movement,0,1,D
+grade5-011,GRANDMA,おばあちゃん,the mother of your mother or father,0,7,D
+grade5-011,SLEEP,眠る,to rest with your eyes closed at night,1,0,A
+grade5-011,BROTHER,兄弟、兄、弟,a boy or man who has the same parents as you,2,5,D
+grade5-011,WATER,水,a clear liquid we drink,3,1,A
+grade5-011,TRAIN,列車、電車,a vehicle that runs on rails,3,3,D
+grade5-011,OLD,古い,having existed for a long time,4,5,A
+grade5-011,FAST,速い,"moving quickly, not slow",5,2,A
+grade5-012,BLUE,青,the color of the sky,0,0,D
+grade5-012,AUNT,おば,the sister of your mother or father,0,4,D
+grade5-012,LANGUAGE,言語,the speech of people in one country,1,0,A
+grade5-012,GREEN,緑,the color of grass,1,6,D
+grade5-012,FATHER,父,a man who is the parent of a child,3,2,A
+grade5-012,ANSWER,答え,something you say to a question,3,3,D
+grade5-012,LESSON,授業,a period of time when students learn something,5,1,A
+grade5-012,YELLOW,黄色,the color of a lemon,7,2,A
+grade5-013,NOTEBOOK,帳面,a set of blank pages tied together for writing notes,0,7,D
+grade5-013,QUESTION,質問,something you ask to get an answer,1,1,D
+grade5-013,WHITE,白,the color of snow or milk,1,5,D
+grade5-013,HOT,暑い、熱い,having a high temperature,2,5,A
+grade5-013,MOTHER,母,a woman who has a child,3,3,D
+grade5-013,SHORT,短い,having a small distance from end to end,4,1,A
+grade5-013,FISH,魚,an animal that lives in water and swims,6,0,A
+grade5-013,NURSE,看護師,a person who cares for patients in a hospital,8,1,A
+grade5-014,SISTER,姉妹、姉、妹,a girl or woman who has the same parents as you,0,4,D
+grade5-014,MEAT,肉,the flesh of animals used as food,0,7,D
+grade5-014,FAMILY,家族,people in a home who are related to each other,1,2,D
+grade5-014,CLASS,学級、組,a group of students in one room to learn,2,0,A
+grade5-014,TEST,試験,a set of questions to check what you learned,3,4,A
+grade5-014,STUDY,勉強する,to learn about something by reading and working,3,6,D
+grade5-014,JUICE,果汁,a drink made from squeezed fruit,4,0,A
+grade5-014,BABY,赤ちゃん,a very young child,7,3,A
+grade5-015,UNCLE,おじ,the brother of your mother or father,0,0,D
+grade5-015,SCHOOL,学校,a place where children go to learn,0,4,D
+grade5-015,DUCK,あひる、鴨,a bird that swims on water and says quack,1,2,A
+grade5-015,DESK,机,a table where you read and write,1,2,D
+grade5-015,LESSON,授業,a period of time when students learn something,3,0,A
+grade5-015,TIGER,虎,a large wild cat with black stripes,3,7,D
+grade5-015,LONG,長い,far from one end to the other,5,4,A
+grade5-015,LETTER,手紙,a written message sent to someone,7,2,A
+grade5-016,PAPER,紙,thin material used for writing or drawing on,0,0,D
+grade5-016,FRIEND,友達,a person you like and spend time with,0,4,D
+grade5-016,FISH,魚,an animal that lives in water and swims,0,4,A
+grade5-016,HAPPY,幸せな、うれしい,feeling good and pleased,0,7,D
+grade5-016,PENCIL,鉛筆,"a tool for writing, with a lead inside",2,0,A
+grade5-016,MONKEY,猿,an animal that climbs trees and eats bananas,4,2,A
+grade5-016,MONEY,お金,coins and bills used to buy things,4,2,D
+grade5-016,BEAR,熊,a large wild animal that sleeps all winter,7,1,A
+grade5-017,FATHER,父,a man who is the parent of a child,0,2,D
+grade5-017,SAD,悲しい,not happy; feeling unhappy,0,6,D
+grade5-017,PRACTICE,練習する,to do something again and again to improve,1,4,D
+grade5-017,TIRED,疲れた,needing sleep or rest; not having energy,2,2,A
+grade5-017,BREAD,小麦粉を焼いた主食,food made from flour and baked,3,7,D
+grade5-017,TEACHER,先生、教師,a person who gives lessons in a school,4,1,A
+grade5-017,PIZZA,チーズをのせた焼き料理,a flat round food with cheese and tomato on top,6,3,A
+grade5-017,STUDENT,生徒、学生,a person who learns at a school,8,0,A
+grade5-018,DUCK,あひる、鴨,a bird that swims on water and says quack,0,7,D
+grade5-018,LANGUAGE,言語,the speech of people in one country,1,0,D
+grade5-018,HOT,暑い、熱い,having a high temperature,1,2,D
+grade5-018,MONEY,お金,coins and bills used to buy things,2,5,D
+grade5-018,NOTEBOOK,帳面,a set of blank pages tied together for writing notes,3,0,A
+grade5-018,ERASER,消しゴム,a thing used to rub out pencil marks,3,3,D
+grade5-018,CAKE,誕生日に食べる洋菓子,a sweet food often eaten on birthdays,5,2,A
+grade5-018,GREEN,緑,the color of grass,7,0,A
+grade5-019,FATHER,父,a man who is the parent of a child,0,2,A
+grade5-019,ANGRY,怒った,feeling mad and upset,0,3,D
+grade5-019,HOSPITAL,病院,a place where sick people are cared for and treated,0,5,D
+grade5-019,RABBIT,うさぎ,a small animal with long ears that hops,0,7,D
+grade5-019,BIG,大きい,large in size,2,1,A
+grade5-019,BEAR,熊,a large wild animal that sleeps all winter,2,1,D
+grade5-019,BABY,赤ちゃん,a very young child,4,0,A
+grade5-019,OLD,古い,having existed for a long time,7,4,A
+grade5-020,SHORT,短い,having a small distance from end to end,0,4,D
+grade5-020,SICK,病気の,not well; having a disease or illness,0,4,A
+grade5-020,COLD,寒い、冷たい,having a low temperature; not warm,0,6,D
+grade5-020,SMALL,小さい,not large in size,2,1,D
+grade5-020,RED,赤,the color of a tomato or apple,3,4,A
+grade5-020,AUNT,おば,the sister of your mother or father,4,1,A
+grade5-020,NEW,新しい,made or started recently,4,3,D
+grade5-020,SLOW,遅い、のろい,not quick in movement,6,0,A
+grade5-021,MILK,牛乳,a white liquid that comes from cows,0,2,D
+grade5-021,YELLOW,黄色,the color of a lemon,0,4,D
+grade5-021,JUICE,果汁,a drink made from squeezed fruit,1,0,A
+grade5-021,HUNGRY,空腹な、飢えた,feeling that you want to eat,1,6,D
+grade5-021,LONG,長い,far from one end to the other,3,4,A
+grade5-021,HOMEWORK,宿題,lessons you do at your house after school,5,0,A
+grade5-021,HOT,暑い、熱い,having a high temperature,5,0,D
+grade5-021,EGG,卵,a round thing laid by birds,5,3,D
+grade5-022,CAKE,誕生日に食べる洋菓子,a sweet food often eaten on birthdays,0,3,D
+grade5-022,BIRD,鳥,an animal with wings that can fly in the sky,1,0,D
+grade5-022,WATER,水,a clear liquid we drink,1,2,A
+grade5-022,RICE,米、ご飯,a small white grain cooked and eaten as a main food,3,0,A
+grade5-022,CLASS,学級、組,a group of students in one room to learn,3,2,D
+grade5-022,TIGER,虎,a large wild cat with black stripes,4,4,D
+grade5-022,FAMILY,家族,people in a home who are related to each other,5,1,A
+grade5-022,SISTER,姉妹、姉、妹,a girl or woman who has the same parents as you,7,0,A
+grade5-023,WALK,歩く,to move on foot step by step,0,4,D
+grade5-023,CANDY,飴,a small sweet food that you suck on,1,3,A
+grade5-023,DOCTOR,医者,a person who treats sick people,1,6,D
+grade5-023,SCHOOL,学校,a place where children go to learn,3,1,D
+grade5-023,SICK,病気の,not well; having a disease or illness,3,1,A
+grade5-023,TEST,試験,a set of questions to check what you learned,5,3,D
+grade5-023,HOMEWORK,宿題,lessons you do at your house after school,6,0,A
+grade5-023,LETTER,手紙,a written message sent to someone,8,1,A
+grade5-024,AUNT,おば,the sister of your mother or father,0,4,D
+grade5-024,STUDENT,生徒、学生,a person who learns at a school,1,0,D
+grade5-024,TRAIN,列車、電車,a vehicle that runs on rails,2,0,A
+grade5-024,ANSWER,答え,something you say to a question,2,2,D
+grade5-024,DESK,机,a table where you read and write,4,0,A
+grade5-024,FAST,速い,"moving quickly, not slow",4,5,D
+grade5-024,WORD,単語、語,a unit of language that has meaning,4,7,D
+grade5-024,ERASER,消しゴム,a thing used to rub out pencil marks,6,2,A
+grade5-025,BIG,大きい,large in size,0,2,D
+grade5-025,PAPER,紙,thin material used for writing or drawing on,0,5,D
+grade5-025,LIBRARY,図書館,a place where you can borrow books,1,1,A
+grade5-025,SMALL,小さい,not large in size,4,1,D
+grade5-025,WORD,単語、語,a unit of language that has meaning,4,3,A
+grade5-025,WHITE,白,the color of snow or milk,4,3,D
+grade5-025,FAMILY,家族,people in a home who are related to each other,6,0,A
+grade5-025,SLEEP,眠る,to rest with your eyes closed at night,8,0,A
+grade5-026,RABBIT,うさぎ,a small animal with long ears that hops,0,0,A
+grade5-026,BROTHER,兄弟、兄、弟,a boy or man who has the same parents as you,0,3,D
+grade5-026,BREAD,小麦粉を焼いた主食,food made from flour and baked,1,7,D
+grade5-026,MOTHER,母,a woman who has a child,2,2,A
+grade5-026,HUNGRY,空腹な、飢えた,feeling that you want to eat,2,5,D
+grade5-026,MILK,牛乳,a white liquid that comes from cows,3,1,D
+grade5-026,FISH,魚,an animal that lives in water and swims,4,0,A
+grade5-026,EGG,卵,a round thing laid by birds,5,3,A
+grade5-027,HORSE,馬,a large animal with a mane that you can ride,0,1,A
+grade5-027,STUDY,勉強する,to learn about something by reading and working,0,4,D
+grade5-027,BIG,大きい,large in size,2,2,D
+grade5-027,BLUE,青,the color of the sky,2,2,A
+grade5-027,HAPPY,幸せな、うれしい,feeling good and pleased,3,0,D
+grade5-027,ANGRY,怒った,feeling mad and upset,4,0,A
+grade5-027,RICE,米、ご飯,a small white grain cooked and eaten as a main food,4,3,D
+grade5-027,PENCIL,鉛筆,"a tool for writing, with a lead inside",6,0,A
+grade5-028,DUCK,あひる、鴨,a bird that swims on water and says quack,0,2,A
+grade5-028,UNCLE,おじ,the brother of your mother or father,0,3,D
+grade5-028,CANDY,飴,a small sweet food that you suck on,2,0,D
+grade5-028,POLICE,警察,people who keep safe and catch criminals,3,6,D
+grade5-028,NOTEBOOK,帳面,a set of blank pages tied together for writing notes,4,0,A
+grade5-028,TIRED,疲れた,needing sleep or rest; not having energy,4,2,D
+grade5-028,BABY,赤ちゃん,a very young child,4,4,D
+grade5-028,RABBIT,うさぎ,a small animal with long ears that hops,6,2,A
+grade5-029,COLD,寒い、冷たい,having a low temperature; not warm,0,4,D
+grade5-029,DOCTOR,医者,a person who treats sick people,1,0,A
+grade5-029,DOG,犬,an animal that likes people and barks,1,0,D
+grade5-029,CLASS,学級、組,a group of students in one room to learn,1,2,D
+grade5-029,GRANDMA,おばあちゃん,the mother of your mother or father,3,0,A
+grade5-029,MONEY,お金,coins and bills used to buy things,3,5,D
+grade5-029,LESSON,授業,a period of time when students learn something,5,0,A
+grade5-029,LONG,長い,far from one end to the other,5,0,D
+grade5-030,HOSPITAL,病院,a place where sick people are cared for and treated,0,0,D
+grade5-030,TEACHER,先生、教師,a person who gives lessons in a school,1,4,D
+grade5-030,SHORT,短い,having a small distance from end to end,1,7,D
+grade5-030,SISTER,姉妹、姉、妹,a girl or woman who has the same parents as you,2,0,A
+grade5-030,SAD,悲しい,not happy; feeling unhappy,2,2,D
+grade5-030,DOCTOR,医者,a person who treats sick people,4,2,A
+grade5-030,APPLE,りんご,a round red or green fruit,6,0,A
+grade5-030,RED,赤,the color of a tomato or apple,7,4,A
+grade5-031,PRACTICE,練習する,to do something again and again to improve,0,2,D
+grade5-031,LESSON,授業,a period of time when students learn something,0,4,D
+grade5-031,MONKEY,猿,an animal that climbs trees and eats bananas,0,7,D
+grade5-031,FARMER,農家,a person who grows crops in the fields,1,0,A
+grade5-031,SICK,病気の,not well; having a disease or illness,3,4,A
+grade5-031,FRIEND,友達,a person you like and spend time with,5,0,A
+grade5-031,DESK,机,a table where you read and write,5,5,D
+grade5-031,ERASER,消しゴム,a thing used to rub out pencil marks,7,2,A
+grade5-032,NEW,新しい,made or started recently,0,5,A
+grade5-032,WORD,単語、語,a unit of language that has meaning,0,7,D
+grade5-032,LANGUAGE,言語,the speech of people in one country,1,3,D
+grade5-032,FARMER,農家,a person who grows crops in the fields,2,2,A
+grade5-032,MONKEY,猿,an animal that climbs trees and eats bananas,2,5,D
+grade5-032,BLUE,青,the color of the sky,5,1,D
+grade5-032,EGG,卵,a round thing laid by birds,6,5,A
+grade5-032,HUNGRY,空腹な、飢えた,feeling that you want to eat,7,0,A

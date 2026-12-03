@@ -1,241 +1,241 @@
 id,word,clue,clue_en,row,col,dir
-grade3-001,POLITE,礼儀をわきまえた,showing good manners and respect to others,0,3,D
-grade3-001,HONEY,はちみつ,a sweet sticky yellow food made by bees,0,6,D
+grade3-001,POLITE,礼儀正しい,showing good manners and respect to others,0,3,D
+grade3-001,HONEY,蜂蜜,a sweet sticky yellow food made by bees,0,6,D
 grade3-001,ONION,たまねぎ,a round vegetable with layers that can make you cry,1,3,A
-grade3-001,PICNIC,野外で弁当を食べる遊び,a meal eaten outside in a park or field,3,0,D
-grade3-001,WINTER,一年で最も寒い季節,the coldest season of the year,3,2,A
+grade3-001,PICNIC,屋外での行楽の食事,a meal eaten outside in a park or field,3,0,D
+grade3-001,WINTER,冬,the coldest season of the year,3,2,A
 grade3-001,CAMERA,写真を撮る機械,a machine for taking pictures,5,0,A
 grade3-001,RICE,米,small white grains cooked and eaten as food,5,4,D
-grade3-001,COFFEE,焙煎した豆で入れる黒い飲み物,a dark hot drink made from roasted beans,8,0,A
-grade3-002,SISTER,同じ親の娘,a girl who has the same parents as you,0,4,D
-grade3-002,PENCIL,黒い芯で書く道具,a thin stick with lead used for writing,1,0,A
-grade3-002,PILLOW,頭をのせて寝る物,a soft thing you rest your head on in bed,1,0,D
-grade3-002,MANAGER,管理者,a person who controls a business or team,1,7,D
+grade3-001,COFFEE,焙煎豆の飲み物,a dark hot drink made from roasted beans,8,0,A
+grade3-002,SISTER,姉妹,a girl who has the same parents as you,0,4,D
+grade3-002,PENCIL,鉛筆,a thin stick with lead used for writing,1,0,A
+grade3-002,PILLOW,枕,a soft thing you rest your head on in bed,1,0,D
+grade3-002,MANAGER,経営者、管理者,a person who controls a business or team,1,7,D
 grade3-002,AUTUMN,秋,the season between summer and winter,3,2,A
 grade3-002,SALE,特売,a time when goods are sold at lower prices,5,2,D
 grade3-002,STRONG,強い,having great power or force,5,2,A
-grade3-002,LETTER,郵便で送る文章,a written message sent by mail,7,2,A
+grade3-002,LETTER,手紙,a written message sent by mail,7,2,A
 grade3-003,CHEAP,安い,costing very little money,0,2,D
 grade3-003,DESERT,砂漠,a hot dry place covered with sand,1,5,D
-grade3-003,CHEESE,牛乳から作る食品,a food made from milk that is often yellow,2,0,A
-grade3-003,PHONE,通話する機械,a machine you use to talk to people far away,2,7,D
+grade3-003,CHEESE,牛乳を固めた食品,a food made from milk that is often yellow,2,0,A
+grade3-003,PHONE,電話,a machine you use to talk to people far away,2,7,D
 grade3-003,APPLE,りんご,a round fruit that is red or green,4,1,A
-grade3-003,PIANO,鍵盤のある楽器,a large musical instrument with black and white keys,4,3,D
+grade3-003,PIANO,白黒の鍵盤の楽器,a large musical instrument with black and white keys,4,3,D
 grade3-003,CASTLE,城,a big old stone building with towers,6,2,A
-grade3-003,WONDER,不思議に思う,to want to know something,8,2,A
+grade3-003,WONDER,疑問に思う,to want to know something,8,2,A
 grade3-004,SALARY,給料,money paid to a worker each month,0,2,A
-grade3-004,AFRAID,こわいと感じる,feeling scared of something,0,5,D
-grade3-004,CONCERT,音楽の公演会,a show where musicians play for an audience,2,0,A
-grade3-004,OCEAN,広く大きな海,a very large body of salt water,2,1,D
+grade3-004,AFRAID,怖がって,feeling scared of something,0,5,D
+grade3-004,CONCERT,演奏会,a show where musicians play for an audience,2,0,A
+grade3-004,OCEAN,海、大洋,a very large body of salt water,2,1,D
 grade3-004,CHICKEN,鶏肉,meat from a farm bird,2,3,D
-grade3-004,MEDICINE,病気を治す薬,something you take to get well when sick,4,0,A
-grade3-004,EXAM,学力を測るテスト,a test to check what you have learned,4,7,D
-grade3-004,BANANA,黄色くて細長い果物,a long curved yellow fruit,8,1,A
-grade3-005,MEMORY,記憶,something you can recall from the past,0,2,A
+grade3-004,MEDICINE,薬,something you take to get well when sick,4,0,A
+grade3-004,EXAM,試験,a test to check what you have learned,4,7,D
+grade3-004,BANANA,黄色く細長い果物,a long curved yellow fruit,8,1,A
+grade3-005,MEMORY,記憶、思い出,something you can recall from the past,0,2,A
 grade3-005,MEETING,会議,a gathering of people to discuss things,0,4,D
-grade3-005,MUSIC,音で表現する芸術,sounds arranged in a pleasing way,2,0,D
+grade3-005,MUSIC,音楽,sounds arranged in a pleasing way,2,0,D
 grade3-005,MARKET,市場,a place where people buy and sell things,2,0,A
 grade3-005,STATION,駅,a place where trains stop,4,0,A
-grade3-005,NURSE,患者を看護する人,a person who cares for sick people in a hospital,4,6,D
-grade3-005,SUGAR,甘味料の一つ,a sweet white or brown food used in cooking,6,2,A
-grade3-005,BASKET,物を入れる編んだ容器,a container woven from strips of wood or plastic,8,2,A
-grade3-006,GUITAR,弦をはじく楽器,a musical instrument with six strings,0,5,D
-grade3-006,ANGRY,腹を立てている,feeling very upset and wanting to shout,0,7,D
+grade3-005,NURSE,看護師,a person who cares for sick people in a hospital,4,6,D
+grade3-005,SUGAR,砂糖,a sweet white or brown food used in cooking,6,2,A
+grade3-005,BASKET,かご,a container woven from strips of wood or plastic,8,2,A
+grade3-006,GUITAR,六本の弦の楽器,a musical instrument with six strings,0,5,D
+grade3-006,ANGRY,怒った,feeling very upset and wanting to shout,0,7,D
 grade3-006,PEACE,平和,a state with no war or fighting,1,1,D
-grade3-006,PENGUIN,飛べない南極の鳥,a black and white bird that cannot fly,1,1,A
-grade3-006,WALLET,お金を入れて持つ物,a small flat case for money and cards,3,0,A
-grade3-006,LESSON,教えを受ける時間,a period of time when you are taught something,3,3,D
-grade3-006,DESSERT,食後の甘いもの,a sweet dish eaten at the end of a meal,5,0,A
-grade3-006,ROBOT,人の代わりに動く機械,a machine that can do jobs like a person,7,0,A
-grade3-007,BRIDGE,川や谷を渡る設備,a structure built over a river or road,0,7,D
-grade3-007,MOTHER,自分を生んだ女性,a woman who gave birth to you,1,1,D
+grade3-006,PENGUIN,飛べない海鳥,a black and white bird that cannot fly,1,1,A
+grade3-006,WALLET,財布,a small flat case for money and cards,3,0,A
+grade3-006,LESSON,授業、けいこ,a period of time when you are taught something,3,3,D
+grade3-006,DESSERT,食後の甘い物,a sweet dish eaten at the end of a meal,5,0,A
+grade3-006,ROBOT,人のように働く機械,a machine that can do jobs like a person,7,0,A
+grade3-007,BRIDGE,橋,a structure built over a river or road,0,7,D
+grade3-007,MOTHER,母,a woman who gave birth to you,1,1,D
 grade3-007,RECEIPT,領収書,a paper showing you paid for something,2,5,D
-grade3-007,BOTTLE,水を入れる容器,a glass or plastic container for drinks,3,3,D
-grade3-007,BREAD,小麦を焼いた食品,a food baked from flour and water,3,3,A
-grade3-007,GENTLE,おだやかで優しい,"soft, kind and calm in manner",5,0,A
-grade3-007,PET,家で飼う動物,an animal kept at home for company,7,5,A
-grade3-007,HONEST,うそをつかない,always telling the truth,8,0,A
+grade3-007,BOTTLE,瓶,a glass or plastic container for drinks,3,3,D
+grade3-007,BREAD,小麦粉を焼いた食品,a food baked from flour and water,3,3,A
+grade3-007,GENTLE,優しい、穏やかな,"soft, kind and calm in manner",5,0,A
+grade3-007,PET,愛玩動物,an animal kept at home for company,7,5,A
+grade3-007,HONEST,正直な,always telling the truth,8,0,A
 grade3-008,ILLNESS,病気,a condition where your body does not feel well,0,0,D
 grade3-008,PLANET,惑星,a large round object that moves around a star,0,2,A
 grade3-008,TIRED,疲れた,wanting to rest or sleep after work,0,7,D
-grade3-008,FATHER,男性の親,a male parent,2,2,A
+grade3-008,FATHER,父,a male parent,2,2,A
 grade3-008,HISTORY,歴史,the study of past events,2,5,D
-grade3-008,SAD,悲しみを感じる,feeling unhappy,4,5,A
-grade3-008,SILENT,声や音がない,without any sound,5,0,A
-grade3-008,FAMILY,一緒に暮らす身内,people related by blood or marriage who live together,8,0,A
-grade3-009,STUDENT,学校で学ぶ人,a person who learns at a school,0,0,D
-grade3-009,WORRY,心配で不安になる,to feel anxious about something,1,2,A
+grade3-008,SAD,悲しい,feeling unhappy,4,5,A
+grade3-008,SILENT,静かな、無言の,without any sound,5,0,A
+grade3-008,FAMILY,家族,people related by blood or marriage who live together,8,0,A
+grade3-009,STUDENT,生徒、学生,a person who learns at a school,0,0,D
+grade3-009,WORRY,心配する,to feel anxious about something,1,2,A
 grade3-009,WHALE,クジラ,a very large sea mammal,1,2,D
-grade3-009,DRAMA,劇,a play performed on a stage,3,0,A
-grade3-009,RIVER,地上を流れる水の道,a long flow of water across land toward the sea,4,5,D
-grade3-009,FEVER,発熱,body temperature much higher than normal,4,7,D
-grade3-009,ENGINE,動力を生む機械,a machine that gives power to move a vehicle,5,2,A
-grade3-009,BELIEVE,本当だと思う,to think something is true,7,1,A
-grade3-010,SCISSORS,紙を切る道具,a tool with two blades for cutting paper,0,0,A
-grade3-010,SCHOOL,子どもが学ぶ場所,a place where children learn,0,0,D
-grade3-010,ISLAND,海に囲まれた陸地,land surrounded by sea,0,2,D
-grade3-010,SUMMER,一年で最も暑い季節,the hottest season of the year,0,7,D
-grade3-010,WEATHER,晴れや雨などの空模様,conditions outside such as rain or sun,2,5,D
-grade3-010,ORANGE,橙色の柑橘類,a sweet citrus fruit with thick bright skin,3,0,A
-grade3-010,DOCTOR,病気を診る医師,a person who treats sick people,5,2,A
-grade3-010,BROTHER,同じ親の息子,a boy with the same parents as you,7,0,A
-grade3-011,WINDOW,壁にある開口部,an opening in a wall that lets light in,0,2,D
+grade3-009,DRAMA,劇、演劇,a play performed on a stage,3,0,A
+grade3-009,RIVER,川,a long flow of water across land toward the sea,4,5,D
+grade3-009,FEVER,熱、発熱,body temperature much higher than normal,4,7,D
+grade3-009,ENGINE,発動機,a machine that gives power to move a vehicle,5,2,A
+grade3-009,BELIEVE,信じる,to think something is true,7,1,A
+grade3-010,SCISSORS,はさみ,a tool with two blades for cutting paper,0,0,A
+grade3-010,SCHOOL,学校,a place where children learn,0,0,D
+grade3-010,ISLAND,島,land surrounded by sea,0,2,D
+grade3-010,SUMMER,夏,the hottest season of the year,0,7,D
+grade3-010,WEATHER,天気,conditions outside such as rain or sun,2,5,D
+grade3-010,ORANGE,皮の厚い甘い柑橘,a sweet citrus fruit with thick bright skin,3,0,A
+grade3-010,DOCTOR,医者,a person who treats sick people,5,2,A
+grade3-010,BROTHER,兄弟,a boy with the same parents as you,7,0,A
+grade3-011,WINDOW,窓,an opening in a wall that lets light in,0,2,D
 grade3-011,THUNDER,雷,the loud sound after lightning,0,4,D
 grade3-011,FISHING,釣り,sport of catching creatures in water with a hook and line,1,1,A
-grade3-011,PEOPLE,多くの人,human beings in general,3,6,D
+grade3-011,PEOPLE,人々,human beings in general,3,6,D
 grade3-011,COMET,彗星,a bright object in space with a long tail,4,0,D
 grade3-011,CLOUD,雲,a white mass of water drops floating in the sky,4,0,A
-grade3-011,GRAPE,ブドウ,a small round fruit that grows in bunches,6,3,A
-grade3-011,TRAIN,電車,a long vehicle that runs on rails,8,0,A
-grade3-012,NERVOUS,緊張して落ち着かない,not calm and tense before something,0,1,A
+grade3-011,GRAPE,ぶどう,a small round fruit that grows in bunches,6,3,A
+grade3-011,TRAIN,電車、列車,a long vehicle that runs on rails,8,0,A
+grade3-012,NERVOUS,緊張した,not calm and tense before something,0,1,A
 grade3-012,SOCCER,足でボールを蹴る球技,a game where players kick a ball with their feet,0,7,D
-grade3-012,TOMATO,赤くて丸い野菜,a round red vegetable often used in salads,2,0,A
-grade3-012,TURTLE,カメ,an animal with a hard shell that moves slowly,2,0,D
-grade3-012,MESSAGE,言葉を送る文,a piece of information sent to someone,2,2,D
-grade3-012,TUNNEL,山の中を通る道,a passage dug through a mountain,2,4,D
-grade3-012,SINGER,歌を歌う人,a person who performs music with the voice,5,2,A
-grade3-012,GOLDEN,金の色をした,bright yellow like a precious metal,7,2,A
+grade3-012,TOMATO,赤く丸いサラダ用野菜,a round red vegetable often used in salads,2,0,A
+grade3-012,TURTLE,亀,an animal with a hard shell that moves slowly,2,0,D
+grade3-012,MESSAGE,伝言,a piece of information sent to someone,2,2,D
+grade3-012,TUNNEL,山を掘り抜いた通り道,a passage dug through a mountain,2,4,D
+grade3-012,SINGER,歌手,a person who performs music with the voice,5,2,A
+grade3-012,GOLDEN,金色の,bright yellow like a precious metal,7,2,A
 grade3-013,TENNIS,ラケットで打ち合う球技,a game hitting a ball over a net with rackets,0,1,A
-grade3-013,SILVER,光る白っぽい金属,a shiny white metal used for jewelry,0,6,D
+grade3-013,SILVER,銀,a shiny white metal used for jewelry,0,6,D
 grade3-013,MUSEUM,博物館,a building where old and valuable objects are shown,2,0,D
 grade3-013,COSTLY,高価な,having a high price,2,2,A
-grade3-013,CAMPING,野外でテントに泊まること,living outdoors in a tent for fun,2,2,D
+grade3-013,CAMPING,野営,living outdoors in a tent for fun,2,2,D
 grade3-013,SHOP,店,a place where you buy things,2,4,D
 grade3-013,PAPER,紙,thin sheets used for writing or printing,5,2,A
-grade3-013,MONKEY,サル,a clever animal that climbs trees,7,0,A
-grade3-014,LION,百獣の王,a large wild cat called the king of beasts,0,0,D
-grade3-014,OFFICE,会社,a place where people do business work,2,0,A
-grade3-014,FRIEND,親しい仲間,a person you like and know well,2,2,D
+grade3-013,MONKEY,猿,a clever animal that climbs trees,7,0,A
+grade3-014,LION,獅子,a large wild cat called the king of beasts,0,0,D
+grade3-014,OFFICE,事務所、会社,a place where people do business work,2,0,A
+grade3-014,FRIEND,友達,a person you like and know well,2,2,D
 grade3-014,CANDY,飴,a small sweet food made of sugar,2,4,D
 grade3-014,ERASER,消しゴム,a tool for removing pencil marks,3,6,D
 grade3-014,DINNER,夕食,the main meal eaten in the evening,4,1,A
 grade3-014,MONEY,お金,coins and bills used to buy things,6,0,A
 grade3-014,WAR,戦争,fighting between countries,8,4,A
-grade3-015,ANSWER,問いへの返事,a reply to a question,0,1,A
-grade3-015,SCARED,怖がった,feeling afraid of something,0,3,D
-grade3-015,STONE,硬くて小さい鉱物,a small hard piece of rock,1,7,D
+grade3-015,ANSWER,答え、返事,a reply to a question,0,1,A
+grade3-015,SCARED,怖がった、おびえた,feeling afraid of something,0,3,D
+grade3-015,STONE,石,a small hard piece of rock,1,7,D
 grade3-015,KING,王,the male ruler of a country,2,0,D
 grade3-015,RABBIT,ウサギ,a small animal with long ears that hops,2,2,A
-grade3-015,BLANKET,寒いとき体を包む布,a large cloth for keeping warm in bed,2,5,D
-grade3-015,GARDEN,草花を植えた庭,a place outside where flowers and plants grow,5,0,A
-grade3-015,NOVEL,長い物語の本,a long story written as a book,7,2,A
+grade3-015,BLANKET,毛布,a large cloth for keeping warm in bed,2,5,D
+grade3-015,GARDEN,庭,a place outside where flowers and plants grow,5,0,A
+grade3-015,NOVEL,小説,a long story written as a book,7,2,A
 grade3-016,DOLPHIN,イルカ,a smart sea animal that looks like a big fish,0,2,D
 grade3-016,BICYCLE,自転車,a vehicle with two wheels that you pedal,0,4,D
 grade3-016,MOVIE,映画,a story shown on a screen in a theater,1,1,A
-grade3-016,HAPPY,うれしい気持ち,a feeling of joy and pleasure,3,0,A
+grade3-016,HAPPY,幸せな、うれしい,a feeling of joy and pleasure,3,0,A
 grade3-016,HOBBY,趣味,an activity you do for fun in your free time,3,0,D
-grade3-016,HEALTH,体と心の良い状態,the state of having a body and mind that work well,3,6,D
+grade3-016,HEALTH,健康,the state of having a body and mind that work well,3,6,D
 grade3-016,LEAF,葉,a flat green part of a plant,5,4,A
-grade3-016,FLIGHT,空の移動,a trip through the air on a plane,8,2,A
-grade3-017,PRICE,値段,the amount of money you pay for something,0,3,A
-grade3-017,RAINY,雨降りの,wet with water falling from clouds,0,4,D
-grade3-017,MOUNTAIN,高くそびえる大地,a very high piece of land,1,1,D
-grade3-017,HOSPITAL,病人を治療する施設,a place where sick people are treated by doctors,2,0,A
+grade3-016,FLIGHT,飛行,a trip through the air on a plane,8,2,A
+grade3-017,PRICE,値段、価格,the amount of money you pay for something,0,3,A
+grade3-017,RAINY,雨の,wet with water falling from clouds,0,4,D
+grade3-017,MOUNTAIN,山,a very high piece of land,1,1,D
+grade3-017,HOSPITAL,病院,a place where sick people are treated by doctors,2,0,A
 grade3-017,LUNCH,昼食,the meal you eat in the middle of the day,2,7,D
-grade3-017,SNOWY,雪の,covered with white flakes from the sky in winter,4,0,A
+grade3-017,SNOWY,雪に覆われた,covered with white flakes from the sky in winter,4,0,A
 grade3-017,CARROT,にんじん,a long orange vegetable that grows under the ground,6,0,A
 grade3-017,NATION,国家,a large group of people living under one government,8,1,A
 grade3-018,SHALLOW,浅い,not deep,0,2,D
 grade3-018,SPRING,春,the season after winter when flowers bloom,0,2,A
 grade3-018,DISCOUNT,割引,an amount of money taken off a price,1,0,D
 grade3-018,ANIMAL,動物,a living thing that is not a plant,2,2,A
-grade3-018,MIRROR,姿を映す道具,a glass object that shows your reflection,2,5,D
+grade3-018,MIRROR,鏡,a glass object that shows your reflection,2,5,D
 grade3-018,CULTURE,文化,the customs and arts of a group of people,4,0,A
 grade3-018,MOON,月,the bright round object that shines at night in the sky,6,4,A
-grade3-018,TIGER,トラ,a large wild cat with orange fur and black stripes,8,0,A
+grade3-018,TIGER,虎,a large wild cat with orange fur and black stripes,8,0,A
 grade3-019,CHEAP,安い,costing very little money,0,1,D
 grade3-019,COUPON,割引券,a paper that lets you pay less for something,0,1,A
-grade3-019,TEACHER,授業を教える人,a person whose job is to give lessons at school,2,5,D
-grade3-019,CANDLE,火をともす棒,a wax stick with a wick that you light to make light,3,0,A
+grade3-019,TEACHER,先生、教師,a person whose job is to give lessons at school,2,5,D
+grade3-019,CANDLE,ろうそく,a wax stick with a wick that you light to make light,3,0,A
 grade3-019,DESERT,砂漠,a hot dry place covered with sand,3,3,D
-grade3-019,AFRAID,こわいと感じる,feeling scared of something,3,7,D
-grade3-019,SPEECH,人前で話すこと,a talk given to an audience,6,0,A
+grade3-019,AFRAID,怖がって,feeling scared of something,3,7,D
+grade3-019,SPEECH,演説,a talk given to an audience,6,0,A
 grade3-019,TIRED,疲れた,wanting to rest or sleep after work,8,3,A
 grade3-020,VOLCANO,火山,an opening in the earth that sends out hot lava,0,2,D
 grade3-020,VILLAGE,村,a small group of houses in a rural area,0,4,D
-grade3-020,COOKIE,甘い焼き菓子,a small sweet baked food,1,0,A
+grade3-020,COOKIE,小さな甘い焼き菓子,a small sweet baked food,1,0,A
 grade3-020,COUNTRY,国,an area of land with its own government,2,6,D
-grade3-020,LION,百獣の王,a large wild cat called the king of beasts,3,4,A
-grade3-020,DRAMA,劇,a play performed on a stage,4,0,A
-grade3-020,FOREST,木が多く茂る場所,a large area covered with many trees,6,1,A
-grade3-020,HUNGRY,空腹の,wanting to eat food,8,1,A
+grade3-020,LION,獅子,a large wild cat called the king of beasts,3,4,A
+grade3-020,DRAMA,劇、演劇,a play performed on a stage,4,0,A
+grade3-020,FOREST,森,a large area covered with many trees,6,1,A
+grade3-020,HUNGRY,空腹な,wanting to eat food,8,1,A
 grade3-021,QUEEN,女王,a woman who rules a kingdom,0,3,D
-grade3-021,FOREST,木が多く茂る場所,a large area covered with many trees,1,0,D
-grade3-021,FUTURE,未来,the time that has not come yet,1,0,A
-grade3-021,FORGET,思い出せなくなる,to lose the memory of something,1,7,D
-grade3-021,REMEMBER,記憶にとどめる,to keep something in your mind,3,0,A
+grade3-021,FOREST,森,a large area covered with many trees,1,0,D
+grade3-021,FUTURE,未来、将来,the time that has not come yet,1,0,A
+grade3-021,FORGET,忘れる,to lose the memory of something,1,7,D
+grade3-021,REMEMBER,覚えている,to keep something in your mind,3,0,A
 grade3-021,BUTTER,牛乳から作る黄色い油脂,a soft yellow food made from milk fat,3,5,D
-grade3-021,SAD,悲しみを感じる,feeling unhappy,5,0,A
-grade3-021,DOCTOR,病気を診る医師,a person who treats sick people,8,0,A
+grade3-021,SAD,悲しい,feeling unhappy,5,0,A
+grade3-021,DOCTOR,医者,a person who treats sick people,8,0,A
 grade3-022,MARKET,市場,a place where people buy and sell things,0,0,D
-grade3-022,PET,家で飼う動物,an animal kept at home for company,1,4,A
+grade3-022,PET,愛玩動物,an animal kept at home for company,1,4,A
 grade3-022,ELEPHANT,象,a very large gray animal with a long nose,1,5,D
-grade3-022,KITCHEN,料理をする場所,a room where you cook food,3,0,A
-grade3-022,TOMATO,赤くて丸い野菜,a round red vegetable often used in salads,3,2,D
-grade3-022,TRAIN,電車,a long vehicle that runs on rails,4,7,D
-grade3-022,MOTHER,自分を生んだ女性,a woman who gave birth to you,5,2,A
+grade3-022,KITCHEN,台所,a room where you cook food,3,0,A
+grade3-022,TOMATO,赤く丸いサラダ用野菜,a round red vegetable often used in salads,3,2,D
+grade3-022,TRAIN,電車、列車,a long vehicle that runs on rails,4,7,D
+grade3-022,MOTHER,母,a woman who gave birth to you,5,2,A
 grade3-022,RETURN,返品する,to send something back to the store,7,0,A
 grade3-023,CARROT,にんじん,a long orange vegetable that grows under the ground,0,1,A
-grade3-023,TEACHER,授業を教える人,a person whose job is to give lessons at school,0,6,D
-grade3-023,KITCHEN,料理をする場所,a room where you cook food,2,2,D
-grade3-023,LIBRARY,本を借りられる場所,a place where you can borrow books,2,4,D
+grade3-023,TEACHER,先生、教師,a person whose job is to give lessons at school,0,6,D
+grade3-023,KITCHEN,台所,a room where you cook food,2,2,D
+grade3-023,LIBRARY,図書館,a place where you can borrow books,2,4,D
 grade3-023,LEAF,葉,a flat green part of a plant,2,4,A
 grade3-023,TENNIS,ラケットで打ち合う球技,a game hitting a ball over a net with rackets,3,0,D
-grade3-023,CAREER,経歴,the work you do over your whole life,5,2,A
-grade3-023,SUNNY,晴れの,full of bright light with no clouds,8,0,A
-grade3-024,LESSON,教えを受ける時間,a period of time when you are taught something,0,0,A
-grade3-024,LIBRARY,本を借りられる場所,a place where you can borrow books,0,0,D
-grade3-024,SCHOOL,子どもが学ぶ場所,a place where children learn,0,2,D
-grade3-024,CONCERT,音楽の公演会,a show where musicians play for an audience,1,6,D
-grade3-024,PICTURE,絵や写真,"an image made by drawing, painting, or a camera",2,4,D
+grade3-023,CAREER,経歴、職業,the work you do over your whole life,5,2,A
+grade3-023,SUNNY,晴れた,full of bright light with no clouds,8,0,A
+grade3-024,LESSON,授業、けいこ,a period of time when you are taught something,0,0,A
+grade3-024,LIBRARY,図書館,a place where you can borrow books,0,0,D
+grade3-024,SCHOOL,学校,a place where children learn,0,2,D
+grade3-024,CONCERT,演奏会,a show where musicians play for an audience,1,6,D
+grade3-024,PICTURE,絵、写真,"an image made by drawing, painting, or a camera",2,4,D
 grade3-024,ONION,たまねぎ,a round vegetable with layers that can make you cry,3,2,A
-grade3-024,LETTER,郵便で送る文章,a written message sent by mail,5,2,A
+grade3-024,LETTER,手紙,a written message sent by mail,5,2,A
 grade3-024,FLOWER,花,the colorful part of a plant that grows seeds,8,0,A
 grade3-025,VOLCANO,火山,an opening in the earth that sends out hot lava,0,1,A
 grade3-025,CAMERA,写真を撮る機械,a machine for taking pictures,0,4,D
-grade3-025,WINDOW,壁にある開口部,an opening in a wall that lets light in,2,0,D
+grade3-025,WINDOW,窓,an opening in a wall that lets light in,2,0,D
 grade3-025,FISHING,釣り,sport of catching creatures in water with a hook and line,2,2,D
-grade3-025,FAMILY,一緒に暮らす身内,people related by blood or marriage who live together,2,2,A
+grade3-025,FAMILY,家族,people related by blood or marriage who live together,2,2,A
 grade3-025,LUNCH,昼食,the meal you eat in the middle of the day,2,6,D
 grade3-025,STRONG,強い,having great power or force,4,2,A
-grade3-025,WONDER,不思議に思う,to want to know something,7,0,A
+grade3-025,WONDER,疑問に思う,to want to know something,7,0,A
 grade3-026,SALE,特売,a time when goods are sold at lower prices,0,4,D
 grade3-026,SALARY,給料,money paid to a worker each month,1,1,A
-grade3-026,SUMMER,一年で最も暑い季節,the hottest season of the year,1,1,D
+grade3-026,SUMMER,夏,the hottest season of the year,1,1,D
 grade3-026,WAR,戦争,fighting between countries,2,7,D
 grade3-026,UMBRELLA,傘,a thing you hold over your head to stay dry,3,0,A
 grade3-026,RETURN,返品する,to send something back to the store,3,3,D
-grade3-026,WEATHER,晴れや雨などの空模様,conditions outside such as rain or sun,5,0,A
-grade3-026,MOUNTAIN,高くそびえる大地,a very high piece of land,8,0,A
+grade3-026,WEATHER,天気,conditions outside such as rain or sun,5,0,A
+grade3-026,MOUNTAIN,山,a very high piece of land,8,0,A
 grade3-027,KING,王,the male ruler of a country,0,1,A
-grade3-027,GUITAR,弦をはじく楽器,a musical instrument with six strings,0,4,D
-grade3-027,PENGUIN,飛べない南極の鳥,a black and white bird that cannot fly,1,6,D
-grade3-027,OFFICE,会社,a place where people do business work,2,1,A
-grade3-027,CHEESE,牛乳から作る食品,a food made from milk that is often yellow,3,0,D
-grade3-027,ORANGE,橙色の柑橘類,a sweet citrus fruit with thick bright skin,4,2,A
-grade3-027,OCEAN,広く大きな海,a very large body of salt water,4,2,D
+grade3-027,GUITAR,六本の弦の楽器,a musical instrument with six strings,0,4,D
+grade3-027,PENGUIN,飛べない海鳥,a black and white bird that cannot fly,1,6,D
+grade3-027,OFFICE,事務所、会社,a place where people do business work,2,1,A
+grade3-027,CHEESE,牛乳を固めた食品,a food made from milk that is often yellow,3,0,D
+grade3-027,ORANGE,皮の厚い甘い柑橘,a sweet citrus fruit with thick bright skin,4,2,A
+grade3-027,OCEAN,海、大洋,a very large body of salt water,4,2,D
 grade3-027,STATION,駅,a place where trains stop,7,0,A
-grade3-028,REMEMBER,記憶にとどめる,to keep something in your mind,0,0,A
-grade3-028,MANAGER,管理者,a person who controls a business or team,0,2,D
-grade3-028,BANANA,黄色くて細長い果物,a long curved yellow fruit,2,0,A
-grade3-028,BLANKET,寒いとき体を包む布,a large cloth for keeping warm in bed,2,0,D
-grade3-028,ANGRY,腹を立てている,feeling very upset and wanting to shout,3,6,D
+grade3-028,REMEMBER,覚えている,to keep something in your mind,0,0,A
+grade3-028,MANAGER,経営者、管理者,a person who controls a business or team,0,2,D
+grade3-028,BANANA,黄色く細長い果物,a long curved yellow fruit,2,0,A
+grade3-028,BLANKET,毛布,a large cloth for keeping warm in bed,2,0,D
+grade3-028,ANGRY,怒った,feeling very upset and wanting to shout,3,6,D
 grade3-028,MOVIE,映画,a story shown on a screen in a theater,4,4,D
-grade3-028,RIVER,地上を流れる水の道,a long flow of water across land toward the sea,6,2,A
+grade3-028,RIVER,川,a long flow of water across land toward the sea,6,2,A
 grade3-028,TICKET,切符,a small paper that lets you enter or ride,8,0,A
-grade3-029,QUESTION,答えを求める文,a sentence that asks for an answer,0,0,A
-grade3-029,SCARED,怖がった,feeling afraid of something,0,3,D
-grade3-029,NURSE,患者を看護する人,a person who cares for sick people in a hospital,0,7,D
-grade3-029,PUZZLE,なぞ、難問,a game or problem that needs thinking to solve,2,0,D
-grade3-029,FATHER,男性の親,a male parent,2,2,A
-grade3-029,GENTLE,おだやかで優しい,"soft, kind and calm in manner",4,2,A
-grade3-029,TIGER,トラ,a large wild cat with orange fur and black stripes,4,5,D
-grade3-029,ENGINE,動力を生む機械,a machine that gives power to move a vehicle,7,0,A
-grade3-030,FEVER,発熱,body temperature much higher than normal,0,5,D
-grade3-030,BOTTLE,水を入れる容器,a glass or plastic container for drinks,1,3,D
-grade3-030,BREAD,小麦を焼いた食品,a food baked from flour and water,1,3,A
+grade3-029,QUESTION,質問,a sentence that asks for an answer,0,0,A
+grade3-029,SCARED,怖がった、おびえた,feeling afraid of something,0,3,D
+grade3-029,NURSE,看護師,a person who cares for sick people in a hospital,0,7,D
+grade3-029,PUZZLE,難問、なぞ,a game or problem that needs thinking to solve,2,0,D
+grade3-029,FATHER,父,a male parent,2,2,A
+grade3-029,GENTLE,優しい、穏やかな,"soft, kind and calm in manner",4,2,A
+grade3-029,TIGER,虎,a large wild cat with orange fur and black stripes,4,5,D
+grade3-029,ENGINE,発動機,a machine that gives power to move a vehicle,7,0,A
+grade3-030,FEVER,熱、発熱,body temperature much higher than normal,0,5,D
+grade3-030,BOTTLE,瓶,a glass or plastic container for drinks,1,3,D
+grade3-030,BREAD,小麦粉を焼いた食品,a food baked from flour and water,1,3,A
 grade3-030,DINNER,夕食,the main meal eaten in the evening,1,7,D
 grade3-030,AUTUMN,秋,the season between summer and winter,3,1,D
 grade3-030,BUTTER,牛乳から作る黄色い油脂,a soft yellow food made from milk fat,4,0,A
 grade3-030,QUEEN,女王,a woman who rules a kingdom,6,0,A
-grade3-030,ANSWER,問いへの返事,a reply to a question,8,0,A
+grade3-030,ANSWER,答え、返事,a reply to a question,8,0,A

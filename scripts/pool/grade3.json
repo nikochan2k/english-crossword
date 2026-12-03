@@ -1,222 +1,222 @@
 [
 	{
 		"word": "health",
-		"clue": "体と心の良い状態",
+		"clue": "健康",
 		"clue_en": "the state of having a body and mind that work well"
 	},
 	{
 		"word": "doctor",
-		"clue": "病気を診る医師",
+		"clue": "医者",
 		"clue_en": "a person who treats sick people"
 	},
 	{
 		"word": "hospital",
-		"clue": "病人を治療する施設",
+		"clue": "病院",
 		"clue_en": "a place where sick people are treated by doctors"
 	},
 	{
 		"word": "medicine",
-		"clue": "病気を治す薬",
+		"clue": "薬",
 		"clue_en": "something you take to get well when sick"
 	},
 	{
 		"word": "nurse",
-		"clue": "患者を看護する人",
+		"clue": "看護師",
 		"clue_en": "a person who cares for sick people in a hospital"
 	},
 	{
 		"word": "music",
-		"clue": "音で表現する芸術",
+		"clue": "音楽",
 		"clue_en": "sounds arranged in a pleasing way"
 	},
 	{
 		"word": "piano",
-		"clue": "鍵盤のある楽器",
+		"clue": "白黒の鍵盤の楽器",
 		"clue_en": "a large musical instrument with black and white keys"
 	},
 	{
 		"word": "guitar",
-		"clue": "弦をはじく楽器",
+		"clue": "六本の弦の楽器",
 		"clue_en": "a musical instrument with six strings"
 	},
 	{
 		"word": "concert",
-		"clue": "音楽の公演会",
+		"clue": "演奏会",
 		"clue_en": "a show where musicians play for an audience"
 	},
 	{
 		"word": "singer",
-		"clue": "歌を歌う人",
+		"clue": "歌手",
 		"clue_en": "a person who performs music with the voice"
 	},
 	{
 		"word": "happy",
-		"clue": "うれしい気持ち",
+		"clue": "幸せな、うれしい",
 		"clue_en": "a feeling of joy and pleasure"
 	},
 	{
 		"word": "angry",
-		"clue": "腹を立てている",
+		"clue": "怒った",
 		"clue_en": "feeling very upset and wanting to shout"
 	},
 	{
 		"word": "sad",
-		"clue": "悲しみを感じる",
+		"clue": "悲しい",
 		"clue_en": "feeling unhappy"
 	},
 	{
 		"word": "afraid",
-		"clue": "こわいと感じる",
+		"clue": "怖がって",
 		"clue_en": "feeling scared of something"
 	},
 	{
 		"word": "worry",
-		"clue": "心配で不安になる",
+		"clue": "心配する",
 		"clue_en": "to feel anxious about something"
 	},
 	{
 		"word": "lesson",
-		"clue": "教えを受ける時間",
+		"clue": "授業、けいこ",
 		"clue_en": "a period of time when you are taught something"
 	},
 	{
 		"word": "school",
-		"clue": "子どもが学ぶ場所",
+		"clue": "学校",
 		"clue_en": "a place where children learn"
 	},
 	{
 		"word": "teacher",
-		"clue": "授業を教える人",
+		"clue": "先生、教師",
 		"clue_en": "a person whose job is to give lessons at school"
 	},
 	{
 		"word": "student",
-		"clue": "学校で学ぶ人",
+		"clue": "生徒、学生",
 		"clue_en": "a person who learns at a school"
 	},
 	{
 		"word": "subject",
-		"clue": "学校の教科",
+		"clue": "教科、科目",
 		"clue_en": "a school class like math or science"
 	},
 	{
 		"word": "exam",
-		"clue": "学力を測るテスト",
+		"clue": "試験",
 		"clue_en": "a test to check what you have learned"
 	},
 	{
 		"word": "answer",
-		"clue": "問いへの返事",
+		"clue": "答え、返事",
 		"clue_en": "a reply to a question"
 	},
 	{
 		"word": "question",
-		"clue": "答えを求める文",
+		"clue": "質問",
 		"clue_en": "a sentence that asks for an answer"
 	},
 	{
 		"word": "novel",
-		"clue": "長い物語の本",
+		"clue": "小説",
 		"clue_en": "a long story written as a book"
 	},
 	{
 		"word": "library",
-		"clue": "本を借りられる場所",
+		"clue": "図書館",
 		"clue_en": "a place where you can borrow books"
 	},
 	{
 		"word": "bread",
-		"clue": "小麦を焼いた食品",
+		"clue": "小麦粉を焼いた食品",
 		"clue_en": "a food baked from flour and water"
 	},
 	{
 		"word": "cheese",
-		"clue": "牛乳から作る食品",
+		"clue": "牛乳を固めた食品",
 		"clue_en": "a food made from milk that is often yellow"
 	},
 	{
 		"word": "orange",
-		"clue": "橙色の柑橘類",
+		"clue": "皮の厚い甘い柑橘",
 		"clue_en": "a sweet citrus fruit with thick bright skin"
 	},
 	{
 		"word": "banana",
-		"clue": "黄色くて細長い果物",
+		"clue": "黄色く細長い果物",
 		"clue_en": "a long curved yellow fruit"
 	},
 	{
 		"word": "sugar",
-		"clue": "甘味料の一つ",
+		"clue": "砂糖",
 		"clue_en": "a sweet white or brown food used in cooking"
 	},
 	{
 		"word": "weather",
-		"clue": "晴れや雨などの空模様",
+		"clue": "天気",
 		"clue_en": "conditions outside such as rain or sun"
 	},
 	{
 		"word": "winter",
-		"clue": "一年で最も寒い季節",
+		"clue": "冬",
 		"clue_en": "the coldest season of the year"
 	},
 	{
 		"word": "summer",
-		"clue": "一年で最も暑い季節",
+		"clue": "夏",
 		"clue_en": "the hottest season of the year"
 	},
 	{
 		"word": "forest",
-		"clue": "木が多く茂る場所",
+		"clue": "森",
 		"clue_en": "a large area covered with many trees"
 	},
 	{
 		"word": "river",
-		"clue": "地上を流れる水の道",
+		"clue": "川",
 		"clue_en": "a long flow of water across land toward the sea"
 	},
 	{
 		"word": "ocean",
-		"clue": "広く大きな海",
+		"clue": "海、大洋",
 		"clue_en": "a very large body of salt water"
 	},
 	{
 		"word": "mountain",
-		"clue": "高くそびえる大地",
+		"clue": "山",
 		"clue_en": "a very high piece of land"
 	},
 	{
 		"word": "island",
-		"clue": "海に囲まれた陸地",
+		"clue": "島",
 		"clue_en": "land surrounded by sea"
 	},
 	{
 		"word": "garden",
-		"clue": "草花を植えた庭",
+		"clue": "庭",
 		"clue_en": "a place outside where flowers and plants grow"
 	},
 	{
 		"word": "window",
-		"clue": "壁にある開口部",
+		"clue": "窓",
 		"clue_en": "an opening in a wall that lets light in"
 	},
 	{
 		"word": "kitchen",
-		"clue": "料理をする場所",
+		"clue": "台所",
 		"clue_en": "a room where you cook food"
 	},
 	{
 		"word": "blanket",
-		"clue": "寒いとき体を包む布",
+		"clue": "毛布",
 		"clue_en": "a large cloth for keeping warm in bed"
 	},
 	{
 		"word": "pillow",
-		"clue": "頭をのせて寝る物",
+		"clue": "枕",
 		"clue_en": "a soft thing you rest your head on in bed"
 	},
 	{
 		"word": "mirror",
-		"clue": "姿を映す道具",
+		"clue": "鏡",
 		"clue_en": "a glass object that shows your reflection"
 	},
 	{
@@ -226,177 +226,177 @@
 	},
 	{
 		"word": "phone",
-		"clue": "通話する機械",
+		"clue": "電話",
 		"clue_en": "a machine you use to talk to people far away"
 	},
 	{
 		"word": "message",
-		"clue": "言葉を送る文",
+		"clue": "伝言",
 		"clue_en": "a piece of information sent to someone"
 	},
 	{
 		"word": "letter",
-		"clue": "郵便で送る文章",
+		"clue": "手紙",
 		"clue_en": "a written message sent by mail"
 	},
 	{
 		"word": "mother",
-		"clue": "自分を生んだ女性",
+		"clue": "母",
 		"clue_en": "a woman who gave birth to you"
 	},
 	{
 		"word": "father",
-		"clue": "男性の親",
+		"clue": "父",
 		"clue_en": "a male parent"
 	},
 	{
 		"word": "brother",
-		"clue": "同じ親の息子",
+		"clue": "兄弟",
 		"clue_en": "a boy with the same parents as you"
 	},
 	{
 		"word": "sister",
-		"clue": "同じ親の娘",
+		"clue": "姉妹",
 		"clue_en": "a girl who has the same parents as you"
 	},
 	{
 		"word": "friend",
-		"clue": "親しい仲間",
+		"clue": "友達",
 		"clue_en": "a person you like and know well"
 	},
 	{
 		"word": "family",
-		"clue": "一緒に暮らす身内",
+		"clue": "家族",
 		"clue_en": "people related by blood or marriage who live together"
 	},
 	{
 		"word": "people",
-		"clue": "多くの人",
+		"clue": "人々",
 		"clue_en": "human beings in general"
 	},
 	{
 		"word": "wonder",
-		"clue": "不思議に思う",
+		"clue": "疑問に思う",
 		"clue_en": "to want to know something"
 	},
 	{
 		"word": "believe",
-		"clue": "本当だと思う",
+		"clue": "信じる",
 		"clue_en": "to think something is true"
 	},
 	{
 		"word": "forget",
-		"clue": "思い出せなくなる",
+		"clue": "忘れる",
 		"clue_en": "to lose the memory of something"
 	},
 	{
 		"word": "remember",
-		"clue": "記憶にとどめる",
+		"clue": "覚えている",
 		"clue_en": "to keep something in your mind"
 	},
 	{
 		"word": "pencil",
-		"clue": "黒い芯で書く道具",
+		"clue": "鉛筆",
 		"clue_en": "a thin stick with lead used for writing"
 	},
 	{
 		"word": "scissors",
-		"clue": "紙を切る道具",
+		"clue": "はさみ",
 		"clue_en": "a tool with two blades for cutting paper"
 	},
 	{
 		"word": "bottle",
-		"clue": "水を入れる容器",
+		"clue": "瓶",
 		"clue_en": "a glass or plastic container for drinks"
 	},
 	{
 		"word": "basket",
-		"clue": "物を入れる編んだ容器",
+		"clue": "かご",
 		"clue_en": "a container woven from strips of wood or plastic"
 	},
 	{
 		"word": "cookie",
-		"clue": "甘い焼き菓子",
+		"clue": "小さな甘い焼き菓子",
 		"clue_en": "a small sweet baked food"
 	},
 	{
 		"word": "candle",
-		"clue": "火をともす棒",
+		"clue": "ろうそく",
 		"clue_en": "a wax stick with a wick that you light to make light"
 	},
 	{
 		"word": "stone",
-		"clue": "硬くて小さい鉱物",
+		"clue": "石",
 		"clue_en": "a small hard piece of rock"
 	},
 	{
 		"word": "silver",
-		"clue": "光る白っぽい金属",
+		"clue": "銀",
 		"clue_en": "a shiny white metal used for jewelry"
 	},
 	{
 		"word": "golden",
-		"clue": "金の色をした",
+		"clue": "金色の",
 		"clue_en": "bright yellow like a precious metal"
 	},
 	{
 		"word": "nervous",
-		"clue": "緊張して落ち着かない",
+		"clue": "緊張した",
 		"clue_en": "not calm and tense before something"
 	},
 	{
 		"word": "gentle",
-		"clue": "おだやかで優しい",
+		"clue": "優しい、穏やかな",
 		"clue_en": "soft, kind and calm in manner"
 	},
 	{
 		"word": "polite",
-		"clue": "礼儀をわきまえた",
+		"clue": "礼儀正しい",
 		"clue_en": "showing good manners and respect to others"
 	},
 	{
 		"word": "honest",
-		"clue": "うそをつかない",
+		"clue": "正直な",
 		"clue_en": "always telling the truth"
 	},
 	{
 		"word": "silent",
-		"clue": "声や音がない",
+		"clue": "静かな、無言の",
 		"clue_en": "without any sound"
 	},
 	{
 		"word": "speech",
-		"clue": "人前で話すこと",
+		"clue": "演説",
 		"clue_en": "a talk given to an audience"
 	},
 	{
 		"word": "bridge",
-		"clue": "川や谷を渡る設備",
+		"clue": "橋",
 		"clue_en": "a structure built over a river or road"
 	},
 	{
 		"word": "tunnel",
-		"clue": "山の中を通る道",
+		"clue": "山を掘り抜いた通り道",
 		"clue_en": "a passage dug through a mountain"
 	},
 	{
 		"word": "engine",
-		"clue": "動力を生む機械",
+		"clue": "発動機",
 		"clue_en": "a machine that gives power to move a vehicle"
 	},
 	{
 		"word": "wallet",
-		"clue": "お金を入れて持つ物",
+		"clue": "財布",
 		"clue_en": "a small flat case for money and cards"
 	},
 	{
 		"word": "tomato",
-		"clue": "赤くて丸い野菜",
+		"clue": "赤く丸いサラダ用野菜",
 		"clue_en": "a round red vegetable often used in salads"
 	},
 	{
 		"word": "pet",
-		"clue": "家で飼う動物",
+		"clue": "愛玩動物",
 		"clue_en": "an animal kept at home for company"
 	},
 	{
@@ -406,7 +406,7 @@
 	},
 	{
 		"word": "fever",
-		"clue": "発熱",
+		"clue": "熱、発熱",
 		"clue_en": "body temperature much higher than normal"
 	},
 	{
@@ -476,7 +476,7 @@
 	},
 	{
 		"word": "price",
-		"clue": "値段",
+		"clue": "値段、価格",
 		"clue_en": "the amount of money you pay for something"
 	},
 	{
@@ -501,7 +501,7 @@
 	},
 	{
 		"word": "grape",
-		"clue": "ブドウ",
+		"clue": "ぶどう",
 		"clue_en": "a small round fruit that grows in bunches"
 	},
 	{
@@ -511,7 +511,7 @@
 	},
 	{
 		"word": "rainy",
-		"clue": "雨降りの",
+		"clue": "雨の",
 		"clue_en": "wet with water falling from clouds"
 	},
 	{
@@ -526,7 +526,7 @@
 	},
 	{
 		"word": "sunny",
-		"clue": "晴れの",
+		"clue": "晴れた",
 		"clue_en": "full of bright light with no clouds"
 	},
 	{
@@ -551,7 +551,7 @@
 	},
 	{
 		"word": "picture",
-		"clue": "絵や写真",
+		"clue": "絵、写真",
 		"clue_en": "an image made by drawing, painting, or a camera"
 	},
 	{
@@ -561,12 +561,12 @@
 	},
 	{
 		"word": "flight",
-		"clue": "空の移動",
+		"clue": "飛行",
 		"clue_en": "a trip through the air on a plane"
 	},
 	{
 		"word": "train",
-		"clue": "電車",
+		"clue": "電車、列車",
 		"clue_en": "a long vehicle that runs on rails"
 	},
 	{
@@ -576,7 +576,7 @@
 	},
 	{
 		"word": "robot",
-		"clue": "人の代わりに動く機械",
+		"clue": "人のように働く機械",
 		"clue_en": "a machine that can do jobs like a person"
 	},
 	{
@@ -626,12 +626,12 @@
 	},
 	{
 		"word": "honey",
-		"clue": "はちみつ",
+		"clue": "蜂蜜",
 		"clue_en": "a sweet sticky yellow food made by bees"
 	},
 	{
 		"word": "hungry",
-		"clue": "空腹の",
+		"clue": "空腹な",
 		"clue_en": "wanting to eat food"
 	},
 	{
@@ -641,12 +641,12 @@
 	},
 	{
 		"word": "future",
-		"clue": "未来",
+		"clue": "未来、将来",
 		"clue_en": "the time that has not come yet"
 	},
 	{
 		"word": "memory",
-		"clue": "記憶",
+		"clue": "記憶、思い出",
 		"clue_en": "something you can recall from the past"
 	},
 	{
@@ -656,7 +656,7 @@
 	},
 	{
 		"word": "monkey",
-		"clue": "サル",
+		"clue": "猿",
 		"clue_en": "a clever animal that climbs trees"
 	},
 	{
@@ -681,7 +681,7 @@
 	},
 	{
 		"word": "scared",
-		"clue": "怖がった",
+		"clue": "怖がった、おびえた",
 		"clue_en": "feeling afraid of something"
 	},
 	{
@@ -696,7 +696,7 @@
 	},
 	{
 		"word": "coffee",
-		"clue": "焙煎した豆で入れる黒い飲み物",
+		"clue": "焙煎豆の飲み物",
 		"clue_en": "a dark hot drink made from roasted beans"
 	},
 	{
@@ -731,12 +731,12 @@
 	},
 	{
 		"word": "office",
-		"clue": "会社",
+		"clue": "事務所、会社",
 		"clue_en": "a place where people do business work"
 	},
 	{
 		"word": "manager",
-		"clue": "管理者",
+		"clue": "経営者、管理者",
 		"clue_en": "a person who controls a business or team"
 	},
 	{
@@ -751,7 +751,7 @@
 	},
 	{
 		"word": "career",
-		"clue": "経歴",
+		"clue": "経歴、職業",
 		"clue_en": "the work you do over your whole life"
 	},
 	{
@@ -766,7 +766,7 @@
 	},
 	{
 		"word": "camping",
-		"clue": "野外でテントに泊まること",
+		"clue": "野営",
 		"clue_en": "living outdoors in a tent for fun"
 	},
 	{
@@ -781,17 +781,17 @@
 	},
 	{
 		"word": "drama",
-		"clue": "劇",
+		"clue": "劇、演劇",
 		"clue_en": "a play performed on a stage"
 	},
 	{
 		"word": "puzzle",
-		"clue": "なぞ、難問",
+		"clue": "難問、なぞ",
 		"clue_en": "a game or problem that needs thinking to solve"
 	},
 	{
 		"word": "picnic",
-		"clue": "野外で弁当を食べる遊び",
+		"clue": "屋外での行楽の食事",
 		"clue_en": "a meal eaten outside in a park or field"
 	},
 	{
@@ -806,27 +806,27 @@
 	},
 	{
 		"word": "dessert",
-		"clue": "食後の甘いもの",
+		"clue": "食後の甘い物",
 		"clue_en": "a sweet dish eaten at the end of a meal"
 	},
 	{
 		"word": "snowy",
-		"clue": "雪の",
+		"clue": "雪に覆われた",
 		"clue_en": "covered with white flakes from the sky in winter"
 	},
 	{
 		"word": "tiger",
-		"clue": "トラ",
+		"clue": "虎",
 		"clue_en": "a large wild cat with orange fur and black stripes"
 	},
 	{
 		"word": "lion",
-		"clue": "百獣の王",
+		"clue": "獅子",
 		"clue_en": "a large wild cat called the king of beasts"
 	},
 	{
 		"word": "turtle",
-		"clue": "カメ",
+		"clue": "亀",
 		"clue_en": "an animal with a hard shell that moves slowly"
 	},
 	{
@@ -836,7 +836,7 @@
 	},
 	{
 		"word": "penguin",
-		"clue": "飛べない南極の鳥",
+		"clue": "飛べない海鳥",
 		"clue_en": "a black and white bird that cannot fly"
 	},
 	{

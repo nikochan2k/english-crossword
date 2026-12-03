@@ -1,327 +1,327 @@
 [
 	{
 		"word": "dog",
-		"clue": "人になつく動物",
+		"clue": "犬",
 		"clue_en": "a pet animal that barks and is friendly"
 	},
 	{
 		"word": "cat",
-		"clue": "ネズミを捕まえる動物",
+		"clue": "猫",
 		"clue_en": "a small furry pet that says meow"
 	},
 	{
 		"word": "book",
-		"clue": "文字が書かれた紙の束",
+		"clue": "本",
 		"clue_en": "something with pages you can read"
 	},
 	{
 		"word": "school",
-		"clue": "子どもが勉強する所",
+		"clue": "学校",
 		"clue_en": "a place where children study"
 	},
 	{
 		"word": "teacher",
-		"clue": "授業で教える人",
+		"clue": "先生、教師",
 		"clue_en": "a person who gives classes at school"
 	},
 	{
 		"word": "student",
-		"clue": "学ぶ人",
+		"clue": "生徒、学生",
 		"clue_en": "a person who learns in school"
 	},
 	{
 		"word": "friend",
-		"clue": "親しい仲間",
+		"clue": "友達",
 		"clue_en": "a person you know well and like"
 	},
 	{
 		"word": "family",
-		"clue": "一緒に暮らす身内",
+		"clue": "家族",
 		"clue_en": "relatives who live together in one home"
 	},
 	{
 		"word": "mother",
-		"clue": "自分を生んだ女性",
+		"clue": "母",
 		"clue_en": "a woman who gave birth to you"
 	},
 	{
 		"word": "father",
-		"clue": "自分を生んだ男性",
+		"clue": "父",
 		"clue_en": "a male parent of a child"
 	},
 	{
 		"word": "brother",
-		"clue": "同じ親を持つ男の兄弟",
+		"clue": "兄、弟",
 		"clue_en": "a boy who has the same parents as you"
 	},
 	{
 		"word": "sister",
-		"clue": "同じ親を持つ女の兄弟",
+		"clue": "姉、妹",
 		"clue_en": "a girl with the same mother and father as you"
 	},
 	{
 		"word": "grandma",
-		"clue": "親の母親",
+		"clue": "おばあちゃん",
 		"clue_en": "the mom of your mom or dad"
 	},
 	{
 		"word": "window",
-		"clue": "部屋の光を入れる開口部",
+		"clue": "窓",
 		"clue_en": "an opening in a wall that lets in light"
 	},
 	{
 		"word": "table",
-		"clue": "食卓の台",
+		"clue": "食卓、机",
 		"clue_en": "a piece of furniture you eat meals on"
 	},
 	{
 		"word": "chair",
-		"clue": "座るための家具",
+		"clue": "椅子",
 		"clue_en": "a piece of furniture for one person to sit on"
 	},
 	{
 		"word": "pencil",
-		"clue": "字を書く細い筆記具",
+		"clue": "鉛筆",
 		"clue_en": "a thin wooden stick used to write or draw"
 	},
 	{
 		"word": "eraser",
-		"clue": "書いた字を消す道具",
+		"clue": "消しゴム",
 		"clue_en": "a thing used to remove pencil marks"
 	},
 	{
 		"word": "paper",
-		"clue": "文字を書く薄い material",
+		"clue": "紙",
 		"clue_en": "a thin material used for writing or drawing"
 	},
 	{
 		"word": "lesson",
-		"clue": "決まった時間の授業",
+		"clue": "授業",
 		"clue_en": "a period of time for learning in a class"
 	},
 	{
 		"word": "exam",
-		"clue": "実力を調べる試験",
+		"clue": "試験",
 		"clue_en": "a test to check how much you have learned"
 	},
 	{
 		"word": "library",
-		"clue": "本を借りられる施設",
+		"clue": "図書館",
 		"clue_en": "a place where you can borrow books"
 	},
 	{
 		"word": "hospital",
-		"clue": "病気を治す施設",
+		"clue": "病院",
 		"clue_en": "a building where sick people are treated"
 	},
 	{
 		"word": "station",
-		"clue": "電車が発着する所",
+		"clue": "駅",
 		"clue_en": "a place where trains stop and leave"
 	},
 	{
 		"word": "market",
-		"clue": "食品などを売る店が集まる所",
+		"clue": "市場",
 		"clue_en": "a place where food and goods are sold"
 	},
 	{
 		"word": "shop",
-		"clue": "品物を売る店",
+		"clue": "店",
 		"clue_en": "a place where things are sold"
 	},
 	{
 		"word": "bank",
-		"clue": "お金を預ける所",
+		"clue": "銀行",
 		"clue_en": "a place where you can keep money safely"
 	},
 	{
 		"word": "park",
-		"clue": "誰でも遊べる広場",
+		"clue": "公園",
 		"clue_en": "an outdoor public place where people can play"
 	},
 	{
 		"word": "river",
-		"clue": "山から海へ流れる水",
+		"clue": "川",
 		"clue_en": "a long natural stream that flows to the sea"
 	},
 	{
 		"word": "mountain",
-		"clue": "非常に高く盛り上がった地形",
+		"clue": "山",
 		"clue_en": "a very high piece of land"
 	},
 	{
 		"word": "ocean",
-		"clue": "非常に広い海",
+		"clue": "海、大洋",
 		"clue_en": "a very large area of salt water"
 	},
 	{
 		"word": "forest",
-		"clue": "木が多く茂る所",
+		"clue": "森",
 		"clue_en": "a large area with many trees growing"
 	},
 	{
 		"word": "island",
-		"clue": "海に囲まれた陸地",
+		"clue": "島",
 		"clue_en": "a piece of land surrounded by sea"
 	},
 	{
 		"word": "weather",
-		"clue": "晴れや雨などの空模様",
+		"clue": "天気",
 		"clue_en": "what the sky is like, such as sunny or rainy"
 	},
 	{
 		"word": "rain",
-		"clue": "空から落ちる水",
+		"clue": "雨",
 		"clue_en": "water that falls from the sky"
 	},
 	{
 		"word": "snow",
-		"clue": "空から降る白い結晶",
+		"clue": "雪",
 		"clue_en": "white flakes of ice that fall from the sky in winter"
 	},
 	{
 		"word": "wind",
-		"clue": "空気の流れ",
+		"clue": "風",
 		"clue_en": "moving air that blows outside"
 	},
 	{
 		"word": "cloudy",
-		"clue": "空が雲に覆われた",
+		"clue": "曇った",
 		"clue_en": "weather when the sky is gray and not clear"
 	},
 	{
 		"word": "sunny",
-		"clue": "太陽が照る様子",
+		"clue": "晴れた",
 		"clue_en": "weather when the sky is bright and clear"
 	},
 	{
 		"word": "hot",
-		"clue": "温度が高い",
+		"clue": "暑い、熱い",
 		"clue_en": "very high in temperature"
 	},
 	{
 		"word": "cold",
-		"clue": "温度が低い",
+		"clue": "寒い、冷たい",
 		"clue_en": "having a low temperature, not hot"
 	},
 	{
 		"word": "morning",
-		"clue": "日の出から昼までの時間",
+		"clue": "朝",
 		"clue_en": "the early part of the day before noon"
 	},
 	{
 		"word": "evening",
-		"clue": "日暮れごろの時間",
+		"clue": "夕方、晩",
 		"clue_en": "the time of day when the sun goes down"
 	},
 	{
 		"word": "night",
-		"clue": "日が沈んでから朝までの時間",
+		"clue": "夜",
 		"clue_en": "the time from sunset until morning"
 	},
 	{
 		"word": "week",
-		"clue": "七日間",
+		"clue": "週",
 		"clue_en": "a period of seven days"
 	},
 	{
 		"word": "month",
-		"clue": "約三十日の期間",
+		"clue": "月、1か月",
 		"clue_en": "about thirty days, one of twelve in a year"
 	},
 	{
 		"word": "season",
-		"clue": "一年を区切った期間",
+		"clue": "季節",
 		"clue_en": "one of the four parts of a year"
 	},
 	{
 		"word": "summer",
-		"clue": "一年で最も暑い季節",
+		"clue": "夏",
 		"clue_en": "the hottest season of the year"
 	},
 	{
 		"word": "winter",
-		"clue": "一年で最も寒い季節",
+		"clue": "冬",
 		"clue_en": "the coldest season of the year"
 	},
 	{
 		"word": "spring",
-		"clue": "冬の次の季節",
+		"clue": "春",
 		"clue_en": "the season after winter"
 	},
 	{
 		"word": "lunch",
-		"clue": "昼に食べる食事",
+		"clue": "昼食",
 		"clue_en": "a meal you eat at noon"
 	},
 	{
 		"word": "dinner",
-		"clue": "夕方に食べる食事",
+		"clue": "夕食",
 		"clue_en": "the main meal eaten in the evening"
 	},
 	{
 		"word": "bread",
-		"clue": "小麦粉を焼いた食べ物",
+		"clue": "小麦粉を焼いた主食",
 		"clue_en": "food made from flour and baked"
 	},
 	{
 		"word": "milk",
-		"clue": "牛から搾る白い飲み物",
+		"clue": "牛乳",
 		"clue_en": "a white drink that comes from cows"
 	},
 	{
 		"word": "water",
-		"clue": "無色透明な飲み物の液体",
+		"clue": "水",
 		"clue_en": "a clear liquid that you drink"
 	},
 	{
 		"word": "juice",
-		"clue": "果物の搾り汁",
+		"clue": "果汁",
 		"clue_en": "a drink made from squeezed fruit"
 	},
 	{
 		"word": "apple",
-		"clue": "赤や緑の丸い果物",
+		"clue": "りんご",
 		"clue_en": "a round fruit that is red or green"
 	},
 	{
 		"word": "banana",
-		"clue": "黄色い細長い果物",
+		"clue": "黄色く細長い果物",
 		"clue_en": "a long curved fruit with yellow skin"
 	},
 	{
 		"word": "orange",
-		"clue": "橙色の柑橘類",
+		"clue": "赤みがかった黄色の柑橘",
 		"clue_en": "a round citrus fruit that is reddish yellow"
 	},
 	{
 		"word": "egg",
-		"clue": "鳥が産む丸い食材",
+		"clue": "卵",
 		"clue_en": "a round food laid by birds"
 	},
 	{
 		"word": "rice",
-		"clue": "主食の穀物",
+		"clue": "米、ご飯",
 		"clue_en": "a grain that is a main food"
 	},
 	{
 		"word": "soup",
-		"clue": "煮込んだ汁物",
+		"clue": "汁物",
 		"clue_en": "a hot liquid food cooked in water"
 	},
 	{
 		"word": "music",
-		"clue": "音を組み合わせた芸術",
+		"clue": "音楽",
 		"clue_en": "sounds put together to make art"
 	},
 	{
 		"word": "movie",
-		"clue": "映像を見せる作品",
+		"clue": "映画",
 		"clue_en": "a story shown on a screen"
 	},
 	{
 		"word": "picture",
-		"clue": "絵や写真",
+		"clue": "絵、写真",
 		"clue_en": "an image made with paint, pencil or a camera"
 	},
 	{
@@ -331,7 +331,7 @@
 	},
 	{
 		"word": "phone",
-		"clue": "離れた人と話す機械",
+		"clue": "電話",
 		"clue_en": "a machine to talk with people far away"
 	},
 	{
@@ -346,57 +346,57 @@
 	},
 	{
 		"word": "party",
-		"clue": "人が集まる催し",
+		"clue": "宴会、集まり",
 		"clue_en": "a happy event where people gather"
 	},
 	{
 		"word": "birthday",
-		"clue": "生まれた日の記念日",
+		"clue": "誕生日",
 		"clue_en": "the day each year you were born"
 	},
 	{
 		"word": "holiday",
-		"clue": "仕事や学校が休みの日",
+		"clue": "休日",
 		"clue_en": "a day off from work or school"
 	},
 	{
 		"word": "festival",
-		"clue": "地域の祭典",
+		"clue": "祭り",
 		"clue_en": "a fun event where a town celebrates together"
 	},
 	{
 		"word": "culture",
-		"clue": "ある社会の生活様式",
+		"clue": "文化",
 		"clue_en": "ways of life shared by a group of people"
 	},
 	{
 		"word": "custom",
-		"clue": "昔から続く決まり事",
+		"clue": "習慣、慣習",
 		"clue_en": "a way of doing things kept for a long time"
 	},
 	{
 		"word": "language",
-		"clue": "話す書く伝達手段",
+		"clue": "言語",
 		"clue_en": "words used by people to talk and write"
 	},
 	{
 		"word": "country",
-		"clue": "国境で区切られた領域",
+		"clue": "国",
 		"clue_en": "an area of land with its own government and borders"
 	},
 	{
 		"word": "world",
-		"clue": "地球上の全体",
+		"clue": "世界",
 		"clue_en": "the earth and all the people and things on it"
 	},
 	{
 		"word": "city",
-		"clue": "人口が多い大きな町",
+		"clue": "都市、市",
 		"clue_en": "a large town with many people living in it"
 	},
 	{
 		"word": "recycle",
-		"clue": "使い終わった物を再び使う",
+		"clue": "再利用する",
 		"clue_en": "to make old things useful again"
 	},
 	{
@@ -416,12 +416,12 @@
 	},
 	{
 		"word": "happy",
-		"clue": "うれしい",
+		"clue": "幸せな、うれしい",
 		"clue_en": "feeling good and pleased"
 	},
 	{
 		"word": "angry",
-		"clue": "怒っている",
+		"clue": "怒った",
 		"clue_en": "feeling very mad"
 	},
 	{
@@ -446,12 +446,12 @@
 	},
 	{
 		"word": "soccer",
-		"clue": "足でボールを蹴る球技",
+		"clue": "足で球を蹴る競技",
 		"clue_en": "a game where players kick a ball with their feet"
 	},
 	{
 		"word": "tennis",
-		"clue": "ラケットで打ち合う球技",
+		"clue": "庭球",
 		"clue_en": "a ball sport played with rackets over a net"
 	},
 	{
@@ -486,7 +486,7 @@
 	},
 	{
 		"word": "ancient",
-		"clue": "大昔の",
+		"clue": "古代の、大昔の",
 		"clue_en": "from a very long time ago"
 	},
 	{
@@ -501,7 +501,7 @@
 	},
 	{
 		"word": "farmer",
-		"clue": "農場で働く人",
+		"clue": "農家、農民",
 		"clue_en": "a person who grows crops and raises animals"
 	},
 	{
@@ -531,7 +531,7 @@
 	},
 	{
 		"word": "door",
-		"clue": "部屋の出入り口の戸",
+		"clue": "戸、扉",
 		"clue_en": "a thing you open to enter or leave a room"
 	},
 	{
@@ -546,7 +546,7 @@
 	},
 	{
 		"word": "rainy",
-		"clue": "雨の",
+		"clue": "雨の、雨降りの",
 		"clue_en": "weather when water falls from the sky"
 	},
 	{
@@ -576,7 +576,7 @@
 	},
 	{
 		"word": "price",
-		"clue": "値段",
+		"clue": "値段、価格",
 		"clue_en": "how much money you pay to buy something"
 	},
 	{
@@ -601,7 +601,7 @@
 	},
 	{
 		"word": "strong",
-		"clue": "強い",
+		"clue": "強い、力のある",
 		"clue_en": "able to lift heavy things"
 	},
 	{
@@ -611,7 +611,7 @@
 	},
 	{
 		"word": "noisy",
-		"clue": "騒がしい",
+		"clue": "うるさい、騒がしい",
 		"clue_en": "making a lot of loud sounds"
 	},
 	{
@@ -651,32 +651,32 @@
 	},
 	{
 		"word": "store",
-		"clue": "商品を売る店",
+		"clue": "店",
 		"clue_en": "a place where goods are sold"
 	},
 	{
 		"word": "buy",
-		"clue": "お金を払って手に入れる",
+		"clue": "買う",
 		"clue_en": "to get something by paying money"
 	},
 	{
 		"word": "sell",
-		"clue": "お金と引きかえに渡す",
+		"clue": "売る",
 		"clue_en": "to give something to someone for money"
 	},
 	{
 		"word": "value",
-		"clue": "値打ち",
+		"clue": "価値、値打ち",
 		"clue_en": "how much something is worth"
 	},
 	{
 		"word": "economy",
-		"clue": "お金や物の流れ",
+		"clue": "経済",
 		"clue_en": "the system of money and goods in a country"
 	},
 	{
 		"word": "wallet",
-		"clue": "お金を入れる袋",
+		"clue": "財布",
 		"clue_en": "a small flat case for paper money and cards"
 	},
 	{
@@ -686,67 +686,67 @@
 	},
 	{
 		"word": "jacket",
-		"clue": "短い上着",
+		"clue": "上着",
 		"clue_en": "a short coat"
 	},
 	{
 		"word": "shoes",
-		"clue": "足にはく物",
+		"clue": "靴",
 		"clue_en": "things you wear on your feet"
 	},
 	{
 		"word": "gloves",
-		"clue": "指先を覆う防寒具",
+		"clue": "手袋",
 		"clue_en": "things you wear on your hands to keep warm"
 	},
 	{
 		"word": "bedroom",
-		"clue": "寝る部屋",
+		"clue": "寝室",
 		"clue_en": "a room where you sleep"
 	},
 	{
 		"word": "museum",
-		"clue": "美術品などを展示する所",
+		"clue": "博物館、美術館",
 		"clue_en": "a place where famous art and old things are shown"
 	},
 	{
 		"word": "train",
-		"clue": "線路を走る乗り物",
+		"clue": "電車、列車",
 		"clue_en": "a big machine that runs on rails and carries people"
 	},
 	{
 		"word": "screen",
-		"clue": "映像を映す面",
+		"clue": "画面",
 		"clue_en": "a flat surface on which pictures are shown"
 	},
 	{
 		"word": "answer",
-		"clue": "質問への返事",
+		"clue": "答え、返事",
 		"clue_en": "what you say back when someone asks a question"
 	},
 	{
 		"word": "question",
-		"clue": "答えを求める文",
+		"clue": "質問",
 		"clue_en": "words you use to ask about something"
 	},
 	{
 		"word": "listen",
-		"clue": "耳を傾ける",
+		"clue": "聞く",
 		"clue_en": "to pay attention to a sound"
 	},
 	{
 		"word": "speak",
-		"clue": "言葉を口に出す",
+		"clue": "話す",
 		"clue_en": "to say words with your mouth"
 	},
 	{
 		"word": "remember",
-		"clue": "忘れずにいる",
+		"clue": "覚えている",
 		"clue_en": "to keep something in your mind after learning it"
 	},
 	{
 		"word": "forget",
-		"clue": "思い出せなくなる",
+		"clue": "忘れる",
 		"clue_en": "to be unable to remember something"
 	},
 	{
@@ -756,47 +756,47 @@
 	},
 	{
 		"word": "warm",
-		"clue": "温かい",
+		"clue": "暖かい、温かい",
 		"clue_en": "having a comfortable, not cold, temperature"
 	},
 	{
 		"word": "tree",
-		"clue": "太い幹の植物",
+		"clue": "木",
 		"clue_en": "a tall plant with a thick trunk and branches"
 	},
 	{
 		"word": "grass",
-		"clue": "地面を覆う植物",
+		"clue": "草、芝生",
 		"clue_en": "green plants that cover the ground"
 	},
 	{
 		"word": "animal",
-		"clue": "動く生き物",
+		"clue": "動物",
 		"clue_en": "a living creature that moves on its own"
 	},
 	{
 		"word": "monkey",
-		"clue": "木に登る動物",
+		"clue": "猿",
 		"clue_en": "an animal that climbs trees"
 	},
 	{
 		"word": "turtle",
-		"clue": "甲羅を持つ動物",
+		"clue": "亀",
 		"clue_en": "an animal with a hard shell that moves slowly"
 	},
 	{
 		"word": "chicken",
-		"clue": "卵を産む鳥",
+		"clue": "鶏",
 		"clue_en": "a bird that lays eggs"
 	},
 	{
 		"word": "story",
-		"clue": "出来事を語った文章",
+		"clue": "物語、話",
 		"clue_en": "words that tell about events"
 	},
 	{
 		"word": "dream",
-		"clue": "寝ているときに見る映像",
+		"clue": "夢",
 		"clue_en": "pictures you see in your mind while you sleep"
 	}
 ]

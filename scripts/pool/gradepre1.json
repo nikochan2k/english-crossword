@@ -11,7 +11,7 @@
 	},
 	{
 		"word": "slump",
-		"clue": "不況",
+		"clue": "不況、不振",
 		"clue_en": "a sharp fall in business or the economy"
 	},
 	{
@@ -26,7 +26,7 @@
 	},
 	{
 		"word": "import",
-		"clue": "輸入",
+		"clue": "輸入品",
 		"clue_en": "a product brought into a country from abroad"
 	},
 	{
@@ -66,7 +66,7 @@
 	},
 	{
 		"word": "museum",
-		"clue": "博物館",
+		"clue": "博物館、美術館",
 		"clue_en": "a building where art or historical objects are displayed"
 	},
 	{
@@ -81,7 +81,7 @@
 	},
 	{
 		"word": "genre",
-		"clue": "作品の種類・分野",
+		"clue": "分野、部門",
 		"clue_en": "a category of art, music or literature"
 	},
 	{
@@ -96,7 +96,7 @@
 	},
 	{
 		"word": "pastime",
-		"clue": "娯楽",
+		"clue": "娯楽、気晴らし",
 		"clue_en": "activity done for fun in one's spare time"
 	},
 	{
@@ -146,17 +146,17 @@
 	},
 	{
 		"word": "flavor",
-		"clue": "風味",
+		"clue": "風味、味",
 		"clue_en": "the taste of food or drink"
 	},
 	{
 		"word": "aroma",
-		"clue": "香り",
+		"clue": "香り、芳香",
 		"clue_en": "a pleasant smell"
 	},
 	{
 		"word": "texture",
-		"clue": "食感",
+		"clue": "手触り、質感",
 		"clue_en": "the way a surface feels to touch"
 	},
 	{
@@ -171,7 +171,7 @@
 	},
 	{
 		"word": "ecology",
-		"clue": "生態系",
+		"clue": "生態学",
 		"clue_en": "the study of living things and their environment"
 	},
 	{
@@ -226,7 +226,7 @@
 	},
 	{
 		"word": "tsunami",
-		"clue": "津波",
+		"clue": "地震で起こる大波",
 		"clue_en": "a huge sea wave caused by an earthquake"
 	},
 	{
@@ -286,12 +286,12 @@
 	},
 	{
 		"word": "mentor",
-		"clue": "指導者",
+		"clue": "指導者、助言者",
 		"clue_en": "a trusted adviser who guides a less experienced person"
 	},
 	{
 		"word": "ambition",
-		"clue": "野心",
+		"clue": "野心、大望",
 		"clue_en": "a strong desire to achieve success or power"
 	},
 	{
@@ -301,7 +301,7 @@
 	},
 	{
 		"word": "conflict",
-		"clue": "対立",
+		"clue": "対立、紛争",
 		"clue_en": "a serious disagreement or fight between people or groups"
 	},
 	{
@@ -326,7 +326,7 @@
 	},
 	{
 		"word": "asylum",
-		"clue": "亡命",
+		"clue": "亡命、保護",
 		"clue_en": "protection given to refugees fleeing danger"
 	},
 	{
@@ -336,7 +336,7 @@
 	},
 	{
 		"word": "pledge",
-		"clue": "誓約",
+		"clue": "誓約、公約",
 		"clue_en": "a serious promise to do something"
 	},
 	{
@@ -356,12 +356,12 @@
 	},
 	{
 		"word": "penalty",
-		"clue": "刑罰",
+		"clue": "罰、刑罰",
 		"clue_en": "punishment for breaking a law or rule"
 	},
 	{
 		"word": "witness",
-		"clue": "目撃者",
+		"clue": "目撃者、証人",
 		"clue_en": "person who saw an event happen"
 	},
 	{
@@ -396,27 +396,27 @@
 	},
 	{
 		"word": "emission",
-		"clue": "排出",
+		"clue": "排出、排出物",
 		"clue_en": "gas or substance released into the air"
 	},
 	{
 		"word": "subsidy",
-		"clue": "政府補助金",
+		"clue": "補助金",
 		"clue_en": "money a government gives to help an industry"
 	},
 	{
 		"word": "deficit",
-		"clue": "財政赤字",
+		"clue": "赤字、不足額",
 		"clue_en": "amount by which spending is greater than income"
 	},
 	{
 		"word": "surplus",
-		"clue": "黒字",
+		"clue": "余剰、黒字",
 		"clue_en": "amount left over after needs are met"
 	},
 	{
 		"word": "merger",
-		"clue": "企業合併",
+		"clue": "合併",
 		"clue_en": "joining of two companies into one"
 	},
 	{
@@ -441,7 +441,7 @@
 	},
 	{
 		"word": "trade",
-		"clue": "貿易",
+		"clue": "貿易、取引",
 		"clue_en": "buying and selling of goods or services"
 	},
 	{
@@ -451,7 +451,7 @@
 	},
 	{
 		"word": "stock",
-		"clue": "株式",
+		"clue": "株、株式",
 		"clue_en": "share of ownership in a company, bought and sold"
 	},
 	{
@@ -461,12 +461,12 @@
 	},
 	{
 		"word": "loan",
-		"clue": "融資",
+		"clue": "貸付金、融資",
 		"clue_en": "money provided by a bank, to be paid back later"
 	},
 	{
 		"word": "smog",
-		"clue": "大気汚染の霧",
+		"clue": "都市を覆う汚れた霧",
 		"clue_en": "thick, dirty haze of air over a city"
 	},
 	{
@@ -476,7 +476,7 @@
 	},
 	{
 		"word": "genome",
-		"clue": "生物の全遺伝情報",
+		"clue": "全遺伝情報",
 		"clue_en": "the full set of DNA instructions in an organism"
 	},
 	{
@@ -501,7 +501,7 @@
 	},
 	{
 		"word": "species",
-		"clue": "生物の種",
+		"clue": "種",
 		"clue_en": "a group of living things that can breed together"
 	},
 	{
@@ -576,12 +576,12 @@
 	},
 	{
 		"word": "obscure",
-		"clue": "不明瞭な",
+		"clue": "無名の、難解な",
 		"clue_en": "not well known or hard to understand"
 	},
 	{
 		"word": "vivid",
-		"clue": "鮮明な",
+		"clue": "鮮やかな、鮮明な",
 		"clue_en": "very bright or clear in color or memory"
 	},
 	{
@@ -601,7 +601,7 @@
 	},
 	{
 		"word": "arrogant",
-		"clue": "傲慢な",
+		"clue": "傲慢な、横柄な",
 		"clue_en": "showing too much pride and looking down on others"
 	},
 	{
@@ -611,12 +611,12 @@
 	},
 	{
 		"word": "anxious",
-		"clue": "不安な",
+		"clue": "不安な、心配な",
 		"clue_en": "worried and nervous about something uncertain"
 	},
 	{
 		"word": "dispute",
-		"clue": "論争",
+		"clue": "論争、紛争",
 		"clue_en": "argument or disagreement, often a formal one"
 	},
 	{
@@ -636,12 +636,12 @@
 	},
 	{
 		"word": "oath",
-		"clue": "誓い",
+		"clue": "誓い、宣誓",
 		"clue_en": "a solemn promise to be true or faithful"
 	},
 	{
 		"word": "vessel",
-		"clue": "船舶",
+		"clue": "船、船舶",
 		"clue_en": "a ship or large boat"
 	},
 	{
@@ -651,12 +651,12 @@
 	},
 	{
 		"word": "cargo",
-		"clue": "積荷",
+		"clue": "積荷、貨物",
 		"clue_en": "goods transported by a ship, plane, or truck"
 	},
 	{
 		"word": "surge",
-		"clue": "急増",
+		"clue": "急増、急騰",
 		"clue_en": "a sudden large increase"
 	},
 	{
@@ -666,12 +666,12 @@
 	},
 	{
 		"word": "thrive",
-		"clue": "繁栄する",
+		"clue": "繁栄する、栄える",
 		"clue_en": "to grow strongly and flourish"
 	},
 	{
 		"word": "bias",
-		"clue": "偏り",
+		"clue": "偏見、偏り",
 		"clue_en": "an unfair preference for or against something"
 	},
 	{
@@ -681,7 +681,7 @@
 	},
 	{
 		"word": "humble",
-		"clue": "謙虚な",
+		"clue": "謙虚な、控えめな",
 		"clue_en": "modest, not proud or boastful"
 	},
 	{
@@ -696,7 +696,7 @@
 	},
 	{
 		"word": "meager",
-		"clue": "乏しい",
+		"clue": "乏しい、わずかな",
 		"clue_en": "small in amount and not enough"
 	},
 	{
@@ -706,7 +706,7 @@
 	},
 	{
 		"word": "durable",
-		"clue": "耐久性のある",
+		"clue": "耐久性のある、丈夫な",
 		"clue_en": "strong and able to last a long time"
 	},
 	{
@@ -741,7 +741,7 @@
 	},
 	{
 		"word": "majority",
-		"clue": "過半数",
+		"clue": "過半数、大多数",
 		"clue_en": "more than half of a group"
 	},
 	{
@@ -751,27 +751,27 @@
 	},
 	{
 		"word": "tyranny",
-		"clue": "専制政治",
+		"clue": "専制政治、暴政",
 		"clue_en": "cruel rule by a single powerful ruler"
 	},
 	{
 		"word": "revenue",
-		"clue": "歳入",
+		"clue": "歳入、収益",
 		"clue_en": "income received by a government or business"
 	},
 	{
 		"word": "retire",
-		"clue": "退職する",
+		"clue": "引退する、退職する",
 		"clue_en": "to stop working permanently, usually due to age"
 	},
 	{
 		"word": "frugal",
-		"clue": "質素な",
+		"clue": "質素な、倹約的な",
 		"clue_en": "careful not to waste money or resources"
 	},
 	{
 		"word": "lavish",
-		"clue": "豪華な",
+		"clue": "豪華な、ぜいたくな",
 		"clue_en": "extremely expensive and luxurious"
 	},
 	{
@@ -781,12 +781,12 @@
 	},
 	{
 		"word": "lenient",
-		"clue": "寛大な",
+		"clue": "寛大な、甘い",
 		"clue_en": "not strict in punishing or judging"
 	},
 	{
 		"word": "tranquil",
-		"clue": "穏やかな",
+		"clue": "静かな、穏やかな",
 		"clue_en": "calm, quiet, and peaceful"
 	},
 	{
@@ -801,7 +801,7 @@
 	},
 	{
 		"word": "verbose",
-		"clue": "冗長な",
+		"clue": "冗長な、くどい",
 		"clue_en": "using more words than are needed"
 	},
 	{
@@ -811,7 +811,7 @@
 	},
 	{
 		"word": "delicacy",
-		"clue": "珍味",
+		"clue": "珍味、ごちそう",
 		"clue_en": "rare, expensive, or special food"
 	},
 	{
@@ -841,7 +841,7 @@
 	},
 	{
 		"word": "remedy",
-		"clue": "治療法",
+		"clue": "治療法、治療薬",
 		"clue_en": "a treatment that cures or relieves an illness"
 	}
 ]
