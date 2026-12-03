@@ -1,858 +1,1072 @@
 [
 	{
 		"word": "economy",
-		"clue": "経済"
+		"clue": "経済",
+		"clue_en": "the system of money, goods, and jobs in a country"
 	},
 	{
 		"word": "market",
-		"clue": "市場"
+		"clue": "市場",
+		"clue_en": "a place or system where goods are bought and sold"
 	},
 	{
 		"word": "invest",
-		"clue": "投資する"
+		"clue": "投資する",
+		"clue_en": "to put money into something to earn more money later"
 	},
 	{
 		"word": "budget",
-		"clue": "予算"
+		"clue": "予算",
+		"clue_en": "a plan for how much money to spend"
 	},
 	{
 		"word": "profit",
-		"clue": "利益"
+		"clue": "利益",
+		"clue_en": "money gained after paying all costs"
 	},
 	{
 		"word": "loss",
-		"clue": "損失"
+		"clue": "損失",
+		"clue_en": "the state of no longer having something valuable"
 	},
 	{
 		"word": "tax",
-		"clue": "税金"
+		"clue": "税金",
+		"clue_en": "money a government takes from people and businesses"
 	},
 	{
 		"word": "price",
-		"clue": "価格"
+		"clue": "価格",
+		"clue_en": "the amount of money needed to buy something"
 	},
 	{
 		"word": "trade",
-		"clue": "貿易"
+		"clue": "貿易",
+		"clue_en": "the buying and selling of goods between countries"
 	},
 	{
 		"word": "income",
-		"clue": "収入"
+		"clue": "収入",
+		"clue_en": "money a person earns from work or investments"
 	},
 	{
 		"word": "traffic",
-		"clue": "交通"
+		"clue": "交通",
+		"clue_en": "cars, buses, and other vehicles moving on roads"
 	},
 	{
 		"word": "vehicle",
-		"clue": "乗り物"
+		"clue": "乗り物",
+		"clue_en": "a machine, such as a car or bus, used for carrying people"
 	},
 	{
 		"word": "station",
-		"clue": "駅"
+		"clue": "駅",
+		"clue_en": "a place where trains or buses stop"
 	},
 	{
 		"word": "route",
-		"clue": "道順"
+		"clue": "道順",
+		"clue_en": "a way from one place to another"
 	},
 	{
 		"word": "engine",
-		"clue": "車を動かす発動機"
+		"clue": "車を動かす発動機",
+		"clue_en": "the part of a car or machine that makes it move"
 	},
 	{
 		"word": "signal",
-		"clue": "信号"
+		"clue": "信号",
+		"clue_en": "a light that tells drivers to stop or go"
 	},
 	{
 		"word": "bridge",
-		"clue": "橋"
+		"clue": "橋",
+		"clue_en": "a structure built over a river or road to cross"
 	},
 	{
 		"word": "harbor",
-		"clue": "港"
+		"clue": "港",
+		"clue_en": "a sheltered area of water where ships can stop"
 	},
 	{
 		"word": "pilot",
-		"clue": "操縦士"
+		"clue": "操縦士",
+		"clue_en": "a person who flies an aircraft"
 	},
 	{
 		"word": "rider",
-		"clue": "乗客"
+		"clue": "乗客",
+		"clue_en": "a person who travels in a car, bus, or taxi"
 	},
 	{
 		"word": "ticket",
-		"clue": "切符"
+		"clue": "切符",
+		"clue_en": "a small paper or card that lets you enter a place or ride a train"
 	},
 	{
 		"word": "journey",
-		"clue": "旅行"
+		"clue": "旅行",
+		"clue_en": "a trip from one place to another, usually long"
 	},
 	{
 		"word": "career",
-		"clue": "職業"
+		"clue": "職業",
+		"clue_en": "the job or work that you do for much of your life"
 	},
 	{
 		"word": "employ",
-		"clue": "雇う"
+		"clue": "雇う",
+		"clue_en": "to give someone a job"
 	},
 	{
 		"word": "salary",
-		"clue": "給料"
+		"clue": "給料",
+		"clue_en": "fixed money paid to a worker every month or year"
 	},
 	{
 		"word": "manager",
-		"clue": "管理者"
+		"clue": "管理者",
+		"clue_en": "a person in charge of a business or a team"
 	},
 	{
 		"word": "office",
-		"clue": "事務所"
+		"clue": "事務所",
+		"clue_en": "a room or building where people work at desks"
 	},
 	{
 		"word": "client",
-		"clue": "顧客"
+		"clue": "顧客",
+		"clue_en": "a person who pays a lawyer or company for services"
 	},
 	{
 		"word": "partner",
-		"clue": "仕事仲間"
+		"clue": "仕事仲間",
+		"clue_en": "a person who works together with another in business"
 	},
 	{
 		"word": "promote",
-		"clue": "昇進させる"
+		"clue": "昇進させる",
+		"clue_en": "to raise someone to a higher job or rank"
 	},
 	{
 		"word": "resign",
-		"clue": "辞職する"
+		"clue": "辞職する",
+		"clue_en": "to leave your job by choice"
 	},
 	{
 		"word": "training",
-		"clue": "訓練"
+		"clue": "訓練",
+		"clue_en": "learning skills through practice for a job or sport"
 	},
 	{
 		"word": "health",
-		"clue": "健康"
+		"clue": "健康",
+		"clue_en": "the condition of your body and mind"
 	},
 	{
 		"word": "disease",
-		"clue": "病気"
+		"clue": "病気",
+		"clue_en": "an illness that affects the body"
 	},
 	{
 		"word": "symptom",
-		"clue": "症状"
+		"clue": "症状",
+		"clue_en": "a sign of illness felt or seen in the body"
 	},
 	{
 		"word": "medicine",
-		"clue": "薬"
+		"clue": "薬",
+		"clue_en": "a substance you take to cure an illness"
 	},
 	{
 		"word": "injury",
-		"clue": "けが"
+		"clue": "けが",
+		"clue_en": "harm done to the body by an accident"
 	},
 	{
 		"word": "muscle",
-		"clue": "筋肉"
+		"clue": "筋肉",
+		"clue_en": "a body part that contracts to make you move"
 	},
 	{
 		"word": "vitamin",
-		"clue": "体に必要な微量栄養素"
+		"clue": "体に必要な微量栄養素",
+		"clue_en": "a nutrient the body needs in small amounts"
 	},
 	{
 		"word": "sleep",
-		"clue": "眠る"
+		"clue": "眠る",
+		"clue_en": "rest with your eyes closed, usually at night"
 	},
 	{
 		"word": "exercise",
-		"clue": "運動"
+		"clue": "運動",
+		"clue_en": "physical activity done to stay fit and healthy"
 	},
 	{
 		"word": "recover",
-		"clue": "回復する"
+		"clue": "回復する",
+		"clue_en": "to get well again after being sick or hurt"
 	},
 	{
 		"word": "dinner",
-		"clue": "夕食"
+		"clue": "夕食",
+		"clue_en": "the main meal of the day, eaten in the evening"
 	},
 	{
 		"word": "meal",
-		"clue": "食事"
+		"clue": "食事",
+		"clue_en": "food eaten at one time, such as breakfast or lunch"
 	},
 	{
 		"word": "sugar",
-		"clue": "砂糖"
+		"clue": "砂糖",
+		"clue_en": "a sweet white substance used in cooking and drinks"
 	},
 	{
 		"word": "butter",
-		"clue": "牛乳から作る黄色い油脂"
+		"clue": "牛乳から作る黄色い油脂",
+		"clue_en": "a yellow food made from milk, spread on bread"
 	},
 	{
 		"word": "onion",
-		"clue": "たまねぎ"
+		"clue": "たまねぎ",
+		"clue_en": "a round vegetable with many layers that can make you cry"
 	},
 	{
 		"word": "cheese",
-		"clue": "牛乳を固めた発酵食品"
+		"clue": "牛乳を固めた発酵食品",
+		"clue_en": "food made from milk, often yellow or white and solid"
 	},
 	{
 		"word": "bitter",
-		"clue": "苦い"
+		"clue": "苦い",
+		"clue_en": "having a sharp, unpleasant taste, like coffee without sugar"
 	},
 	{
 		"word": "sour",
-		"clue": "酸っぱい"
+		"clue": "酸っぱい",
+		"clue_en": "having a sharp taste like a lemon"
 	},
 	{
 		"word": "fresh",
-		"clue": "新鮮な"
+		"clue": "新鮮な",
+		"clue_en": "recently made, grown, or picked, not stale"
 	},
 	{
 		"word": "cuisine",
-		"clue": "料理"
+		"clue": "料理",
+		"clue_en": "a style of cooking from a country or region"
 	},
 	{
 		"word": "flavor",
-		"clue": "風味"
+		"clue": "風味",
+		"clue_en": "the taste of food or drink"
 	},
 	{
 		"word": "recipe",
-		"clue": "作り方"
+		"clue": "作り方",
+		"clue_en": "a list of ingredients and steps for cooking a dish"
 	},
 	{
 		"word": "create",
-		"clue": "創造する"
+		"clue": "創造する",
+		"clue_en": "to make something new"
 	},
 	{
 		"word": "imagine",
-		"clue": "想像する"
+		"clue": "想像する",
+		"clue_en": "form a picture in your mind of something"
 	},
 	{
 		"word": "curious",
-		"clue": "好奇心のある"
+		"clue": "好奇心のある",
+		"clue_en": "wanting to know or learn about things"
 	},
 	{
 		"word": "wisdom",
-		"clue": "知恵"
+		"clue": "知恵",
+		"clue_en": "good judgment gained from knowledge and experience"
 	},
 	{
 		"word": "honest",
-		"clue": "正直な"
+		"clue": "正直な",
+		"clue_en": "telling the truth; not lying or cheating"
 	},
 	{
 		"word": "polite",
-		"clue": "礼儀正しい"
+		"clue": "礼儀正しい",
+		"clue_en": "showing good manners and respect toward others"
 	},
 	{
 		"word": "nervous",
-		"clue": "緊張した"
+		"clue": "緊張した",
+		"clue_en": "feeling worried or afraid before doing something"
 	},
 	{
 		"word": "proud",
-		"clue": "誇らしい"
+		"clue": "誇らしい",
+		"clue_en": "feeling pleased about something you did or own"
 	},
 	{
 		"word": "anxious",
-		"clue": "心配な"
+		"clue": "心配な",
+		"clue_en": "worried and nervous about something"
 	},
 	{
 		"word": "generous",
-		"clue": "寛大な"
+		"clue": "寛大な",
+		"clue_en": "willing to give things freely to others"
 	},
 	{
 		"word": "hobby",
-		"clue": "趣味"
+		"clue": "趣味",
+		"clue_en": "an activity you do for fun in your free time"
 	},
 	{
 		"word": "festival",
-		"clue": "祭り"
+		"clue": "祭り",
+		"clue_en": "a public celebration with music, food, or games"
 	},
 	{
 		"word": "culture",
-		"clue": "文化"
+		"clue": "文化",
+		"clue_en": "the customs, arts, and beliefs shared by a group of people"
 	},
 	{
 		"word": "custom",
-		"clue": "慣習"
+		"clue": "慣習",
+		"clue_en": "a traditional way of behaving in a society"
 	},
 	{
 		"word": "history",
-		"clue": "歴史"
+		"clue": "歴史",
+		"clue_en": "the events of the past, and the study of them"
 	},
 	{
 		"word": "ancient",
-		"clue": "古代の"
+		"clue": "古代の",
+		"clue_en": "very old, from a long time ago in history"
 	},
 	{
 		"word": "planet",
-		"clue": "惑星"
+		"clue": "惑星",
+		"clue_en": "a large round object moving around a star, like Earth"
 	},
 	{
 		"word": "climate",
-		"clue": "気候"
+		"clue": "気候",
+		"clue_en": "the usual weather of a place over many years"
 	},
 	{
 		"word": "weather",
-		"clue": "天気"
+		"clue": "天気",
+		"clue_en": "what the air is like outside, such as sunny or rainy"
 	},
 	{
 		"word": "storm",
-		"clue": "嵐"
+		"clue": "嵐",
+		"clue_en": "strong wind with heavy rain, snow, or thunder"
 	},
 	{
 		"word": "nature",
-		"clue": "自然"
+		"clue": "自然",
+		"clue_en": "plants, animals, and land not made by people"
 	},
 	{
 		"word": "forest",
-		"clue": "森"
+		"clue": "森",
+		"clue_en": "a large area covered with many trees"
 	},
 	{
 		"word": "ocean",
-		"clue": "海洋"
+		"clue": "海洋",
+		"clue_en": "a very large body of salt water covering much of the earth"
 	},
 	{
 		"word": "desert",
-		"clue": "砂漠"
+		"clue": "砂漠",
+		"clue_en": "a large, dry area of sand with very little rain"
 	},
 	{
 		"word": "volcano",
-		"clue": "火山"
+		"clue": "火山",
+		"clue_en": "a mountain that sometimes erupts with hot lava"
 	},
 	{
 		"word": "energy",
-		"clue": "力、活力"
+		"clue": "力、活力",
+		"clue_en": "the strength to be active or to work"
 	},
 	{
 		"word": "balance",
-		"clue": "釣り合い"
+		"clue": "釣り合い",
+		"clue_en": "a state where two things are equal in weight or force"
 	},
 	{
 		"word": "benefit",
-		"clue": "恩恵"
+		"clue": "恩恵",
+		"clue_en": "a good result or advantage"
 	},
 	{
 		"word": "deliver",
-		"clue": "配達する"
+		"clue": "配達する",
+		"clue_en": "to take something to a place for someone"
 	},
 	{
 		"word": "request",
-		"clue": "要請する"
+		"clue": "要請する",
+		"clue_en": "to ask politely for something"
 	},
 	{
 		"word": "schedule",
-		"clue": "予定"
+		"clue": "予定",
+		"clue_en": "a plan listing the times of planned events"
 	},
 	{
 		"word": "achieve",
-		"clue": "達成する"
+		"clue": "達成する",
+		"clue_en": "succeed in reaching a goal through effort"
 	},
 	{
 		"word": "contract",
-		"clue": "契約"
+		"clue": "契約",
+		"clue_en": "a written agreement that is legally binding"
 	},
 	{
 		"word": "hygiene",
-		"clue": "衛生"
+		"clue": "衛生",
+		"clue_en": "practices that keep the body and surroundings clean"
 	},
 	{
 		"word": "patient",
-		"clue": "患者"
+		"clue": "患者",
+		"clue_en": "someone receiving medical treatment from a doctor"
 	},
 	{
 		"word": "stress",
-		"clue": "心身の緊張"
+		"clue": "心身の緊張",
+		"clue_en": "mental or physical pressure that makes you feel tense"
 	},
 	{
 		"word": "diet",
-		"clue": "食事療法"
+		"clue": "食事療法",
+		"clue_en": "the food and drink a person usually eats"
 	},
 	{
 		"word": "empire",
-		"clue": "帝国"
+		"clue": "帝国",
+		"clue_en": "a large group of countries ruled by one leader"
 	},
 	{
 		"word": "region",
-		"clue": "地域"
+		"clue": "地域",
+		"clue_en": "a large area of land with particular features"
 	},
 	{
 		"word": "colony",
-		"clue": "植民地"
+		"clue": "植民地",
+		"clue_en": "land ruled by a faraway country"
 	},
 	{
 		"word": "monarch",
-		"clue": "君主"
+		"clue": "君主",
+		"clue_en": "a king or queen who rules a country for life"
 	},
 	{
 		"word": "revolt",
-		"clue": "反乱"
+		"clue": "反乱",
+		"clue_en": "an act of fighting against a government or ruler"
 	},
 	{
 		"word": "victory",
-		"clue": "勝利"
+		"clue": "勝利",
+		"clue_en": "success in defeating an opponent in a contest"
 	},
 	{
 		"word": "defeat",
-		"clue": "打ち負かす"
+		"clue": "打ち負かす",
+		"clue_en": "to win against an enemy or opponent"
 	},
 	{
 		"word": "battle",
-		"clue": "戦闘"
+		"clue": "戦闘",
+		"clue_en": "fight between two armies or groups"
 	},
 	{
 		"word": "soldier",
-		"clue": "兵士"
+		"clue": "兵士",
+		"clue_en": "a person who serves in an army"
 	},
 	{
 		"word": "treaty",
-		"clue": "条約"
+		"clue": "条約",
+		"clue_en": "a formal written agreement between countries"
 	},
 	{
 		"word": "ruler",
-		"clue": "支配者"
+		"clue": "支配者",
+		"clue_en": "a person who governs a country, such as a king or queen"
 	},
 	{
 		"word": "painting",
-		"clue": "絵画"
+		"clue": "絵画",
+		"clue_en": "a picture made with colors on canvas"
 	},
 	{
 		"word": "statue",
-		"clue": "彫像"
+		"clue": "彫像",
+		"clue_en": "a figure of a person carved or cast in stone or metal"
 	},
 	{
 		"word": "musician",
-		"clue": "音楽家"
+		"clue": "音楽家",
+		"clue_en": "a person who plays an instrument or writes songs"
 	},
 	{
 		"word": "theater",
-		"clue": "劇場"
+		"clue": "劇場",
+		"clue_en": "a building where plays and shows are performed"
 	},
 	{
 		"word": "novel",
-		"clue": "小説"
+		"clue": "小説",
+		"clue_en": "a long book telling a made-up story"
 	},
 	{
 		"word": "poem",
-		"clue": "詩"
+		"clue": "詩",
+		"clue_en": "a piece of writing in lines, often with rhyme"
 	},
 	{
 		"word": "author",
-		"clue": "作家"
+		"clue": "作家",
+		"clue_en": "a person who writes books or stories"
 	},
 	{
 		"word": "critic",
-		"clue": "批評家"
+		"clue": "批評家",
+		"clue_en": "a person who writes judgments about books, films, or art"
 	},
 	{
 		"word": "audience",
-		"clue": "観客"
+		"clue": "観客",
+		"clue_en": "people watching or listening to a show or speech"
 	},
 	{
 		"word": "stage",
-		"clue": "舞台"
+		"clue": "舞台",
+		"clue_en": "raised platform where actors perform"
 	},
 	{
 		"word": "costume",
-		"clue": "衣装"
+		"clue": "衣装",
+		"clue_en": "special clothes worn for a play or a party"
 	},
 	{
 		"word": "fashion",
-		"clue": "流行"
+		"clue": "流行",
+		"clue_en": "the styles of clothes popular at a given time"
 	},
 	{
 		"word": "luxury",
-		"clue": "贅沢"
+		"clue": "贅沢",
+		"clue_en": "something expensive that is pleasant but not needed"
 	},
 	{
 		"word": "discount",
-		"clue": "割引"
+		"clue": "割引",
+		"clue_en": "an amount of money taken off the usual price"
 	},
 	{
 		"word": "receipt",
-		"clue": "領収書"
+		"clue": "領収書",
+		"clue_en": "a paper showing that you have paid for something"
 	},
 	{
 		"word": "refund",
-		"clue": "返金"
+		"clue": "返金",
+		"clue_en": "money given back to you after you return something"
 	},
 	{
 		"word": "purchase",
-		"clue": "購入"
+		"clue": "購入",
+		"clue_en": "to buy something by paying money"
 	},
 	{
 		"word": "product",
-		"clue": "製品"
+		"clue": "製品",
+		"clue_en": "something made to be sold"
 	},
 	{
 		"word": "supply",
-		"clue": "供給"
+		"clue": "供給",
+		"clue_en": "to give or provide something that is needed"
 	},
 	{
 		"word": "demand",
-		"clue": "需要"
+		"clue": "需要",
+		"clue_en": "the amount of goods people want to buy"
 	},
 	{
 		"word": "shelter",
-		"clue": "避難所"
+		"clue": "避難所",
+		"clue_en": "a place that protects from rain, wind, or danger"
 	},
 	{
 		"word": "hazard",
-		"clue": "危険"
+		"clue": "危険",
+		"clue_en": "something that may cause harm or danger"
 	},
 	{
 		"word": "rescue",
-		"clue": "救助"
+		"clue": "救助",
+		"clue_en": "to save someone from danger"
 	},
 	{
 		"word": "thunder",
-		"clue": "雷鳴"
+		"clue": "雷鳴",
+		"clue_en": "the loud sound that comes after lightning"
 	},
 	{
 		"word": "drought",
-		"clue": "干ばつ"
+		"clue": "干ばつ",
+		"clue_en": "a long period with very little rain"
 	},
 	{
 		"word": "harvest",
-		"clue": "収穫"
+		"clue": "収穫",
+		"clue_en": "gathering crops from fields when they are ripe"
 	},
 	{
 		"word": "canyon",
-		"clue": "峡谷"
+		"clue": "峡谷",
+		"clue_en": "deep valley with steep sides, often with a river"
 	},
 	{
 		"word": "glacier",
-		"clue": "氷河"
+		"clue": "氷河",
+		"clue_en": "a very large mass of slowly moving ice"
 	},
 	{
 		"word": "species",
-		"clue": "種"
+		"clue": "種",
+		"clue_en": "a group of living things that can breed together"
 	},
 	{
 		"word": "habitat",
-		"clue": "生息地"
+		"clue": "生息地",
+		"clue_en": "the natural place where an animal or plant lives"
 	},
 	{
 		"word": "pollute",
-		"clue": "汚染する"
+		"clue": "汚染する",
+		"clue_en": "to make air, water, or land dirty with harmful substances"
 	},
 	{
 		"word": "waste",
-		"clue": "廃棄物"
+		"clue": "廃棄物",
+		"clue_en": "things that are thrown away because they are not needed"
 	},
 	{
 		"word": "recycle",
-		"clue": "再利用する"
+		"clue": "再利用する",
+		"clue_en": "turn used things into new products"
 	},
 	{
 		"word": "ritual",
-		"clue": "儀式"
+		"clue": "儀式",
+		"clue_en": "a set of actions done the same way for a religious or social event"
 	},
 	{
 		"word": "ceremony",
-		"clue": "式典"
+		"clue": "式典",
+		"clue_en": "a formal event held for a special occasion"
 	},
 	{
 		"word": "logic",
-		"clue": "論理"
+		"clue": "論理",
+		"clue_en": "clear reasoning based on sound principles"
 	},
 	{
 		"word": "theory",
-		"clue": "理論"
+		"clue": "理論",
+		"clue_en": "an idea that explains why something happens, not yet proven"
 	},
 	{
 		"word": "evidence",
-		"clue": "証拠"
+		"clue": "証拠",
+		"clue_en": "facts or objects that prove something is true"
 	},
 	{
 		"word": "observe",
-		"clue": "観察する"
+		"clue": "観察する",
+		"clue_en": "to watch carefully to learn something"
 	},
 	{
 		"word": "estimate",
-		"clue": "見積もる"
+		"clue": "見積もる",
+		"clue_en": "guess the size, cost, or amount roughly"
 	},
 	{
 		"word": "ordinary",
-		"clue": "普通の"
+		"clue": "普通の",
+		"clue_en": "normal and not special or unusual"
 	},
 	{
 		"word": "attempt",
-		"clue": "試みる、挑戦する"
+		"clue": "試みる、挑戦する",
+		"clue_en": "to try to do something"
 	},
 	{
 		"word": "require",
-		"clue": "必要とする"
+		"clue": "必要とする",
+		"clue_en": "to need something for a purpose"
 	},
 	{
 		"word": "advance",
-		"clue": "前進、進歩"
+		"clue": "前進、進歩",
+		"clue_en": "a move forward or step toward improvement"
 	},
 	{
 		"word": "afford",
-		"clue": "余裕がある、買える"
+		"clue": "余裕がある、買える",
+		"clue_en": "to have enough money to pay for something"
 	},
 	{
 		"word": "annual",
-		"clue": "毎年の、年一回の"
+		"clue": "毎年の、年一回の",
+		"clue_en": "happening once every year"
 	},
 	{
 		"word": "approve",
-		"clue": "承認する"
+		"clue": "承認する",
+		"clue_en": "to say that something is good or acceptable"
 	},
 	{
 		"word": "argue",
-		"clue": "議論する、主張する"
+		"clue": "議論する、主張する",
+		"clue_en": "give reasons for an opinion, often disagreeing with others"
 	},
 	{
 		"word": "arrange",
-		"clue": "手配する、整える"
+		"clue": "手配する、整える",
+		"clue_en": "make plans or put things in order for an event"
 	},
 	{
 		"word": "assist",
-		"clue": "手伝う、援助する"
+		"clue": "手伝う、援助する",
+		"clue_en": "to help someone do something"
 	},
 	{
 		"word": "attach",
-		"clue": "取り付ける、添付する"
+		"clue": "取り付ける、添付する",
+		"clue_en": "fasten one thing to another"
 	},
 	{
 		"word": "avoid",
-		"clue": "避ける"
+		"clue": "避ける",
+		"clue_en": "to keep away from something"
 	},
 	{
 		"word": "border",
-		"clue": "国境、境界"
+		"clue": "国境、境界",
+		"clue_en": "the line that divides two countries or areas"
 	},
 	{
 		"word": "burden",
-		"clue": "負担、重荷"
+		"clue": "負担、重荷",
+		"clue_en": "something heavy to carry or hard to deal with"
 	},
 	{
 		"word": "capture",
-		"clue": "捕らえる、捕獲する"
+		"clue": "捕らえる、捕獲する",
+		"clue_en": "to take control of a person or place by force"
 	},
 	{
 		"word": "cargo",
-		"clue": "積み荷、貨物"
+		"clue": "積み荷、貨物",
+		"clue_en": "goods moved by ship, plane, or truck"
 	},
 	{
 		"word": "cautious",
-		"clue": "慎重な"
+		"clue": "慎重な",
+		"clue_en": "careful to avoid danger or mistakes"
 	},
 	{
 		"word": "concept",
-		"clue": "概念、考え"
+		"clue": "概念、考え",
+		"clue_en": "an idea or general understanding of something"
 	},
 	{
 		"word": "confirm",
-		"clue": "確認する"
+		"clue": "確認する",
+		"clue_en": "to make sure that something is definitely true"
 	},
 	{
 		"word": "consume",
-		"clue": "消費する"
+		"clue": "消費する",
+		"clue_en": "to use up something, such as food or energy"
 	},
 	{
 		"word": "contrast",
-		"clue": "対比、対照"
+		"clue": "対比、対照",
+		"clue_en": "a clear difference between two things seen side by side"
 	},
 	{
 		"word": "convey",
-		"clue": "伝える、運ぶ"
+		"clue": "伝える、運ぶ",
+		"clue_en": "to make an idea or feeling known to someone"
 	},
 	{
 		"word": "couple",
-		"clue": "二人組、一対"
+		"clue": "二人組、一対",
+		"clue_en": "two people who are married or in love, or a pair"
 	},
 	{
 		"word": "delete",
-		"clue": "削除する"
+		"clue": "削除する",
+		"clue_en": "remove written text or files from a computer"
 	},
 	{
 		"word": "descend",
-		"clue": "下りる、下降する"
+		"clue": "下りる、下降する",
+		"clue_en": "move down or go from higher to lower"
 	},
 	{
 		"word": "devote",
-		"clue": "捧げる、充てる"
+		"clue": "捧げる、充てる",
+		"clue_en": "to give your time or effort to something"
 	},
 	{
 		"word": "distant",
-		"clue": "遠くの、遠い"
+		"clue": "遠くの、遠い",
+		"clue_en": "far away in space or time"
 	},
 	{
 		"word": "domestic",
-		"clue": "国内の、家庭の"
+		"clue": "国内の、家庭の",
+		"clue_en": "relating to one's own country or home"
 	},
 	{
 		"word": "dramatic",
-		"clue": "劇的な"
+		"clue": "劇的な",
+		"clue_en": "very striking and sudden, causing strong feelings"
 	},
 	{
 		"word": "eject",
-		"clue": "追い出す、排出する"
+		"clue": "追い出す、排出する",
+		"clue_en": "to force someone or something out of a place"
 	},
 	{
 		"word": "elderly",
-		"clue": "年配の、高齢の"
+		"clue": "年配の、高齢の",
+		"clue_en": "old, usually used for people over sixty"
 	},
 	{
 		"word": "embrace",
-		"clue": "抱きしめる、受け入れる"
+		"clue": "抱きしめる、受け入れる",
+		"clue_en": "hold someone closely in your arms or accept an idea"
 	},
 	{
 		"word": "emerge",
-		"clue": "現れる、浮かび上がる"
+		"clue": "現れる、浮かび上がる",
+		"clue_en": "come out from somewhere or become known"
 	},
 	{
 		"word": "endure",
-		"clue": "耐える、我慢する"
+		"clue": "耐える、我慢する",
+		"clue_en": "to suffer something painful without giving up"
 	},
 	{
 		"word": "enhance",
-		"clue": "高める、向上させる"
+		"clue": "高める、向上させる",
+		"clue_en": "make something better or stronger"
 	},
 	{
 		"word": "ethical",
-		"clue": "倫理的な"
+		"clue": "倫理的な",
+		"clue_en": "relating to what is morally right or wrong"
 	},
 	{
 		"word": "exhibit",
-		"clue": "展示する、展示品"
+		"clue": "展示する、展示品",
+		"clue_en": "to show something to the public in a museum or gallery"
 	},
 	{
 		"word": "expand",
-		"clue": "拡大する、広げる"
+		"clue": "拡大する、広げる",
+		"clue_en": "to become bigger or to make something bigger"
 	},
 	{
 		"word": "explore",
-		"clue": "探検する、調べる"
+		"clue": "探検する、調べる",
+		"clue_en": "travel around a new place to learn about it"
 	},
 	{
 		"word": "fabric",
-		"clue": "布地、織物"
+		"clue": "布地、織物",
+		"clue_en": "cloth used to make clothes or curtains"
 	},
 	{
 		"word": "faculty",
-		"clue": "能力、教員団"
+		"clue": "能力、教員団",
+		"clue_en": "teachers of a university or a natural ability"
 	},
 	{
 		"word": "fatigue",
-		"clue": "疲労"
+		"clue": "疲労",
+		"clue_en": "a feeling of being very tired"
 	},
 	{
 		"word": "feature",
-		"clue": "特徴、特色"
+		"clue": "特徴、特色",
+		"clue_en": "an important or noticeable part of something"
 	},
 	{
 		"word": "fierce",
-		"clue": "激しい、獰猛な"
+		"clue": "激しい、獰猛な",
+		"clue_en": "very strong, wild, or angry"
 	},
 	{
 		"word": "flexible",
-		"clue": "柔軟な"
+		"clue": "柔軟な",
+		"clue_en": "able to change easily or bend without breaking"
 	},
 	{
 		"word": "fluent",
-		"clue": "言葉がなめらかな"
+		"clue": "言葉がなめらかな",
+		"clue_en": "able to speak a language easily and well"
 	},
 	{
 		"word": "foster",
-		"clue": "育てる、促進する"
+		"clue": "育てる、促進する",
+		"clue_en": "to care for a child or help something grow"
 	},
 	{
 		"word": "fragile",
-		"clue": "壊れやすい、もろい"
+		"clue": "壊れやすい、もろい",
+		"clue_en": "easily broken or damaged"
 	},
 	{
 		"word": "gather",
-		"clue": "集める、集まる"
+		"clue": "集める、集まる",
+		"clue_en": "come together or collect things into one place"
 	},
 	{
 		"word": "genuine",
-		"clue": "本物の、誠実な"
+		"clue": "本物の、誠実な",
+		"clue_en": "real and not fake"
 	},
 	{
 		"word": "global",
-		"clue": "地球規模の、世界的な"
+		"clue": "地球規模の、世界的な",
+		"clue_en": "of or affecting the whole world"
 	},
 	{
 		"word": "grasp",
-		"clue": "握る、理解する"
+		"clue": "握る、理解する",
+		"clue_en": "to hold something tightly with your hand"
 	},
 	{
 		"word": "heritage",
-		"clue": "遺産、伝統"
+		"clue": "遺産、伝統",
+		"clue_en": "customs, buildings, and traditions handed down from the past"
 	},
 	{
 		"word": "hostile",
-		"clue": "敵対的な、敵意のある"
+		"clue": "敵対的な、敵意のある",
+		"clue_en": "unfriendly and ready to fight or argue"
 	},
 	{
 		"word": "illusion",
-		"clue": "錯覚、幻想"
+		"clue": "錯覚、幻想",
+		"clue_en": "false picture or idea that seems real"
 	},
 	{
 		"word": "imitate",
-		"clue": "まねる、模倣する"
+		"clue": "まねる、模倣する",
+		"clue_en": "to copy what someone does"
 	},
 	{
 		"word": "inherit",
-		"clue": "相続する、受け継ぐ"
+		"clue": "相続する、受け継ぐ",
+		"clue_en": "to receive money or property from someone who has died"
 	},
 	{
 		"word": "insight",
-		"clue": "洞察、見識"
+		"clue": "洞察、見識",
+		"clue_en": "a clear and deep understanding of something"
 	},
 	{
 		"word": "isolate",
-		"clue": "孤立させる、切り離す"
+		"clue": "孤立させる、切り離す",
+		"clue_en": "to keep someone or something apart from others"
 	},
 	{
 		"word": "labor",
-		"clue": "労働、骨折り"
+		"clue": "労働、骨折り",
+		"clue_en": "hard work, especially physical work"
 	},
 	{
 		"word": "launch",
-		"clue": "打ち上げる、開始する"
+		"clue": "打ち上げる、開始する",
+		"clue_en": "send a rocket into space or start a new product"
 	},
 	{
 		"word": "liberal",
-		"clue": "寛大な、自由な"
+		"clue": "寛大な、自由な",
+		"clue_en": "open to new ideas and tolerant of different views"
 	},
 	{
 		"word": "mandate",
-		"clue": "権限、命令"
+		"clue": "権限、命令",
+		"clue_en": "official power or order to do something"
 	},
 	{
 		"word": "mature",
-		"clue": "成熟した、大人の"
+		"clue": "成熟した、大人の",
+		"clue_en": "fully grown or developed"
 	},
 	{
 		"word": "mention",
-		"clue": "言及する、述べる"
+		"clue": "言及する、述べる",
+		"clue_en": "to briefly say or write about something"
 	},
 	{
 		"word": "migrate",
-		"clue": "移住する、移動する"
+		"clue": "移住する、移動する",
+		"clue_en": "to move from one region to another, often with the seasons"
 	},
 	{
 		"word": "minimal",
-		"clue": "最小限の"
+		"clue": "最小限の",
+		"clue_en": "very small in amount, the least possible"
 	},
 	{
 		"word": "mineral",
-		"clue": "鉱物、無機物"
+		"clue": "鉱物、無機物",
+		"clue_en": "natural solid substance found in rocks and earth"
 	},
 	{
 		"word": "neglect",
-		"clue": "怠る、無視する"
+		"clue": "怠る、無視する",
+		"clue_en": "to fail to take care of someone or something"
 	},
 	{
 		"word": "nutrient",
-		"clue": "栄養素"
+		"clue": "栄養素",
+		"clue_en": "a substance in food that helps living things grow"
 	},
 	{
 		"word": "obstacle",
-		"clue": "障害、妨げ"
+		"clue": "障害、妨げ",
+		"clue_en": "something that blocks your way or makes progress hard"
 	},
 	{
 		"word": "overcome",
-		"clue": "克服する、打ち勝つ"
+		"clue": "克服する、打ち勝つ",
+		"clue_en": "to succeed in beating a problem or difficulty"
 	}
 ]

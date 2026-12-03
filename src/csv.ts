@@ -116,22 +116,42 @@ function buildPuzzle(id: string, raws: RawEntry[]): Puzzle {
 	return { id, rows, cols, entries, solution };
 }
 
-/** 1行目はヘッダ。列: id,word,clue,row,col,dir（A=横 / D=縦） */
+/** 列名 → 位置。順序に依存せずヘッダ名で読む */
+const COLUMNS = ["id", "word", "clue", "clue_en", "row", "col", "dir"] as const;
+
+/**
+ * 1行目はヘッダ。列: id,word,clue,clue_en,row,col,dir
+ * clue = 日本語ヒント（和英）、clue_en = 英語ヒント（英英）、dir は A=横 / D=縦
+ */
 export function parsePuzzles(text: string): Puzzle[] {
+	const [head = [], ...body] = parseRows(text);
+	const idx = Object.fromEntries(
+		COLUMNS.map((c) => [c, head.findIndex((h) => h.trim() === c)]),
+	) as Record<(typeof COLUMNS)[number], number>;
+	for (const c of ["id", "word", "clue", "row", "col", "dir"] as const) {
+		if (idx[c] < 0) throw new Error(`CSV に ${c} 列がない`);
+	}
+	const get = (r: string[], c: (typeof COLUMNS)[number]) =>
+		(idx[c] < 0 ? "" : (r[idx[c]] ?? "")).trim();
+
 	const groups = new Map<string, RawEntry[]>();
-	for (const [id, word, clue, row, col, dir] of parseRows(text).slice(1)) {
-		if (!id?.trim() || !word?.trim()) continue;
+	for (const r of body) {
+		const id = get(r, "id");
+		const word = get(r, "word");
+		const dir = get(r, "dir");
+		if (!id || !word) continue;
 		if (dir !== "A" && dir !== "D")
 			throw new Error(`${id}: dir が不正 (${dir})`);
-		const list = groups.get(id.trim()) ?? [];
+		const list = groups.get(id) ?? [];
 		list.push({
-			word: word.trim().toUpperCase(),
-			clue: (clue ?? "").trim(),
-			row: Number(row),
-			col: Number(col),
+			word: word.toUpperCase(),
+			clue: get(r, "clue"),
+			clueEn: get(r, "clue_en"),
+			row: Number(get(r, "row")),
+			col: Number(get(r, "col")),
 			dir,
 		});
-		groups.set(id.trim(), list);
+		groups.set(id, list);
 	}
 	return [...groups].map(([id, raws]) => buildPuzzle(id, raws));
 }

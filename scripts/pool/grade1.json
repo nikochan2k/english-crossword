@@ -1,798 +1,997 @@
 [
 	{
 		"word": "candid",
-		"clue": "率直な"
+		"clue": "率直な",
+		"clue_en": "honest and open, speaking frankly"
 	},
 	{
 		"word": "pallid",
-		"clue": "青白い"
+		"clue": "青白い",
+		"clue_en": "looking unhealthy and whitish in colour"
 	},
 	{
 		"word": "sullen",
-		"clue": "不機嫌で黙りがちな"
+		"clue": "不機嫌で黙りがちな",
+		"clue_en": "silent and bad-tempered"
 	},
 	{
 		"word": "frugal",
-		"clue": "倹約家の"
+		"clue": "倹約家の",
+		"clue_en": "careful with money; not spending much"
 	},
 	{
 		"word": "lucid",
-		"clue": "明晰な"
+		"clue": "明晰な",
+		"clue_en": "clear, logical, and easy to follow"
 	},
 	{
 		"word": "austere",
-		"clue": "質素で厳格な"
+		"clue": "質素で厳格な",
+		"clue_en": "plain and simple; strict and severe"
 	},
 	{
 		"word": "rancid",
-		"clue": "腐敗して酸っぱい"
+		"clue": "腐敗して酸っぱい",
+		"clue_en": "having an unpleasant, sour smell or taste from spoiling"
 	},
 	{
 		"word": "pungent",
-		"clue": "鼻を刺す強い"
+		"clue": "鼻を刺す強い",
+		"clue_en": "having a strong, sharp smell or taste"
 	},
 	{
 		"word": "bland",
-		"clue": "味気ない"
+		"clue": "味気ない",
+		"clue_en": "dull, flavorless, and lacking interest"
 	},
 	{
 		"word": "savory",
-		"clue": "塩味の効いた"
+		"clue": "塩味の効いた",
+		"clue_en": "salty or spicy in flavor, not sweet"
 	},
 	{
 		"word": "acrid",
-		"clue": "刺激臭のある"
+		"clue": "刺激臭のある",
+		"clue_en": "having a harsh, bitter smell that irritates the nose"
 	},
 	{
 		"word": "viscous",
-		"clue": "粘り気の強い"
+		"clue": "粘り気の強い",
+		"clue_en": "thick and sticky, flowing slowly like honey"
 	},
 	{
 		"word": "brittle",
-		"clue": "もろい"
+		"clue": "もろい",
+		"clue_en": "hard but easily broken or cracked"
 	},
 	{
 		"word": "pliable",
-		"clue": "しなやかで曲げやすい"
+		"clue": "しなやかで曲げやすい",
+		"clue_en": "easy to bend or shape"
 	},
 	{
 		"word": "buoyant",
-		"clue": "楽観的で活気ある"
+		"clue": "楽観的で活気ある",
+		"clue_en": "cheerful, lively, and optimistic in mood"
 	},
 	{
 		"word": "placid",
-		"clue": "穏やかな"
+		"clue": "穏やかな",
+		"clue_en": "calm and not easily upset"
 	},
 	{
 		"word": "hostile",
-		"clue": "敵対的な"
+		"clue": "敵対的な",
+		"clue_en": "unfriendly and showing opposition or anger"
 	},
 	{
 		"word": "lethargy",
-		"clue": "無気力"
+		"clue": "無気力",
+		"clue_en": "a state of tiredness and lack of energy"
 	},
 	{
 		"word": "zealot",
-		"clue": "狂信者"
+		"clue": "狂信者",
+		"clue_en": "a person who fanatically pursues a cause or belief"
 	},
 	{
 		"word": "ascetic",
-		"clue": "禁欲主義者"
+		"clue": "禁欲主義者",
+		"clue_en": "a person who avoids luxury and pleasure through self-discipline"
 	},
 	{
 		"word": "hedonist",
-		"clue": "快楽主義者"
+		"clue": "快楽主義者",
+		"clue_en": "someone who believes pleasure is life's main goal"
 	},
 	{
 		"word": "pedant",
-		"clue": "細部にこだわる衒学者"
+		"clue": "細部にこだわる衒学者",
+		"clue_en": "someone who fusses excessively over minor details"
 	},
 	{
 		"word": "diatribe",
-		"clue": "痛烈な非難"
+		"clue": "痛烈な非難",
+		"clue_en": "a bitter, angry speech attacking someone"
 	},
 	{
 		"word": "tirade",
-		"clue": "長い激しい非難"
+		"clue": "長い激しい非難",
+		"clue_en": "a long, angry speech of criticism"
 	},
 	{
 		"word": "rebuke",
-		"clue": "叱責"
+		"clue": "叱責",
+		"clue_en": "a sharp verbal reprimand for wrongdoing"
 	},
 	{
 		"word": "enmity",
-		"clue": "敵意"
+		"clue": "敵意",
+		"clue_en": "deep hatred or hostility between people"
 	},
 	{
 		"word": "veneer",
-		"clue": "上辺の見せかけ"
+		"clue": "上辺の見せかけ",
+		"clue_en": "a thin outer surface that hides what lies beneath"
 	},
 	{
 		"word": "facade",
-		"clue": "外観の見せかけ"
+		"clue": "外観の見せかけ",
+		"clue_en": "a false outward appearance hiding the real situation"
 	},
 	{
 		"word": "pretext",
-		"clue": "口実"
+		"clue": "口実",
+		"clue_en": "a false reason given to hide the real one"
 	},
 	{
 		"word": "ruse",
-		"clue": "策略"
+		"clue": "策略",
+		"clue_en": "a clever trick used to deceive someone"
 	},
 	{
 		"word": "enigma",
-		"clue": "謎"
+		"clue": "謎",
+		"clue_en": "something puzzling and difficult to explain"
 	},
 	{
 		"word": "quandary",
-		"clue": "板挟み"
+		"clue": "板挟み",
+		"clue_en": "a state of difficulty when a choice is hard to make"
 	},
 	{
 		"word": "paradox",
-		"clue": "逆説"
+		"clue": "逆説",
+		"clue_en": "a statement that seems contradictory but may be true"
 	},
 	{
 		"word": "anomaly",
-		"clue": "例外的な異常"
+		"clue": "例外的な異常",
+		"clue_en": "something that deviates from what is normal"
 	},
 	{
 		"word": "anecdote",
-		"clue": "逸話"
+		"clue": "逸話",
+		"clue_en": "a short, amusing story about a real event"
 	},
 	{
 		"word": "parable",
-		"clue": "教訓的な寓話"
+		"clue": "教訓的な寓話",
+		"clue_en": "a short story teaching a moral lesson"
 	},
 	{
 		"word": "eulogy",
-		"clue": "追悼の辞"
+		"clue": "追悼の辞",
+		"clue_en": "a speech praising someone who has just died"
 	},
 	{
 		"word": "epitaph",
-		"clue": "墓碑銘"
+		"clue": "墓碑銘",
+		"clue_en": "words written on a gravestone in memory of the dead"
 	},
 	{
 		"word": "laconic",
-		"clue": "口数の少ない"
+		"clue": "口数の少ない",
+		"clue_en": "using very few words"
 	},
 	{
 		"word": "verbose",
-		"clue": "冗長な"
+		"clue": "冗長な",
+		"clue_en": "using more words than necessary"
 	},
 	{
 		"word": "eloquent",
-		"clue": "雄弁な"
+		"clue": "雄弁な",
+		"clue_en": "speaking or writing in a fluent, persuasive way"
 	},
 	{
 		"word": "cogent",
-		"clue": "説得力のある"
+		"clue": "説得力のある",
+		"clue_en": "clear, logical, and convincing, especially of an argument"
 	},
 	{
 		"word": "astute",
-		"clue": "抜け目のない"
+		"clue": "抜け目のない",
+		"clue_en": "quick to notice and understand things and to act wisely"
 	},
 	{
 		"word": "nebulous",
-		"clue": "曖昧模糊とした"
+		"clue": "曖昧模糊とした",
+		"clue_en": "vague, unclear and not well defined"
 	},
 	{
 		"word": "abstruse",
-		"clue": "難解な"
+		"clue": "難解な",
+		"clue_en": "difficult to understand; hard to follow"
 	},
 	{
 		"word": "cryptic",
-		"clue": "謎めいた"
+		"clue": "謎めいた",
+		"clue_en": "mysterious; having a hidden meaning"
 	},
 	{
 		"word": "lurid",
-		"clue": "扇情的で毒々しい"
+		"clue": "扇情的で毒々しい",
+		"clue_en": "shockingly vivid, sensational, and often disturbing"
 	},
 	{
 		"word": "squalid",
-		"clue": "不潔でみすぼらしい"
+		"clue": "不潔でみすぼらしい",
+		"clue_en": "dirty, neglected, and in very poor condition"
 	},
 	{
 		"word": "opulent",
-		"clue": "豪華で裕福な"
+		"clue": "豪華で裕福な",
+		"clue_en": "very rich, luxurious, and expensive-looking"
 	},
 	{
 		"word": "plinth",
-		"clue": "柱や像の台座"
+		"clue": "柱や像の台座",
+		"clue_en": "a square base that supports a column or statue"
 	},
 	{
 		"word": "gable",
-		"clue": "屋根の切妻部分"
+		"clue": "屋根の切妻部分",
+		"clue_en": "the triangular upper section of a wall under a sloped roof"
 	},
 	{
 		"word": "parapet",
-		"clue": "屋上の胸壁"
+		"clue": "屋上の胸壁",
+		"clue_en": "a low wall along the edge of a roof"
 	},
 	{
 		"word": "sediment",
-		"clue": "液体中の沈殿物"
+		"clue": "液体中の沈殿物",
+		"clue_en": "solid particles settling at the bottom of a liquid"
 	},
 	{
 		"word": "detritus",
-		"clue": "瓦礫や残骸"
+		"clue": "瓦礫や残骸",
+		"clue_en": "scattered waste, rubbish and broken remains"
 	},
 	{
 		"word": "piquant",
-		"clue": "舌を刺す風味の"
+		"clue": "舌を刺す風味の",
+		"clue_en": "having a pleasantly sharp, spicy taste"
 	},
 	{
 		"word": "gourmand",
-		"clue": "大食で美食好きな人"
+		"clue": "大食で美食好きな人",
+		"clue_en": "a person who loves eating and enjoys fine food"
 	},
 	{
 		"word": "glutton",
-		"clue": "大食漢"
+		"clue": "大食漢",
+		"clue_en": "a person who eats far too much food"
 	},
 	{
 		"word": "marinade",
-		"clue": "肉などの漬けダレ"
+		"clue": "肉などの漬けダレ",
+		"clue_en": "a seasoned liquid in which meat is soaked before cooking"
 	},
 	{
 		"word": "simmer",
-		"clue": "弱火でことこと煮る"
+		"clue": "弱火でことこと煮る",
+		"clue_en": "to cook slowly in liquid just below the boiling point"
 	},
 	{
 		"word": "braise",
-		"clue": "蒸し煮にする"
+		"clue": "蒸し煮にする",
+		"clue_en": "to cook meat slowly in a closed pot with liquid"
 	},
 	{
 		"word": "feral",
-		"clue": "野生化した"
+		"clue": "野生化した",
+		"clue_en": "living wild after once being tame or domesticated"
 	},
 	{
 		"word": "predator",
-		"clue": "捕食動物"
+		"clue": "捕食動物",
+		"clue_en": "an animal that hunts and eats other animals"
 	},
 	{
 		"word": "burrow",
-		"clue": "穴を掘って住む"
+		"clue": "穴を掘って住む",
+		"clue_en": "to dig a hole to hide or live in"
 	},
 	{
 		"word": "larva",
-		"clue": "昆虫の幼虫"
+		"clue": "昆虫の幼虫",
+		"clue_en": "the young, wormlike form of an insect after hatching"
 	},
 	{
 		"word": "molt",
-		"clue": "脱皮する"
+		"clue": "脱皮する",
+		"clue_en": "to shed skin, feathers, or shell at regular intervals"
 	},
 	{
 		"word": "vocation",
-		"clue": "天職"
+		"clue": "天職",
+		"clue_en": "a job or career one feels called to"
 	},
 	{
 		"word": "nepotism",
-		"clue": "身内びいき人事"
+		"clue": "身内びいき人事",
+		"clue_en": "favoritism shown to relatives when giving jobs"
 	},
 	{
 		"word": "sinecure",
-		"clue": "名目だけの閑職"
+		"clue": "名目だけの閑職",
+		"clue_en": "a paid job that needs little or no work"
 	},
 	{
 		"word": "mentor",
-		"clue": "指導者"
+		"clue": "指導者",
+		"clue_en": "a wise and trusted teacher or advisor"
 	},
 	{
 		"word": "cadre",
-		"clue": "中核幹部"
+		"clue": "中核幹部",
+		"clue_en": "a small core group of trained leaders within an organization"
 	},
 	{
 		"word": "timbre",
-		"clue": "音色"
+		"clue": "音色",
+		"clue_en": "the distinctive quality of a sound or voice"
 	},
 	{
 		"word": "cadence",
-		"clue": "旋律の終止"
+		"clue": "旋律の終止",
+		"clue_en": "a closing sequence of chords ending a musical phrase"
 	},
 	{
 		"word": "requiem",
-		"clue": "鎮魂曲"
+		"clue": "鎮魂曲",
+		"clue_en": "music written to honour the dead"
 	},
 	{
 		"word": "virtuoso",
-		"clue": "名演奏家"
+		"clue": "名演奏家",
+		"clue_en": "a person highly skilled in an art, especially music"
 	},
 	{
 		"word": "libretto",
-		"clue": "歌劇の台本"
+		"clue": "歌劇の台本",
+		"clue_en": "the text of an opera or musical work"
 	},
 	{
 		"word": "sojourn",
-		"clue": "一時的な滞在"
+		"clue": "一時的な滞在",
+		"clue_en": "a short stay in a place"
 	},
 	{
 		"word": "odyssey",
-		"clue": "長く冒険的な旅"
+		"clue": "長く冒険的な旅",
+		"clue_en": "a long, adventurous journey full of experiences"
 	},
 	{
 		"word": "pilgrim",
-		"clue": "巡礼者"
+		"clue": "巡礼者",
+		"clue_en": "a person who travels to a holy place"
 	},
 	{
 		"word": "isthmus",
-		"clue": "陸の狭い地峡"
+		"clue": "陸の狭い地峡",
+		"clue_en": "a narrow strip of land joining two larger areas"
 	},
 	{
 		"word": "oasis",
-		"clue": "砂漠の緑地"
+		"clue": "砂漠の緑地",
+		"clue_en": "a green place with water in a desert"
 	},
 	{
 		"word": "abjure",
-		"clue": "誓って放棄する"
+		"clue": "誓って放棄する",
+		"clue_en": "to solemnly reject or give up a belief"
 	},
 	{
 		"word": "acumen",
-		"clue": "鋭い洞察力"
+		"clue": "鋭い洞察力",
+		"clue_en": "sharp insight and quick understanding"
 	},
 	{
 		"word": "apathy",
-		"clue": "無関心"
+		"clue": "無関心",
+		"clue_en": "lack of interest, enthusiasm, or concern"
 	},
 	{
 		"word": "arcane",
-		"clue": "秘密の、難解な"
+		"clue": "秘密の、難解な",
+		"clue_en": "secret or obscure, understood by only a few"
 	},
 	{
 		"word": "ardor",
-		"clue": "熱情"
+		"clue": "熱情",
+		"clue_en": "intense passion or enthusiasm for something"
 	},
 	{
 		"word": "bombast",
-		"clue": "大げさな言葉"
+		"clue": "大げさな言葉",
+		"clue_en": "pompous or inflated language meant to impress"
 	},
 	{
 		"word": "candor",
-		"clue": "率直さ"
+		"clue": "率直さ",
+		"clue_en": "the quality of being frank and honest"
 	},
 	{
 		"word": "caustic",
-		"clue": "辛辣な"
+		"clue": "辛辣な",
+		"clue_en": "sharp, biting, and harshly critical"
 	},
 	{
 		"word": "coalesce",
-		"clue": "融合する"
+		"clue": "融合する",
+		"clue_en": "to join together and form one whole"
 	},
 	{
 		"word": "covert",
-		"clue": "隠密の"
+		"clue": "隠密の",
+		"clue_en": "secret and done without being seen"
 	},
 	{
 		"word": "dogged",
-		"clue": "粘り強い"
+		"clue": "粘り強い",
+		"clue_en": "determined and refusing to give up"
 	},
 	{
 		"word": "dormant",
-		"clue": "休眠中の"
+		"clue": "休眠中の",
+		"clue_en": "inactive for now, as if asleep"
 	},
 	{
 		"word": "dulcet",
-		"clue": "耳に心地よい"
+		"clue": "耳に心地よい",
+		"clue_en": "sweet and soothing to the ear"
 	},
 	{
 		"word": "effigy",
-		"clue": "人形、肖像"
+		"clue": "人形、肖像",
+		"clue_en": "a figure or statue representing a person"
 	},
 	{
 		"word": "fervent",
-		"clue": "熱烈な"
+		"clue": "熱烈な",
+		"clue_en": "having very strong feelings; passionate"
 	},
 	{
 		"word": "fickle",
-		"clue": "気まぐれな"
+		"clue": "気まぐれな",
+		"clue_en": "often changing your mind or feelings"
 	},
 	{
 		"word": "gaudy",
-		"clue": "けばけばしい"
+		"clue": "けばけばしい",
+		"clue_en": "bright and showy in a cheap, tasteless way"
 	},
 	{
 		"word": "glib",
-		"clue": "口達者な"
+		"clue": "口達者な",
+		"clue_en": "speaking smoothly but without sincerity"
 	},
 	{
 		"word": "hapless",
-		"clue": "不運な"
+		"clue": "不運な",
+		"clue_en": "unlucky, often to be pitied"
 	},
 	{
 		"word": "heresy",
-		"clue": "異端"
+		"clue": "異端",
+		"clue_en": "belief or opinion that goes against official religious teaching"
 	},
 	{
 		"word": "hubris",
-		"clue": "傲慢"
+		"clue": "傲慢",
+		"clue_en": "excessive pride or self-confidence, often before a fall"
 	},
 	{
 		"word": "impetus",
-		"clue": "推進力"
+		"clue": "推進力",
+		"clue_en": "a force that makes something move or happen"
 	},
 	{
 		"word": "inane",
-		"clue": "愚かな"
+		"clue": "愚かな",
+		"clue_en": "silly and pointless, lacking sense"
 	},
 	{
 		"word": "indolent",
-		"clue": "怠惰な"
+		"clue": "怠惰な",
+		"clue_en": "lazy and avoiding work or effort"
 	},
 	{
 		"word": "insipid",
-		"clue": "味気ない"
+		"clue": "味気ない",
+		"clue_en": "lacking flavour, interest or excitement"
 	},
 	{
 		"word": "intrepid",
-		"clue": "勇敢な"
+		"clue": "勇敢な",
+		"clue_en": "fearless and bold, willing to face danger"
 	},
 	{
 		"word": "jocular",
-		"clue": "冗談好きな"
+		"clue": "冗談好きな",
+		"clue_en": "full of humor and playful in manner"
 	},
 	{
 		"word": "lament",
-		"clue": "嘆く"
+		"clue": "嘆く",
+		"clue_en": "to mourn or express deep sorrow about something"
 	},
 	{
 		"word": "languid",
-		"clue": "物憂げな"
+		"clue": "物憂げな",
+		"clue_en": "slow, tired and lacking energy"
 	},
 	{
 		"word": "maudlin",
-		"clue": "感傷的な"
+		"clue": "感傷的な",
+		"clue_en": "foolishly sentimental and tearful"
 	},
 	{
 		"word": "mollify",
-		"clue": "なだめる"
+		"clue": "なだめる",
+		"clue_en": "to calm someone who is angry or upset"
 	},
 	{
 		"word": "morose",
-		"clue": "陰うつな"
+		"clue": "陰うつな",
+		"clue_en": "gloomy and sad, not wanting to talk"
 	},
 	{
 		"word": "obdurate",
-		"clue": "頑固な"
+		"clue": "頑固な",
+		"clue_en": "stubbornly unwilling to change one's opinion or course"
 	},
 	{
 		"word": "penchant",
-		"clue": "嗜好"
+		"clue": "嗜好",
+		"clue_en": "a strong liking for something"
 	},
 	{
 		"word": "pedantic",
-		"clue": "衒学的な"
+		"clue": "衒学的な",
+		"clue_en": "overly concerned with minor rules or details"
 	},
 	{
 		"word": "perfidy",
-		"clue": "背信"
+		"clue": "背信",
+		"clue_en": "the act of betraying someone's trust"
 	},
 	{
 		"word": "plaudit",
-		"clue": "称賛"
+		"clue": "称賛",
+		"clue_en": "an expression of praise or approval"
 	},
 	{
 		"word": "plethora",
-		"clue": "過多"
+		"clue": "過多",
+		"clue_en": "a very large or excessive amount of something"
 	},
 	{
 		"word": "ponder",
-		"clue": "熟考する"
+		"clue": "熟考する",
+		"clue_en": "to think about something carefully and at length"
 	},
 	{
 		"word": "portend",
-		"clue": "前兆を示す"
+		"clue": "前兆を示す",
+		"clue_en": "to be a sign of a future event"
 	},
 	{
 		"word": "prudent",
-		"clue": "慎重な"
+		"clue": "慎重な",
+		"clue_en": "careful to avoid risk or danger"
 	},
 	{
 		"word": "quaint",
-		"clue": "風変わりで趣のある"
+		"clue": "風変わりで趣のある",
+		"clue_en": "charmingly old-fashioned or unusual in appearance"
 	},
 	{
 		"word": "quixotic",
-		"clue": "非現実的な理想主義の"
+		"clue": "非現実的な理想主義の",
+		"clue_en": "unrealistically idealistic and romantic"
 	},
 	{
 		"word": "rancor",
-		"clue": "恨み"
+		"clue": "恨み",
+		"clue_en": "a long-lasting bitter resentment or hatred"
 	},
 	{
 		"word": "redolent",
-		"clue": "香りの、想起させる"
+		"clue": "香りの、想起させる",
+		"clue_en": "strongly reminding one of something; having a strong smell"
 	},
 	{
 		"word": "reticent",
-		"clue": "無口な"
+		"clue": "無口な",
+		"clue_en": "not saying much; unwilling to share feelings"
 	},
 	{
 		"word": "rhetoric",
-		"clue": "修辞、雄弁術"
+		"clue": "修辞、雄弁術",
+		"clue_en": "the art of speaking or writing persuasively"
 	},
 	{
 		"word": "sagacity",
-		"clue": "賢明さ"
+		"clue": "賢明さ",
+		"clue_en": "good judgment and wisdom"
 	},
 	{
 		"word": "salient",
-		"clue": "顕著な"
+		"clue": "顕著な",
+		"clue_en": "most important or noticeable; standing out"
 	},
 	{
 		"word": "sanguine",
-		"clue": "楽観的な"
+		"clue": "楽観的な",
+		"clue_en": "cheerfully optimistic, especially in difficult situations"
 	},
 	{
 		"word": "sedulous",
-		"clue": "勤勉な"
+		"clue": "勤勉な",
+		"clue_en": "working hard and persistently"
 	},
 	{
 		"word": "servile",
-		"clue": "卑屈な"
+		"clue": "卑屈な",
+		"clue_en": "too eager to obey others; humbly submissive"
 	},
 	{
 		"word": "shrewd",
-		"clue": "抜け目ない"
+		"clue": "抜け目ない",
+		"clue_en": "able to judge situations well and act cleverly for gain"
 	},
 	{
 		"word": "sordid",
-		"clue": "汚らわしい"
+		"clue": "汚らわしい",
+		"clue_en": "morally dirty, disgusting, or shameful"
 	},
 	{
 		"word": "spurious",
-		"clue": "偽の"
+		"clue": "偽の",
+		"clue_en": "false, although appearing to be genuine"
 	},
 	{
 		"word": "stolid",
-		"clue": "無感動な"
+		"clue": "無感動な",
+		"clue_en": "showing little emotion; calm and unexcitable"
 	},
 	{
 		"word": "strident",
-		"clue": "耳障りな"
+		"clue": "耳障りな",
+		"clue_en": "loud, harsh, and unpleasant to hear"
 	},
 	{
 		"word": "stymie",
-		"clue": "妨げる"
+		"clue": "妨げる",
+		"clue_en": "to block or hinder someone's progress"
 	},
 	{
 		"word": "surly",
-		"clue": "不機嫌な"
+		"clue": "不機嫌な",
+		"clue_en": "rude and unfriendly in a bad mood"
 	},
 	{
 		"word": "tacit",
-		"clue": "暗黙の"
+		"clue": "暗黙の",
+		"clue_en": "understood without being openly stated"
 	},
 	{
 		"word": "tenuous",
-		"clue": "希薄な"
+		"clue": "希薄な",
+		"clue_en": "weak, thin, and lacking substance"
 	},
 	{
 		"word": "torpid",
-		"clue": "不活発な"
+		"clue": "不活発な",
+		"clue_en": "sluggish and inactive, lacking energy"
 	},
 	{
 		"word": "unctuous",
-		"clue": "慇懃な"
+		"clue": "慇懃な",
+		"clue_en": "excessively polite in a way that seems insincere"
 	},
 	{
 		"word": "upbraid",
-		"clue": "叱責する"
+		"clue": "叱責する",
+		"clue_en": "to scold or criticize someone harshly"
 	},
 	{
 		"word": "vacuous",
-		"clue": "空虚な"
+		"clue": "空虚な",
+		"clue_en": "empty of meaning; showing no thought"
 	},
 	{
 		"word": "vapid",
-		"clue": "味気ない"
+		"clue": "味気ない",
+		"clue_en": "lacking flavor or interest; dull and uninspiring"
 	},
 	{
 		"word": "venal",
-		"clue": "金で動く"
+		"clue": "金で動く",
+		"clue_en": "willing to do wrong for money; open to bribery"
 	},
 	{
 		"word": "veracity",
-		"clue": "真実性"
+		"clue": "真実性",
+		"clue_en": "the quality of being true or accurate"
 	},
 	{
 		"word": "vex",
-		"clue": "悩ませる"
+		"clue": "悩ませる",
+		"clue_en": "to annoy or worry someone persistently"
 	},
 	{
 		"word": "ardent",
-		"clue": "熱烈な"
+		"clue": "熱烈な",
+		"clue_en": "showing great passion or enthusiasm for something"
 	},
 	{
 		"word": "sardonic",
-		"clue": "皮肉っぽい"
+		"clue": "皮肉っぽい",
+		"clue_en": "mocking in a bitter or cynical way"
 	},
 	{
 		"word": "zealous",
-		"clue": "熱心すぎる"
+		"clue": "熱心すぎる",
+		"clue_en": "passionately enthusiastic, sometimes to an excessive degree"
 	},
 	{
 		"word": "wistful",
-		"clue": "物悲しげな"
+		"clue": "物悲しげな",
+		"clue_en": "sad and longing, often thinking about the past"
 	},
 	{
 		"word": "tenacity",
-		"clue": "粘り強さ"
+		"clue": "粘り強さ",
+		"clue_en": "stubborn persistence in pursuing a goal"
 	},
 	{
 		"word": "mundane",
-		"clue": "平凡でありふれた"
+		"clue": "平凡でありふれた",
+		"clue_en": "ordinary and boring, not interesting"
 	},
 	{
 		"word": "terse",
-		"clue": "簡潔すぎる"
+		"clue": "簡潔すぎる",
+		"clue_en": "using very few words, sometimes in a blunt way"
 	},
 	{
 		"word": "taciturn",
-		"clue": "寡黙な"
+		"clue": "寡黙な",
+		"clue_en": "habitually quiet and reluctant to speak"
 	},
 	{
 		"word": "replete",
-		"clue": "満ち満ちた"
+		"clue": "満ち満ちた",
+		"clue_en": "completely filled or supplied with something"
 	},
 	{
 		"word": "sparse",
-		"clue": "まばらな"
+		"clue": "まばらな",
+		"clue_en": "thinly scattered; few and far between"
 	},
 	{
 		"word": "dearth",
-		"clue": "不足、欠乏"
+		"clue": "不足、欠乏",
+		"clue_en": "a scarcity or lack of something needed"
 	},
 	{
 		"word": "surfeit",
-		"clue": "過剰"
+		"clue": "過剰",
+		"clue_en": "an excessive amount, more than enough"
 	},
 	{
 		"word": "benign",
-		"clue": "害のない"
+		"clue": "害のない",
+		"clue_en": "not harmful; gentle and kind"
 	},
 	{
 		"word": "malign",
-		"clue": "悪意で中傷する"
+		"clue": "悪意で中傷する",
+		"clue_en": "to say harmful and untrue things about someone"
 	},
 	{
 		"word": "rapport",
-		"clue": "信頼関係"
+		"clue": "信頼関係",
+		"clue_en": "a close, harmonious relationship with someone"
 	},
 	{
 		"word": "obtuse",
-		"clue": "鈍感な"
+		"clue": "鈍感な",
+		"clue_en": "slow to understand or notice things"
 	},
 	{
 		"word": "recant",
-		"clue": "前言を撤回する"
+		"clue": "前言を撤回する",
+		"clue_en": "to publicly take back a statement or belief one made"
 	},
 	{
 		"word": "sporadic",
-		"clue": "散発的な"
+		"clue": "散発的な",
+		"clue_en": "occurring at irregular intervals; not regular"
 	},
 	{
 		"word": "wrath",
-		"clue": "激しい怒り"
+		"clue": "激しい怒り",
+		"clue_en": "fierce, intense anger"
 	},
 	{
 		"word": "zenith",
-		"clue": "頂点"
+		"clue": "頂点",
+		"clue_en": "the highest point reached by something"
 	},
 	{
 		"word": "brusque",
-		"clue": "ぶっきらぼうな"
+		"clue": "ぶっきらぼうな",
+		"clue_en": "abrupt and curt in speech, rude in manner"
 	},
 	{
 		"word": "cajole",
-		"clue": "甘言でおだてる"
+		"clue": "甘言でおだてる",
+		"clue_en": "to persuade someone with flattering words or gentle coaxing"
 	},
 	{
 		"word": "dogma",
-		"clue": "教義"
+		"clue": "教義",
+		"clue_en": "fixed beliefs that must be accepted without question"
 	},
 	{
 		"word": "fervor",
-		"clue": "熱意"
+		"clue": "熱意",
+		"clue_en": "intense passion or enthusiasm; strong feeling"
 	},
 	{
 		"word": "jaded",
-		"clue": "飽きて疲れた"
+		"clue": "飽きて疲れた",
+		"clue_en": "tired and bored from having had too much of something"
 	},
 	{
 		"word": "languish",
-		"clue": "衰弱していく"
+		"clue": "衰弱していく",
+		"clue_en": "to gradually weaken or decline in poor condition"
 	},
 	{
 		"word": "nascent",
-		"clue": "生まれたての"
+		"clue": "生まれたての",
+		"clue_en": "just beginning to develop or grow"
 	},
 	{
 		"word": "panacea",
-		"clue": "万能薬"
+		"clue": "万能薬",
+		"clue_en": "something believed to cure all problems or illnesses"
 	},
 	{
 		"word": "rife",
-		"clue": "はびこる"
+		"clue": "はびこる",
+		"clue_en": "widespread, especially of something unpleasant"
 	},
 	{
 		"word": "umbrage",
-		"clue": "不快感"
+		"clue": "不快感",
+		"clue_en": "a feeling of anger caused by an insult"
 	},
 	{
 		"word": "yearn",
-		"clue": "切望する"
+		"clue": "切望する",
+		"clue_en": "to long strongly for something, especially something distant"
 	},
 	{
 		"word": "gullible",
-		"clue": "だまされやすい"
+		"clue": "だまされやすい",
+		"clue_en": "easily tricked or fooled, believing too readily"
 	},
 	{
 		"word": "ersatz",
-		"clue": "模造の"
+		"clue": "模造の",
+		"clue_en": "artificial and cheap, as a substitute for something real"
 	},
 	{
 		"word": "fallacy",
-		"clue": "誤った推論"
+		"clue": "誤った推論",
+		"clue_en": "a false belief based on faulty reasoning"
 	},
 	{
 		"word": "jargon",
-		"clue": "専門用語"
+		"clue": "専門用語",
+		"clue_en": "specialized words used by a particular group"
 	},
 	{
 		"word": "moribund",
-		"clue": "死にかけの"
+		"clue": "死にかけの",
+		"clue_en": "close to death; losing strength and energy"
 	},
 	{
 		"word": "nuance",
-		"clue": "微妙な差異"
+		"clue": "微妙な差異",
+		"clue_en": "a subtle difference in meaning, feeling, or tone"
 	},
 	{
 		"word": "pensive",
-		"clue": "物思いにふける"
+		"clue": "物思いにふける",
+		"clue_en": "deeply thinking, often in a quiet, serious mood"
 	},
 	{
 		"word": "stoic",
-		"clue": "感情を表に出さない"
+		"clue": "感情を表に出さない",
+		"clue_en": "enduring hardship calmly without showing emotion"
 	},
 	{
 		"word": "venerate",
-		"clue": "深く敬う"
+		"clue": "深く敬う",
+		"clue_en": "to regard someone or something with deep respect"
 	},
 	{
 		"word": "jettison",
-		"clue": "投げ捨てる"
+		"clue": "投げ捨てる",
+		"clue_en": "to throw away cargo or unwanted things"
 	},
 	{
 		"word": "kitsch",
-		"clue": "俗悪な芸術"
+		"clue": "俗悪な芸術",
+		"clue_en": "art, decor that is cheap, showy, and in poor taste"
 	},
 	{
 		"word": "mural",
-		"clue": "壁画"
+		"clue": "壁画",
+		"clue_en": "a large painting directly on a wall"
 	},
 	{
 		"word": "tundra",
-		"clue": "凍土の荒れ地"
+		"clue": "凍土の荒れ地",
+		"clue_en": "a flat, treeless area where the ground is always frozen"
 	},
 	{
 		"word": "catalyst",
-		"clue": "触媒"
+		"clue": "触媒",
+		"clue_en": "a substance speeding a chemical reaction without being consumed"
 	},
 	{
 		"word": "scarcity",
-		"clue": "希少性"
+		"clue": "希少性",
+		"clue_en": "the state of being rare or in short supply"
 	},
 	{
 		"word": "euphoria",
-		"clue": "陶酔"
+		"clue": "陶酔",
+		"clue_en": "a feeling of intense happiness or excitement"
 	},
 	{
 		"word": "remorse",
-		"clue": "後悔"
+		"clue": "後悔",
+		"clue_en": "a deep feeling of regret for wrong done"
 	},
 	{
 		"word": "anguish",
-		"clue": "激しい苦悩"
+		"clue": "激しい苦悩",
+		"clue_en": "intense mental suffering and distress"
 	},
 	{
 		"word": "solace",
-		"clue": "慰め"
+		"clue": "慰め",
+		"clue_en": "comfort in a time of sadness or disappointment"
 	}
 ]

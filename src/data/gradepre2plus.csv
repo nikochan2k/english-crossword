@@ -1,224 +1,224 @@
-id,word,clue,row,col,dir
-gradepre2plus-001,CLUMSY,不器用な,0,2,D
-gradepre2plus-001,ELDERLY,高齢の,1,1,A
-gradepre2plus-001,EXHIBIT,展示する,1,4,D
-gradepre2plus-001,ATHLETE,運動選手,2,0,D
-gradepre2plus-001,DEMAND,需要,3,6,D
-gradepre2plus-001,HOSTILE,敵対的な,4,0,A
-gradepre2plus-001,VITAL,不可欠な,6,3,A
-gradepre2plus-001,EXAM,試験,8,0,A
-gradepre2plus-002,EMERGE,現れる,0,1,A
-gradepre2plus-002,EMBRACE,抱きしめる,0,3,D
-gradepre2plus-002,COSMETIC,化粧品,1,7,D
-gradepre2plus-002,CONCERT,演奏会,2,5,D
-gradepre2plus-002,CURIOUS,好奇心の強い,3,1,A
-gradepre2plus-002,REJECT,拒絶する,6,2,A
-gradepre2plus-002,DOMESTIC,国内の,8,0,A
-gradepre2plus-003,RIVAL,競争相手,0,0,D
-gradepre2plus-003,ENCRYPT,暗号化する,0,6,D
-gradepre2plus-003,INNOCENT,無実の,1,0,A
-gradepre2plus-003,ESSAY,小論文,4,2,A
-gradepre2plus-003,SKILL,技能,4,3,D
-gradepre2plus-003,CALM,穏やかな,5,1,D
-gradepre2plus-003,HABITAT,生息地,6,0,A
-gradepre2plus-003,LYRIC,歌詞,8,3,A
-gradepre2plus-004,DROUGHT,干ばつ,0,0,A
-gradepre2plus-004,HARMONY,和音・調和,0,5,D
-gradepre2plus-004,FORTUNE,財産,1,7,D
-gradepre2plus-004,CHAMBER,議場,2,3,D
-gradepre2plus-004,CARGO,積み荷,2,3,A
-gradepre2plus-004,UPLOAD,データを送信する,3,1,D
-gradepre2plus-004,ADOPT,採用する,4,3,A
-gradepre2plus-004,LABEL,品名などの表示札,7,0,A
-gradepre2plus-005,ORBIT,軌道,0,2,A
-gradepre2plus-005,REVENUE,歳入・総収入,0,3,D
-gradepre2plus-005,FLUENT,流暢な,1,7,D
-gradepre2plus-005,VOCAL,声の・歌の,2,3,A
-gradepre2plus-005,OPPOSE,反対する,3,1,D
-gradepre2plus-005,BOAST,自慢する,4,5,D
-gradepre2plus-005,FORECAST,予報,6,0,A
-gradepre2plus-005,SEMESTER,学期,8,0,A
-gradepre2plus-006,SCHOLAR,学者,0,0,A
-gradepre2plus-006,ACHIEVE,達成する,0,5,D
-gradepre2plus-006,POLLUTE,汚染する,1,7,D
-gradepre2plus-006,PITCH,音の高さ,2,1,A
-gradepre2plus-006,SUBTLE,微妙な,4,0,A
-gradepre2plus-006,BONUS,特別手当,4,2,D
-gradepre2plus-006,ANCIENT,古代の,6,1,A
-gradepre2plus-006,FOSSIL,化石,8,0,A
-gradepre2plus-007,DESCRIBE,描写する,0,0,A
-gradepre2plus-007,CONSUME,消費する,0,3,D
-gradepre2plus-007,ECONOMY,経済,2,0,A
-gradepre2plus-007,EXPORT,輸出,2,0,D
-gradepre2plus-007,REMEDY,治療法,3,7,D
-gradepre2plus-007,QUIZ,小テスト,4,2,A
-gradepre2plus-007,DEVICE,機器,6,2,A
-gradepre2plus-007,GRAVITY,重力,8,1,A
-gradepre2plus-008,DIPLOMA,修了証書,0,1,D
-gradepre2plus-008,CIRCUIT,回路,1,0,A
-gradepre2plus-008,CONCRETE,具体的な,1,3,D
-gradepre2plus-008,INFANT,乳児,3,5,D
-gradepre2plus-008,VOLCANO,火山,4,0,A
-gradepre2plus-008,WAGE,賃金,6,0,A
-gradepre2plus-008,LIBERTY,自由,8,0,A
-gradepre2plus-009,ABSORB,吸収する,0,2,A
-gradepre2plus-009,BUDGET,予算,0,7,D
-gradepre2plus-009,VIVID,鮮明な,2,3,A
-gradepre2plus-009,IMITATE,真似する,2,4,D
-gradepre2plus-009,MARINE,海の,3,2,D
-gradepre2plus-009,FATIGUE,疲労,4,1,A
-gradepre2plus-009,GUITAR,弦楽器の一種,6,0,A
-gradepre2plus-009,DEFEND,守る,8,1,A
-gradepre2plus-010,FRAGILE,壊れやすい,0,5,D
-gradepre2plus-010,BIAS,偏見,1,1,D
-gradepre2plus-010,BIZARRE,奇妙な,1,1,A
-gradepre2plus-010,REGION,地域,3,3,D
-gradepre2plus-010,SPECIES,生物の種類,4,1,A
-gradepre2plus-010,DELIVER,届ける,6,0,A
-gradepre2plus-010,GENUINE,本物の,8,1,A
-gradepre2plus-011,EROSION,侵食,0,1,D
-gradepre2plus-011,ALBUM,作品集,0,3,A
-gradepre2plus-011,MODERATE,適度な,0,7,D
-gradepre2plus-011,MODULE,まとまった機能単位,2,0,A
-gradepre2plus-011,EXTINCT,絶滅した,2,5,D
-gradepre2plus-011,DISASTER,災害,4,0,A
-gradepre2plus-011,INSTINCT,本能,6,0,A
-gradepre2plus-011,MODEST,控えめな,8,0,A
-gradepre2plus-012,VIRTUAL,仮想の,0,1,A
-gradepre2plus-012,INHERIT,相続する,0,2,D
-gradepre2plus-012,TORNADO,竜巻,0,4,D
-gradepre2plus-012,CHORUS,合唱,2,1,A
-gradepre2plus-012,SINCERE,誠実な,2,6,D
-gradepre2plus-012,BARGAIN,掘り出し物,4,0,A
-gradepre2plus-012,OUTCOME,結果,6,0,A
-gradepre2plus-012,IGNORE,無視する,8,1,A
-gradepre2plus-013,DELICATE,繊細な,0,0,A
-gradepre2plus-013,CAUTIOUS,用心深い,0,4,D
-gradepre2plus-013,ASSIGN,割り当てる,2,0,D
-gradepre2plus-013,COMPOSE,作曲する,2,2,D
-gradepre2plus-013,FEATURE,特徴,2,7,D
-gradepre2plus-013,SHORTAGE,不足,3,0,A
-gradepre2plus-013,PROMPT,迅速な,5,2,A
-gradepre2plus-014,GENEROUS,気前がよい,0,0,A
-gradepre2plus-014,SENSOR,感知装置,0,7,D
-gradepre2plus-014,ABANDON,見捨てる,2,1,A
-gradepre2plus-014,ADVANCE,前進する,2,3,D
-gradepre2plus-014,DEFICIT,赤字・不足額,2,5,D
-gradepre2plus-014,GLACIER,氷河,5,1,A
-gradepre2plus-014,INVEST,資金を出して増やす,8,0,A
-gradepre2plus-015,NETWORK,通信でつながる網,0,2,D
-gradepre2plus-015,SEMINAR,演習・ゼミ,1,1,A
-gradepre2plus-015,INDICATE,示す,1,4,D
-gradepre2plus-015,ROBOT,自動で動く機械,1,7,D
-gradepre2plus-015,PROFIT,利益,4,0,A
-gradepre2plus-015,AWKWARD,気まずい,6,0,A
-gradepre2plus-015,BATTERY,電池,8,0,A
-gradepre2plus-016,LUXURY,贅沢,0,0,A
-gradepre2plus-016,RAPID,急速な,0,4,D
-gradepre2plus-016,RHYTHM,拍子の流れ,1,7,D
-gradepre2plus-016,TEMPO,速度・テンポ,2,1,A
-gradepre2plus-016,SIGNAL,信号,3,0,D
-gradepre2plus-016,INCIDENT,出来事,4,0,A
-gradepre2plus-016,ALBUM,作品集,6,3,A
-gradepre2plus-016,LECTURE,講義,8,0,A
-gradepre2plus-017,CHEMICAL,化学物質,0,0,D
-gradepre2plus-017,MELODY,旋律,0,7,D
-gradepre2plus-017,INTERVAL,間隔,1,2,D
-gradepre2plus-017,IGNORE,無視する,1,2,A
-gradepre2plus-017,CHORUS,合唱,3,5,D
-gradepre2plus-017,CEREMONY,式典,5,0,A
-gradepre2plus-017,CLUMSY,不器用な,8,1,A
-gradepre2plus-018,HESITATE,ためらう,0,0,A
-gradepre2plus-018,TUTOR,家庭教師,0,4,D
-gradepre2plus-018,FORTUNE,財産,2,1,A
-gradepre2plus-018,ACCURATE,正確な,4,0,A
-gradepre2plus-018,CARGO,積み荷,4,1,D
-gradepre2plus-018,TEMPO,速度・テンポ,4,6,D
-gradepre2plus-018,PROGRAM,コンピュータへの命令,6,0,A
-gradepre2plus-019,LYRIC,歌詞,0,1,D
-gradepre2plus-019,SKILL,技能,0,5,D
-gradepre2plus-019,SPECIES,生物の種類,2,3,D
-gradepre2plus-019,REVENUE,歳入・総収入,2,7,D
-gradepre2plus-019,IMPULSE,衝動,3,1,A
-gradepre2plus-019,AMBITION,大志・野心,6,0,A
-gradepre2plus-019,PRESERVE,保存する,8,0,A
-gradepre2plus-020,CHAMBER,議場,0,0,D
-gradepre2plus-020,CAPACITY,収容能力,0,0,A
-gradepre2plus-020,CROWDED,混雑した,0,4,D
-gradepre2plus-020,ANXIOUS,心配な,2,0,A
-gradepre2plus-020,SURPLUS,黒字・余剰,2,6,D
-gradepre2plus-020,BOUNDARY,境界,4,0,A
-gradepre2plus-020,OBVIOUS,明白な,8,0,A
-gradepre2plus-021,VITAL,不可欠な,0,0,A
-gradepre2plus-021,ABSORB,吸収する,0,3,D
-gradepre2plus-021,DELIVER,届ける,1,6,D
-gradepre2plus-021,CONSUMER,消費者,2,0,A
-gradepre2plus-021,COMPOSE,作曲する,2,0,D
-gradepre2plus-021,RAPID,急速な,4,3,A
-gradepre2plus-021,SOFTWARE,コンピュータの動作指示,7,0,A
-gradepre2plus-022,ANCIENT,古代の,0,1,A
-gradepre2plus-022,CROWDED,混雑した,0,3,D
-gradepre2plus-022,STORAGE,データの保管場所,2,1,A
-gradepre2plus-022,ATTEMPT,試み,2,5,D
-gradepre2plus-022,EROSION,侵食,2,7,D
-gradepre2plus-022,WIRELESS,ケーブルを使わない,5,0,A
-gradepre2plus-022,PROFIT,利益,8,0,A
-gradepre2plus-023,IMITATE,真似する,0,0,A
-gradepre2plus-023,TORNADO,竜巻,0,5,D
-gradepre2plus-023,MODEST,控えめな,3,1,D
-gradepre2plus-023,CONTRAST,対照,4,0,A
-gradepre2plus-023,TUTOR,家庭教師,4,3,D
-gradepre2plus-023,TEXTBOOK,教科書,6,0,A
-gradepre2plus-023,TARIFF,輸入品にかける税,8,1,A
-gradepre2plus-024,BOUNDARY,境界,0,0,A
-gradepre2plus-024,BOAST,自慢する,0,0,D
-gradepre2plus-024,DEFICIT,赤字・不足額,0,4,D
-gradepre2plus-024,RIVAL,競争相手,0,6,D
-gradepre2plus-024,BROWSER,ウェブを閲覧する道具,2,2,D
-gradepre2plus-024,CALM,穏やかな,4,4,A
-gradepre2plus-024,HESITATE,ためらう,6,0,A
-gradepre2plus-024,CURRENCY,通貨,8,0,A
-gradepre2plus-025,SINCERE,誠実な,0,3,D
-gradepre2plus-025,ACHIEVE,達成する,0,5,D
-gradepre2plus-025,EXTINCT,絶滅した,1,0,A
-gradepre2plus-025,ELDERLY,高齢の,1,0,D
-gradepre2plus-025,DESCRIBE,描写する,3,0,A
-gradepre2plus-025,EMERGE,現れる,3,7,D
-gradepre2plus-025,GENUINE,本物の,8,1,A
-gradepre2plus-026,ECONOMY,経済,0,1,A
-gradepre2plus-026,CONTRAST,対照,0,2,D
-gradepre2plus-026,MERCHANT,商人,0,6,D
-gradepre2plus-026,UPLOAD,データを送信する,1,0,D
-gradepre2plus-026,FRAGILE,壊れやすい,2,4,D
-gradepre2plus-026,LITERACY,読み書きの能力,3,0,A
-gradepre2plus-026,ATHLETE,運動選手,7,1,A
-gradepre2plus-027,ORBIT,軌道,0,0,A
-gradepre2plus-027,IMPULSE,衝動,0,3,D
-gradepre2plus-027,LUXURY,贅沢,1,7,D
-gradepre2plus-027,ADOPT,採用する,2,0,A
-gradepre2plus-027,INFANT,乳児,3,5,D
-gradepre2plus-027,QUIZ,小テスト,4,1,D
-gradepre2plus-027,LITERACY,読み書きの能力,6,0,A
-gradepre2plus-027,SUBTLE,微妙な,8,2,A
-gradepre2plus-028,BROWSER,ウェブを閲覧する道具,0,4,D
-gradepre2plus-028,DELICATE,繊細な,0,7,D
-gradepre2plus-028,CONCERT,演奏会,2,1,D
-gradepre2plus-028,VOCAL,声の・歌の,2,3,A
-gradepre2plus-028,INVEST,資金を出して増やす,4,0,A
-gradepre2plus-028,ENCRYPT,暗号化する,6,1,A
-gradepre2plus-028,TARIFF,輸入品にかける税,8,1,A
-gradepre2plus-029,BIZARRE,奇妙な,0,0,D
-gradepre2plus-029,BIAS,偏見,0,6,D
-gradepre2plus-029,VIVID,鮮明な,1,3,A
-gradepre2plus-029,EXHIBIT,展示する,2,2,D
-gradepre2plus-029,ANXIOUS,心配な,3,0,A
-gradepre2plus-029,WAGE,賃金,5,4,D
-gradepre2plus-029,EMBRACE,抱きしめる,6,0,A
-gradepre2plus-029,ATTEMPT,試み,8,1,A
-gradepre2plus-030,SEMESTER,学期,0,7,D
-gradepre2plus-030,STORAGE,データの保管場所,1,0,D
-gradepre2plus-030,MODERATE,適度な,1,4,D
-gradepre2plus-030,MARINE,海の,3,2,D
-gradepre2plus-030,MODULE,まとまった機能単位,3,2,A
-gradepre2plus-030,GUITAR,弦楽器の一種,6,0,A
-gradepre2plus-030,DEFEND,守る,8,1,A
+id,word,clue,clue_en,row,col,dir
+gradepre2plus-001,CLUMSY,不器用な,moving or doing things awkwardly and without grace,0,2,D
+gradepre2plus-001,ELDERLY,高齢の,"old, usually past retirement age",1,1,A
+gradepre2plus-001,EXHIBIT,展示する,to show something to the public in a museum or gallery,1,4,D
+gradepre2plus-001,ATHLETE,運動選手,person who trains to compete in sports,2,0,D
+gradepre2plus-001,DEMAND,需要,the need or desire people have for a product,3,6,D
+gradepre2plus-001,HOSTILE,敵対的な,unfriendly and ready to fight or argue,4,0,A
+gradepre2plus-001,VITAL,不可欠な,absolutely necessary; very important,6,3,A
+gradepre2plus-001,EXAM,試験,formal test of what you have learned,8,0,A
+gradepre2plus-002,EMERGE,現れる,come out from a hidden or closed place,0,1,A
+gradepre2plus-002,EMBRACE,抱きしめる,hold someone closely in your arms,0,3,D
+gradepre2plus-002,COSMETIC,化粧品,product put on the face or body to make it look nicer,1,7,D
+gradepre2plus-002,CONCERT,演奏会,live performance of music before an audience,2,5,D
+gradepre2plus-002,CURIOUS,好奇心の強い,wanting to know or learn more about something,3,1,A
+gradepre2plus-002,REJECT,拒絶する,refuse to accept or agree to something,6,2,A
+gradepre2plus-002,DOMESTIC,国内の,"relating to your own country, not foreign",8,0,A
+gradepre2plus-003,RIVAL,競争相手,person who competes with you for the same goal,0,0,D
+gradepre2plus-003,ENCRYPT,暗号化する,change data into a secret code,0,6,D
+gradepre2plus-003,INNOCENT,無実の,not guilty of a crime,1,0,A
+gradepre2plus-003,ESSAY,小論文,short piece of writing on one subject,4,2,A
+gradepre2plus-003,SKILL,技能,ability gained through training or practice,4,3,D
+gradepre2plus-003,CALM,穏やかな,quiet and peaceful; not nervous or upset,5,1,D
+gradepre2plus-003,HABITAT,生息地,natural home of an animal or plant,6,0,A
+gradepre2plus-003,LYRIC,歌詞,words of a song,8,3,A
+gradepre2plus-004,DROUGHT,干ばつ,long period with little or no rain,0,0,A
+gradepre2plus-004,HARMONY,和音・調和,pleasing combination of musical notes sounding together,0,5,D
+gradepre2plus-004,FORTUNE,財産,a large amount of money or property,1,7,D
+gradepre2plus-004,CHAMBER,議場,room where a lawmaking group meets,2,3,D
+gradepre2plus-004,CARGO,積み荷,"goods moved by ship, plane, or truck",2,3,A
+gradepre2plus-004,UPLOAD,データを送信する,send data from your computer to a network,3,1,D
+gradepre2plus-004,ADOPT,採用する,choose and start using a plan or method,4,3,A
+gradepre2plus-004,LABEL,品名などの表示札,small tag giving information about a product,7,0,A
+gradepre2plus-005,ORBIT,軌道,path followed by something circling a planet or star,0,2,A
+gradepre2plus-005,REVENUE,歳入・総収入,total income of a government or company,0,3,D
+gradepre2plus-005,FLUENT,流暢な,able to speak a language easily and smoothly,1,7,D
+gradepre2plus-005,VOCAL,声の・歌の,relating to the voice; spoken or sung,2,3,A
+gradepre2plus-005,OPPOSE,反対する,be against something and try to stop it,3,1,D
+gradepre2plus-005,BOAST,自慢する,talk proudly about what you have done or own,4,5,D
+gradepre2plus-005,FORECAST,予報,prediction of future weather,6,0,A
+gradepre2plus-005,SEMESTER,学期,half of a school year at a university or college,8,0,A
+gradepre2plus-006,SCHOLAR,学者,person who studies a subject deeply,0,0,A
+gradepre2plus-006,ACHIEVE,達成する,succeed in getting something you wanted,0,5,D
+gradepre2plus-006,POLLUTE,汚染する,"make air, water or land dirty with harmful substances",1,7,D
+gradepre2plus-006,PITCH,音の高さ,how high or low a sound is,2,1,A
+gradepre2plus-006,SUBTLE,微妙な,small and hard to notice,4,0,A
+gradepre2plus-006,BONUS,特別手当,extra money given as a reward,4,2,D
+gradepre2plus-006,ANCIENT,古代の,very old; from a long time ago,6,1,A
+gradepre2plus-006,FOSSIL,化石,remains of a plant or animal preserved in rock,8,0,A
+gradepre2plus-007,DESCRIBE,描写する,tell in words what something is like,0,0,A
+gradepre2plus-007,CONSUME,消費する,use up; eat or drink,0,3,D
+gradepre2plus-007,ECONOMY,経済,"system of money, trade and industry in a country",2,0,A
+gradepre2plus-007,EXPORT,輸出,goods sold to another country,2,0,D
+gradepre2plus-007,REMEDY,治療法,medicine or treatment that cures an illness,3,7,D
+gradepre2plus-007,QUIZ,小テスト,short test with a few questions,4,2,A
+gradepre2plus-007,DEVICE,機器,machine or tool made for a special purpose,6,2,A
+gradepre2plus-007,GRAVITY,重力,force that pulls objects toward the earth,8,1,A
+gradepre2plus-008,DIPLOMA,修了証書,official paper showing you finished a school course,0,1,D
+gradepre2plus-008,CIRCUIT,回路,closed path that electric current flows through,1,0,A
+gradepre2plus-008,CONCRETE,具体的な,"specific and clear, not general or abstract",1,3,D
+gradepre2plus-008,INFANT,乳児,very young child or baby,3,5,D
+gradepre2plus-008,VOLCANO,火山,mountain that sometimes erupts with hot lava,4,0,A
+gradepre2plus-008,WAGE,賃金,money paid to a worker for work,6,0,A
+gradepre2plus-008,LIBERTY,自由,power to do what you want without control,8,0,A
+gradepre2plus-009,ABSORB,吸収する,to soak up liquid or take in something,0,2,A
+gradepre2plus-009,BUDGET,予算,a plan for how much money to spend,0,7,D
+gradepre2plus-009,VIVID,鮮明な,very bright and clear with strong colors or images,2,3,A
+gradepre2plus-009,IMITATE,真似する,to copy what someone else does,2,4,D
+gradepre2plus-009,MARINE,海の,relating to the sea or ocean,3,2,D
+gradepre2plus-009,FATIGUE,疲労,a state of great tiredness,4,1,A
+gradepre2plus-009,GUITAR,弦楽器の一種,a musical instrument with strings you pluck,6,0,A
+gradepre2plus-009,DEFEND,守る,to protect someone or something from harm or attack,8,1,A
+gradepre2plus-010,FRAGILE,壊れやすい,easily broken or damaged,0,5,D
+gradepre2plus-010,BIAS,偏見,an unfair opinion that favors one side,1,1,D
+gradepre2plus-010,BIZARRE,奇妙な,very strange and unusual,1,1,A
+gradepre2plus-010,REGION,地域,a large area of land with shared features,3,3,D
+gradepre2plus-010,SPECIES,生物の種類,a group of animals or plants that can breed together,4,1,A
+gradepre2plus-010,DELIVER,届ける,to take goods or letters to a place,6,0,A
+gradepre2plus-010,GENUINE,本物の,real and not fake,8,1,A
+gradepre2plus-011,EROSION,侵食,the gradual wearing away of land by water or wind,0,1,D
+gradepre2plus-011,ALBUM,作品集,a collection of songs released together on a disc,0,3,A
+gradepre2plus-011,MODERATE,適度な,not too much and not too little,0,7,D
+gradepre2plus-011,MODULE,まとまった機能単位,a separate unit that is part of a larger system,2,0,A
+gradepre2plus-011,EXTINCT,絶滅した,having no living members left,2,5,D
+gradepre2plus-011,DISASTER,災害,a sudden event that causes great damage or loss,4,0,A
+gradepre2plus-011,INSTINCT,本能,a natural way of acting that you are born with,6,0,A
+gradepre2plus-011,MODEST,控えめな,not proud and not showing off about yourself,8,0,A
+gradepre2plus-012,VIRTUAL,仮想の,existing on a computer and not in the real world,0,1,A
+gradepre2plus-012,INHERIT,相続する,to receive money or property from someone who has died,0,2,D
+gradepre2plus-012,TORNADO,竜巻,a violent spinning wind shaped like a funnel,0,4,D
+gradepre2plus-012,CHORUS,合唱,a group of people singing together,2,1,A
+gradepre2plus-012,SINCERE,誠実な,honest and meaning what you say,2,6,D
+gradepre2plus-012,BARGAIN,掘り出し物,something bought for much less than its real value,4,0,A
+gradepre2plus-012,OUTCOME,結果,the final result of an action or event,6,0,A
+gradepre2plus-012,IGNORE,無視する,to pay no attention to someone or something,8,1,A
+gradepre2plus-013,DELICATE,繊細な,easily damaged and very fine or gentle,0,0,A
+gradepre2plus-013,CAUTIOUS,用心深い,careful to avoid danger or risk,0,4,D
+gradepre2plus-013,ASSIGN,割り当てる,to give someone a task or job to do,2,0,D
+gradepre2plus-013,COMPOSE,作曲する,to write a piece of music,2,2,D
+gradepre2plus-013,FEATURE,特徴,an important or interesting part of something,2,7,D
+gradepre2plus-013,SHORTAGE,不足,a situation when there is not enough of something,3,0,A
+gradepre2plus-013,PROMPT,迅速な,done quickly and without delay,5,2,A
+gradepre2plus-014,GENEROUS,気前がよい,happy to give money or help to others,0,0,A
+gradepre2plus-014,SENSOR,感知装置,"a device that detects heat, light, or movement",0,7,D
+gradepre2plus-014,ABANDON,見捨てる,to leave someone or something behind forever,2,1,A
+gradepre2plus-014,ADVANCE,前進する,to move forward,2,3,D
+gradepre2plus-014,DEFICIT,赤字・不足額,the amount by which spending is more than income,2,5,D
+gradepre2plus-014,GLACIER,氷河,a huge slow-moving mass of ice on land,5,1,A
+gradepre2plus-014,INVEST,資金を出して増やす,to put money into something to get more money back later,8,0,A
+gradepre2plus-015,NETWORK,通信でつながる網,a group of computers connected together,0,2,D
+gradepre2plus-015,SEMINAR,演習・ゼミ,a class where students discuss a topic with a teacher,1,1,A
+gradepre2plus-015,INDICATE,示す,to show or point out something,1,4,D
+gradepre2plus-015,ROBOT,自動で動く機械,a machine that can do tasks by itself,1,7,D
+gradepre2plus-015,PROFIT,利益,money left after paying all costs of a business,4,0,A
+gradepre2plus-015,AWKWARD,気まずい,making you feel embarrassed or uncomfortable,6,0,A
+gradepre2plus-015,BATTERY,電池,a device that stores electricity to power things,8,0,A
+gradepre2plus-016,LUXURY,贅沢,something expensive that you enjoy but do not need,0,0,A
+gradepre2plus-016,RAPID,急速な,very fast,0,4,D
+gradepre2plus-016,RHYTHM,拍子の流れ,a regular pattern of beats in music,1,7,D
+gradepre2plus-016,TEMPO,速度・テンポ,the speed at which a piece of music is played,2,1,A
+gradepre2plus-016,SIGNAL,信号,a light or sound that gives a warning,3,0,D
+gradepre2plus-016,INCIDENT,出来事,"an event, especially one that is unpleasant or unusual",4,0,A
+gradepre2plus-016,ALBUM,作品集,a collection of songs released together on a disc,6,3,A
+gradepre2plus-016,LECTURE,講義,a talk given to teach a group of students,8,0,A
+gradepre2plus-017,CHEMICAL,化学物質,a substance made in a lab or factory,0,0,D
+gradepre2plus-017,MELODY,旋律,a series of musical notes that forms a tune,0,7,D
+gradepre2plus-017,INTERVAL,間隔,the time or space between two events or points,1,2,D
+gradepre2plus-017,IGNORE,無視する,to pay no attention to someone or something,1,2,A
+gradepre2plus-017,CHORUS,合唱,a group of people singing together,3,5,D
+gradepre2plus-017,CEREMONY,式典,a formal event held for a special occasion,5,0,A
+gradepre2plus-017,CLUMSY,不器用な,moving or doing things awkwardly and without grace,8,1,A
+gradepre2plus-018,HESITATE,ためらう,to pause before acting because you feel unsure,0,0,A
+gradepre2plus-018,TUTOR,家庭教師,a private teacher who helps one student,0,4,D
+gradepre2plus-018,FORTUNE,財産,a large amount of money or property,2,1,A
+gradepre2plus-018,ACCURATE,正確な,free from errors and exactly right,4,0,A
+gradepre2plus-018,CARGO,積み荷,"goods moved by ship, plane, or truck",4,1,D
+gradepre2plus-018,TEMPO,速度・テンポ,the speed at which a piece of music is played,4,6,D
+gradepre2plus-018,PROGRAM,コンピュータへの命令,a set of coded steps telling a computer what to do,6,0,A
+gradepre2plus-019,LYRIC,歌詞,words of a song,0,1,D
+gradepre2plus-019,SKILL,技能,ability gained through training or practice,0,5,D
+gradepre2plus-019,SPECIES,生物の種類,a group of animals or plants that can breed together,2,3,D
+gradepre2plus-019,REVENUE,歳入・総収入,total income of a government or company,2,7,D
+gradepre2plus-019,IMPULSE,衝動,a sudden strong urge to do something,3,1,A
+gradepre2plus-019,AMBITION,大志・野心,a strong wish to achieve great success,6,0,A
+gradepre2plus-019,PRESERVE,保存する,to keep something safe from decay or damage,8,0,A
+gradepre2plus-020,CHAMBER,議場,room where a lawmaking group meets,0,0,D
+gradepre2plus-020,CAPACITY,収容能力,the largest amount a place can hold,0,0,A
+gradepre2plus-020,CROWDED,混雑した,full of too many people or things,0,4,D
+gradepre2plus-020,ANXIOUS,心配な,feeling worried about something that might happen,2,0,A
+gradepre2plus-020,SURPLUS,黒字・余剰,an extra amount left over after all needs are met,2,6,D
+gradepre2plus-020,BOUNDARY,境界,a line marking the edge of an area,4,0,A
+gradepre2plus-020,OBVIOUS,明白な,easy to see or understand,8,0,A
+gradepre2plus-021,VITAL,不可欠な,absolutely necessary; very important,0,0,A
+gradepre2plus-021,ABSORB,吸収する,to soak up liquid or take in something,0,3,D
+gradepre2plus-021,DELIVER,届ける,to take goods or letters to a place,1,6,D
+gradepre2plus-021,CONSUMER,消費者,a person who buys goods or services,2,0,A
+gradepre2plus-021,COMPOSE,作曲する,to write a piece of music,2,0,D
+gradepre2plus-021,RAPID,急速な,very fast,4,3,A
+gradepre2plus-021,SOFTWARE,コンピュータの動作指示,digital instructions that make a computer work,7,0,A
+gradepre2plus-022,ANCIENT,古代の,very old; from a long time ago,0,1,A
+gradepre2plus-022,CROWDED,混雑した,full of too many people or things,0,3,D
+gradepre2plus-022,STORAGE,データの保管場所,a place where data or files are kept,2,1,A
+gradepre2plus-022,ATTEMPT,試み,an effort made to do something,2,5,D
+gradepre2plus-022,EROSION,侵食,the gradual wearing away of land by water or wind,2,7,D
+gradepre2plus-022,WIRELESS,ケーブルを使わない,using radio signals rather than cables,5,0,A
+gradepre2plus-022,PROFIT,利益,money left after paying all costs of a business,8,0,A
+gradepre2plus-023,IMITATE,真似する,to copy what someone else does,0,0,A
+gradepre2plus-023,TORNADO,竜巻,a violent spinning wind shaped like a funnel,0,5,D
+gradepre2plus-023,MODEST,控えめな,not proud and not showing off about yourself,3,1,D
+gradepre2plus-023,CONTRAST,対照,a clear difference between two things,4,0,A
+gradepre2plus-023,TUTOR,家庭教師,a private teacher who helps one student,4,3,D
+gradepre2plus-023,TEXTBOOK,教科書,a book used to study a school subject,6,0,A
+gradepre2plus-023,TARIFF,輸入品にかける税,a tax charged on goods imported from abroad,8,1,A
+gradepre2plus-024,BOUNDARY,境界,a line marking the edge of an area,0,0,A
+gradepre2plus-024,BOAST,自慢する,talk proudly about what you have done or own,0,0,D
+gradepre2plus-024,DEFICIT,赤字・不足額,the amount by which spending is more than income,0,4,D
+gradepre2plus-024,RIVAL,競争相手,person who competes with you for the same goal,0,6,D
+gradepre2plus-024,BROWSER,ウェブを閲覧する道具,a program used to view web pages,2,2,D
+gradepre2plus-024,CALM,穏やかな,quiet and peaceful; not nervous or upset,4,4,A
+gradepre2plus-024,HESITATE,ためらう,to pause before acting because you feel unsure,6,0,A
+gradepre2plus-024,CURRENCY,通貨,the money used in a particular country,8,0,A
+gradepre2plus-025,SINCERE,誠実な,honest and meaning what you say,0,3,D
+gradepre2plus-025,ACHIEVE,達成する,succeed in getting something you wanted,0,5,D
+gradepre2plus-025,EXTINCT,絶滅した,having no living members left,1,0,A
+gradepre2plus-025,ELDERLY,高齢の,"old, usually past retirement age",1,0,D
+gradepre2plus-025,DESCRIBE,描写する,tell in words what something is like,3,0,A
+gradepre2plus-025,EMERGE,現れる,come out from a hidden or closed place,3,7,D
+gradepre2plus-025,GENUINE,本物の,real and not fake,8,1,A
+gradepre2plus-026,ECONOMY,経済,"system of money, trade and industry in a country",0,1,A
+gradepre2plus-026,CONTRAST,対照,a clear difference between two things,0,2,D
+gradepre2plus-026,MERCHANT,商人,a person who buys and sells goods for profit,0,6,D
+gradepre2plus-026,UPLOAD,データを送信する,send data from your computer to a network,1,0,D
+gradepre2plus-026,FRAGILE,壊れやすい,easily broken or damaged,2,4,D
+gradepre2plus-026,LITERACY,読み書きの能力,the ability to read and write,3,0,A
+gradepre2plus-026,ATHLETE,運動選手,person who trains to compete in sports,7,1,A
+gradepre2plus-027,ORBIT,軌道,path followed by something circling a planet or star,0,0,A
+gradepre2plus-027,IMPULSE,衝動,a sudden strong urge to do something,0,3,D
+gradepre2plus-027,LUXURY,贅沢,something expensive that you enjoy but do not need,1,7,D
+gradepre2plus-027,ADOPT,採用する,choose and start using a plan or method,2,0,A
+gradepre2plus-027,INFANT,乳児,very young child or baby,3,5,D
+gradepre2plus-027,QUIZ,小テスト,short test with a few questions,4,1,D
+gradepre2plus-027,LITERACY,読み書きの能力,the ability to read and write,6,0,A
+gradepre2plus-027,SUBTLE,微妙な,small and hard to notice,8,2,A
+gradepre2plus-028,BROWSER,ウェブを閲覧する道具,a program used to view web pages,0,4,D
+gradepre2plus-028,DELICATE,繊細な,easily damaged and very fine or gentle,0,7,D
+gradepre2plus-028,CONCERT,演奏会,live performance of music before an audience,2,1,D
+gradepre2plus-028,VOCAL,声の・歌の,relating to the voice; spoken or sung,2,3,A
+gradepre2plus-028,INVEST,資金を出して増やす,to put money into something to get more money back later,4,0,A
+gradepre2plus-028,ENCRYPT,暗号化する,change data into a secret code,6,1,A
+gradepre2plus-028,TARIFF,輸入品にかける税,a tax charged on goods imported from abroad,8,1,A
+gradepre2plus-029,BIZARRE,奇妙な,very strange and unusual,0,0,D
+gradepre2plus-029,BIAS,偏見,an unfair opinion that favors one side,0,6,D
+gradepre2plus-029,VIVID,鮮明な,very bright and clear with strong colors or images,1,3,A
+gradepre2plus-029,EXHIBIT,展示する,to show something to the public in a museum or gallery,2,2,D
+gradepre2plus-029,ANXIOUS,心配な,feeling worried about something that might happen,3,0,A
+gradepre2plus-029,WAGE,賃金,money paid to a worker for work,5,4,D
+gradepre2plus-029,EMBRACE,抱きしめる,hold someone closely in your arms,6,0,A
+gradepre2plus-029,ATTEMPT,試み,an effort made to do something,8,1,A
+gradepre2plus-030,SEMESTER,学期,half of a school year at a university or college,0,7,D
+gradepre2plus-030,STORAGE,データの保管場所,a place where data or files are kept,1,0,D
+gradepre2plus-030,MODERATE,適度な,not too much and not too little,1,4,D
+gradepre2plus-030,MARINE,海の,relating to the sea or ocean,3,2,D
+gradepre2plus-030,MODULE,まとまった機能単位,a separate unit that is part of a larger system,3,2,A
+gradepre2plus-030,GUITAR,弦楽器の一種,a musical instrument with strings you pluck,6,0,A
+gradepre2plus-030,DEFEND,守る,to protect someone or something from harm or attack,8,1,A

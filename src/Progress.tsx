@@ -3,6 +3,8 @@ import { btnSmall, panel } from "./ui";
 
 type Props = {
 	level: Level;
+	/** 表示用のモード名 */
+	mode: string;
 	puzzles: Puzzle[];
 	cleared: Set<string>;
 	onBack: () => void;
@@ -10,7 +12,14 @@ type Props = {
 };
 
 /** 級を選んだあとの問題一覧。クリア済みの問題と進み具合を表示する */
-export function Progress({ level, puzzles, cleared, onBack, onPick }: Props) {
+export function Progress({
+	level,
+	mode,
+	puzzles,
+	cleared,
+	onBack,
+	onPick,
+}: Props) {
 	const count = puzzles.filter((p) => cleared.has(p.id)).length;
 	const rate = Math.round((count / puzzles.length) * 100);
 	// 最初の未クリア問題を「次」として目立たせる
@@ -22,7 +31,10 @@ export function Progress({ level, puzzles, cleared, onBack, onPick }: Props) {
 				<button type="button" className={btnSmall} onClick={onBack}>
 					もどる
 				</button>
-				<h2 className="text-lg font-black">英検{level.name}</h2>
+				<h2 className="text-center text-lg font-black leading-tight">
+					英検{level.name}
+					<span className="block text-xs text-muted">{mode}</span>
+				</h2>
 				<span className="w-[4.5rem]" />
 			</div>
 

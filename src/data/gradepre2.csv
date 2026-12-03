@@ -1,232 +1,232 @@
-id,word,clue,row,col,dir
-gradepre2-001,DOMESTIC,国内の、家庭の,0,0,A
-gradepre2-001,CONVEY,伝える、運ぶ,0,7,D
-gradepre2-001,RECIPE,作り方,2,0,A
-gradepre2-001,RECEIPT,領収書,2,0,D
-gradepre2-001,CRITIC,批評家,2,2,D
-gradepre2-001,ROUTE,道順,4,5,D
-gradepre2-001,THEORY,理論,5,2,A
-gradepre2-001,CUSTOM,慣習,7,2,A
-gradepre2-002,GLACIER,氷河,0,0,A
-gradepre2-002,ENDURE,耐える、我慢する,0,5,D
-gradepre2-002,PROMOTE,昇進させる,2,0,D
-gradepre2-002,GRASP,握る、理解する,2,2,D
-gradepre2-002,CLIENT,顧客,2,7,D
-gradepre2-002,RITUAL,儀式,3,2,A
-gradepre2-002,MUSCLE,筋肉,5,0,A
-gradepre2-002,ECONOMY,経済,8,0,A
-gradepre2-003,SPECIES,種,0,0,A
-gradepre2-003,POEM,詩,0,1,D
-gradepre2-003,CULTURE,文化,0,3,D
-gradepre2-003,REVOLT,反乱,2,6,D
-gradepre2-003,MATURE,成熟した、大人の,3,1,A
-gradepre2-003,WASTE,廃棄物,4,0,D
-gradepre2-003,SCHEDULE,予定,6,0,A
-gradepre2-003,EXPAND,拡大する、広げる,8,0,A
-gradepre2-004,GENUINE,本物の、誠実な,0,3,D
-gradepre2-004,CARGO,積み荷、貨物,0,5,D
-gradepre2-004,LIBERAL,寛大な、自由な,1,0,A
-gradepre2-004,LABOR,労働、骨折り,1,0,D
-gradepre2-004,STATION,駅,2,7,D
-gradepre2-004,BUDGET,予算,3,2,A
-gradepre2-004,FRESH,新鮮な,6,1,A
-gradepre2-004,MUSICIAN,音楽家,8,0,A
-gradepre2-005,CONFIRM,確認する,0,1,D
-gradepre2-005,PILOT,操縦士,0,3,D
-gradepre2-005,APPROVE,承認する,0,7,D
-gradepre2-005,POLITE,礼儀正しい,1,0,A
-gradepre2-005,EXERCISE,運動,1,5,D
-gradepre2-005,BITTER,苦い,4,0,A
-gradepre2-005,PRICE,価格,6,3,A
-gradepre2-005,DEVOTE,捧げる、充てる,8,0,A
-gradepre2-006,RULER,支配者,0,2,A
-gradepre2-006,ETHICAL,倫理的な,0,5,D
-gradepre2-006,DEFEAT,打ち負かす,2,7,D
-gradepre2-006,HOSTILE,敵対的な、敵意のある,3,1,A
-gradepre2-006,SIGNAL,信号,3,3,D
-gradepre2-006,MIGRATE,移住する、移動する,5,1,A
-gradepre2-006,HEALTH,健康,8,0,A
-gradepre2-007,EMPLOY,雇う,0,2,D
-gradepre2-007,EMPIRE,帝国,0,2,A
-gradepre2-007,POLLUTE,汚染する,0,4,D
-gradepre2-007,SUPPLY,供給,2,0,A
-gradepre2-007,PRODUCT,製品,4,0,A
-gradepre2-007,PROUD,誇らしい,4,0,D
-gradepre2-007,TRADE,貿易,4,6,D
-gradepre2-007,CAREER,職業,8,2,A
-gradepre2-008,OBSTACLE,障害、妨げ,0,0,A
-gradepre2-008,CAPTURE,捕らえる、捕獲する,0,5,D
-gradepre2-008,EXHIBIT,展示する、展示品,0,7,D
-gradepre2-008,VEHICLE,乗り物,2,0,D
-gradepre2-008,DISTANT,遠くの、遠い,2,3,D
-gradepre2-008,DIET,食事療法,3,2,A
-gradepre2-008,CREATE,創造する,6,0,A
-gradepre2-008,TAX,税金,8,3,A
-gradepre2-009,HOBBY,趣味,0,0,D
-gradepre2-009,MEAL,食事,0,2,D
-gradepre2-009,EJECT,追い出す、排出する,1,2,A
-gradepre2-009,TREATY,条約,1,6,D
-gradepre2-009,BALANCE,釣り合い,3,0,A
-gradepre2-009,ASSIST,手伝う、援助する,3,3,D
-gradepre2-009,DESERT,砂漠,5,1,A
-gradepre2-009,COSTUME,衣装,8,0,A
-gradepre2-010,MANDATE,権限、命令,0,1,A
-gradepre2-010,THUNDER,雷鳴,0,6,D
-gradepre2-010,FATIGUE,疲労,2,1,A
-gradepre2-010,AVOID,避ける,2,2,D
-gradepre2-010,INSIGHT,洞察、見識,2,4,D
-gradepre2-010,TICKET,切符,3,0,D
-gradepre2-010,CUISINE,料理,5,0,A
-gradepre2-010,NATURE,自然,8,2,A
-gradepre2-011,BUTTER,牛乳から作る黄色い油脂,0,0,A
-gradepre2-011,THEATER,劇場,0,2,D
-gradepre2-011,NEGLECT,怠る、無視する,1,7,D
-gradepre2-011,RECOVER,回復する,2,0,D
-gradepre2-011,ENGINE,車を動かす発動機,2,2,A
-gradepre2-011,ONION,たまねぎ,4,4,D
-gradepre2-011,OCEAN,海洋,5,0,A
-gradepre2-011,REFUND,返金,8,0,A
-gradepre2-012,RIDER,乗客,0,0,D
-gradepre2-012,INCOME,収入,1,0,A
-gradepre2-012,OFFICE,事務所,1,3,D
-gradepre2-012,OVERCOME,克服する、打ち勝つ,1,7,D
-gradepre2-012,DINNER,夕食,4,2,A
-gradepre2-012,SOUR,酸っぱい,5,1,D
-gradepre2-012,FOREST,森,6,0,A
-gradepre2-012,REQUIRE,必要とする,8,1,A
-gradepre2-013,GENEROUS,寛大な,0,0,A
-gradepre2-013,NERVOUS,緊張した,0,2,D
-gradepre2-013,PROFIT,利益,2,1,A
-gradepre2-013,IMITATE,まねる、模倣する,2,5,D
-gradepre2-013,SOLDIER,兵士,4,1,A
-gradepre2-013,SUGAR,砂糖,6,2,A
-gradepre2-013,HARVEST,収穫,8,1,A
-gradepre2-014,FLAVOR,風味,0,0,A
-gradepre2-014,ADVANCE,前進、進歩,0,2,D
-gradepre2-014,OBSERVE,観察する,0,4,D
-gradepre2-014,HISTORY,歴史,0,7,D
-gradepre2-014,INVEST,投資する,2,0,A
-gradepre2-014,ISOLATE,孤立させる、切り離す,2,0,D
-gradepre2-014,ENERGY,力、活力,6,2,A
-gradepre2-014,ELDERLY,年配の、高齢の,8,0,A
-gradepre2-015,DISEASE,病気,0,1,A
-gradepre2-015,INHERIT,相続する、受け継ぐ,0,2,D
-gradepre2-015,ATTEMPT,試みる、挑戦する,2,4,D
-gradepre2-015,CONCEPT,概念、考え,2,6,D
-gradepre2-015,MENTION,言及する、述べる,3,1,A
-gradepre2-015,EVIDENCE,証拠,5,0,A
-gradepre2-015,HABITAT,生息地,8,0,A
-gradepre2-016,BRIDGE,橋,0,2,A
-gradepre2-016,RESIGN,辞職する,0,3,D
-gradepre2-016,DROUGHT,干ばつ,0,5,D
-gradepre2-016,ATTACH,取り付ける、添付する,2,1,D
-gradepre2-016,STORM,嵐,2,3,A
-gradepre2-016,MINIMAL,最小限の,2,7,D
-gradepre2-016,LAUNCH,打ち上げる、開始する,5,0,A
-gradepre2-016,NOVEL,小説,8,3,A
-gradepre2-017,GATHER,集める、集まる,0,0,A
-gradepre2-017,RECYCLE,再利用する,0,5,D
-gradepre2-017,ENHANCE,高める、向上させる,2,0,A
-gradepre2-017,ARGUE,議論する、主張する,2,3,D
-gradepre2-017,CHEESE,牛乳を固めた発酵食品,3,7,D
-gradepre2-017,LOGIC,論理,4,1,A
-gradepre2-017,DELETE,削除する,6,2,A
-gradepre2-018,FACULTY,能力、教員団,0,1,A
-gradepre2-018,ANCIENT,古代の,0,2,D
-gradepre2-018,ACHIEVE,達成する,2,1,A
-gradepre2-018,IMAGINE,想像する,2,4,D
-gradepre2-018,DEMAND,需要,4,1,A
-gradepre2-018,NUTRIENT,栄養素,6,0,A
-gradepre2-018,FLUENT,言葉がなめらかな,8,1,A
-gradepre2-019,CURIOUS,好奇心のある,0,0,A
-gradepre2-019,STATUE,彫像,0,6,D
-gradepre2-019,GLOBAL,地球規模の、世界的な,2,2,D
-gradepre2-019,CLIMATE,気候,3,1,A
-gradepre2-019,MARKET,市場,3,4,D
-gradepre2-019,BORDER,国境、境界,5,2,A
-gradepre2-019,SLEEP,眠る,7,1,A
-gradepre2-020,AUDIENCE,観客,0,0,D
-gradepre2-020,AUTHOR,作家,0,0,A
-gradepre2-020,STAGE,舞台,2,2,A
-gradepre2-020,ARRANGE,手配する、整える,2,4,D
-gradepre2-020,ANNUAL,毎年の、年一回の,3,7,D
-gradepre2-020,BURDEN,負担、重荷,4,2,A
-gradepre2-020,COLONY,植民地,6,0,A
-gradepre2-020,MINERAL,鉱物、無機物,8,1,A
-gradepre2-021,SALARY,給料,0,2,A
-gradepre2-021,REGION,地域,0,6,D
-gradepre2-021,EMBRACE,抱きしめる、受け入れる,1,1,D
-gradepre2-021,WEATHER,天気,2,4,D
-gradepre2-021,BENEFIT,恩恵,3,1,A
-gradepre2-021,PAINTING,絵画,5,0,A
-gradepre2-021,DESCEND,下りる、下降する,7,0,A
-gradepre2-022,CANYON,峡谷,0,2,A
-gradepre2-022,ANXIOUS,心配な,0,3,D
-gradepre2-022,FLEXIBLE,柔軟な,1,0,D
-gradepre2-022,PATIENT,患者,2,5,D
-gradepre2-022,ESTIMATE,見積もる,3,0,A
-gradepre2-022,ILLUSION,錯覚、幻想,5,0,A
-gradepre2-022,BATTLE,戦闘,8,2,A
-gradepre2-023,EXPLORE,探検する、調べる,0,1,A
-gradepre2-023,EMERGE,現れる、浮かび上がる,0,7,D
-gradepre2-023,FEATURE,特徴、特色,2,2,D
-gradepre2-023,FIERCE,激しい、獰猛な,3,5,D
-gradepre2-023,TRAINING,訓練,4,0,A
-gradepre2-023,LUXURY,贅沢,6,1,A
-gradepre2-023,SHELTER,避難所,8,0,A
-gradepre2-024,FABRIC,布地、織物,0,0,D
-gradepre2-024,COUPLE,二人組、一対,0,2,A
-gradepre2-024,PLANET,惑星,0,5,D
-gradepre2-024,HAZARD,危険,2,2,A
-gradepre2-024,HYGIENE,衛生,2,2,D
-gradepre2-024,DELIVER,配達する,2,7,D
-gradepre2-024,CLIENT,顧客,5,0,A
-gradepre2-024,HONEST,正直な,7,0,A
-gradepre2-025,OFFICE,事務所,0,1,A
-gradepre2-025,FASHION,流行,0,3,D
-gradepre2-025,INJURY,けが,1,7,D
-gradepre2-025,LOSS,損失,2,0,A
-gradepre2-025,LIBERAL,寛大な、自由な,2,0,D
-gradepre2-025,PARTNER,仕事仲間,2,5,D
-gradepre2-025,FOSTER,育てる、促進する,5,2,A
-gradepre2-025,FABRIC,布地、織物,8,2,A
-gradepre2-026,TRAFFIC,交通,0,0,D
-gradepre2-026,AFFORD,余裕がある、買える,0,2,A
-gradepre2-026,RULER,支配者,0,6,D
-gradepre2-026,MONARCH,君主,2,2,D
-gradepre2-026,MUSCLE,筋肉,2,2,A
-gradepre2-026,NATURE,自然,4,2,A
-gradepre2-026,CEREMONY,式典,6,0,A
-gradepre2-026,HARBOR,港,8,2,A
-gradepre2-027,GRASP,握る、理解する,0,0,A
-gradepre2-027,STATION,駅,0,3,D
-gradepre2-027,VICTORY,勝利,0,7,D
-gradepre2-027,ECONOMY,経済,2,0,D
-gradepre2-027,CAPTURE,捕らえる、捕獲する,2,5,D
-gradepre2-027,CONTRAST,対比、対照,3,0,A
-gradepre2-027,INJURY,けが,6,2,A
-gradepre2-027,RIDER,乗客,8,2,A
-gradepre2-028,PROUD,誇らしい,0,0,D
-gradepre2-028,VOLCANO,火山,0,2,D
-gradepre2-028,OCEAN,海洋,1,2,A
-gradepre2-028,CAREER,職業,3,4,D
-gradepre2-028,DIET,食事療法,3,6,D
-gradepre2-028,DRAMATIC,劇的な,4,0,A
-gradepre2-028,HONEST,正直な,6,1,A
-gradepre2-028,GENEROUS,寛大な,8,0,A
-gradepre2-029,APPROVE,承認する,0,0,A
-gradepre2-029,PRICE,価格,0,1,D
-gradepre2-029,VITAMIN,体に必要な微量栄養素,2,0,A
-gradepre2-029,IMAGINE,想像する,2,5,D
-gradepre2-029,DESERT,砂漠,3,7,D
-gradepre2-029,HERITAGE,遺産、伝統,4,0,A
-gradepre2-029,MEDICINE,薬,6,0,A
-gradepre2-029,REQUEST,要請する,8,1,A
-gradepre2-030,REFUND,返金,0,2,A
-gradepre2-030,DISCOUNT,割引,0,7,D
-gradepre2-030,VOLCANO,火山,1,0,D
-gradepre2-030,LOSS,損失,2,4,A
-gradepre2-030,STRESS,心身の緊張,3,3,D
-gradepre2-030,CUSTOM,慣習,4,0,A
-gradepre2-030,REGION,地域,6,2,A
-gradepre2-030,WISDOM,知恵,8,1,A
+id,word,clue,clue_en,row,col,dir
+gradepre2-001,DOMESTIC,国内の、家庭の,relating to one's own country or home,0,0,A
+gradepre2-001,CONVEY,伝える、運ぶ,to make an idea or feeling known to someone,0,7,D
+gradepre2-001,RECIPE,作り方,a list of ingredients and steps for cooking a dish,2,0,A
+gradepre2-001,RECEIPT,領収書,a paper showing that you have paid for something,2,0,D
+gradepre2-001,CRITIC,批評家,"a person who writes judgments about books, films, or art",2,2,D
+gradepre2-001,ROUTE,道順,a way from one place to another,4,5,D
+gradepre2-001,THEORY,理論,"an idea that explains why something happens, not yet proven",5,2,A
+gradepre2-001,CUSTOM,慣習,a traditional way of behaving in a society,7,2,A
+gradepre2-002,GLACIER,氷河,a very large mass of slowly moving ice,0,0,A
+gradepre2-002,ENDURE,耐える、我慢する,to suffer something painful without giving up,0,5,D
+gradepre2-002,PROMOTE,昇進させる,to raise someone to a higher job or rank,2,0,D
+gradepre2-002,GRASP,握る、理解する,to hold something tightly with your hand,2,2,D
+gradepre2-002,CLIENT,顧客,a person who pays a lawyer or company for services,2,7,D
+gradepre2-002,RITUAL,儀式,a set of actions done the same way for a religious or social event,3,2,A
+gradepre2-002,MUSCLE,筋肉,a body part that contracts to make you move,5,0,A
+gradepre2-002,ECONOMY,経済,"the system of money, goods, and jobs in a country",8,0,A
+gradepre2-003,SPECIES,種,a group of living things that can breed together,0,0,A
+gradepre2-003,POEM,詩,"a piece of writing in lines, often with rhyme",0,1,D
+gradepre2-003,CULTURE,文化,"the customs, arts, and beliefs shared by a group of people",0,3,D
+gradepre2-003,REVOLT,反乱,an act of fighting against a government or ruler,2,6,D
+gradepre2-003,MATURE,成熟した、大人の,fully grown or developed,3,1,A
+gradepre2-003,WASTE,廃棄物,things that are thrown away because they are not needed,4,0,D
+gradepre2-003,SCHEDULE,予定,a plan listing the times of planned events,6,0,A
+gradepre2-003,EXPAND,拡大する、広げる,to become bigger or to make something bigger,8,0,A
+gradepre2-004,GENUINE,本物の、誠実な,real and not fake,0,3,D
+gradepre2-004,CARGO,積み荷、貨物,"goods moved by ship, plane, or truck",0,5,D
+gradepre2-004,LIBERAL,寛大な、自由な,open to new ideas and tolerant of different views,1,0,A
+gradepre2-004,LABOR,労働、骨折り,"hard work, especially physical work",1,0,D
+gradepre2-004,STATION,駅,a place where trains or buses stop,2,7,D
+gradepre2-004,BUDGET,予算,a plan for how much money to spend,3,2,A
+gradepre2-004,FRESH,新鮮な,"recently made, grown, or picked, not stale",6,1,A
+gradepre2-004,MUSICIAN,音楽家,a person who plays an instrument or writes songs,8,0,A
+gradepre2-005,CONFIRM,確認する,to make sure that something is definitely true,0,1,D
+gradepre2-005,PILOT,操縦士,a person who flies an aircraft,0,3,D
+gradepre2-005,APPROVE,承認する,to say that something is good or acceptable,0,7,D
+gradepre2-005,POLITE,礼儀正しい,showing good manners and respect toward others,1,0,A
+gradepre2-005,EXERCISE,運動,physical activity done to stay fit and healthy,1,5,D
+gradepre2-005,BITTER,苦い,"having a sharp, unpleasant taste, like coffee without sugar",4,0,A
+gradepre2-005,PRICE,価格,the amount of money needed to buy something,6,3,A
+gradepre2-005,DEVOTE,捧げる、充てる,to give your time or effort to something,8,0,A
+gradepre2-006,RULER,支配者,"a person who governs a country, such as a king or queen",0,2,A
+gradepre2-006,ETHICAL,倫理的な,relating to what is morally right or wrong,0,5,D
+gradepre2-006,DEFEAT,打ち負かす,to win against an enemy or opponent,2,7,D
+gradepre2-006,HOSTILE,敵対的な、敵意のある,unfriendly and ready to fight or argue,3,1,A
+gradepre2-006,SIGNAL,信号,a light that tells drivers to stop or go,3,3,D
+gradepre2-006,MIGRATE,移住する、移動する,"to move from one region to another, often with the seasons",5,1,A
+gradepre2-006,HEALTH,健康,the condition of your body and mind,8,0,A
+gradepre2-007,EMPLOY,雇う,to give someone a job,0,2,D
+gradepre2-007,EMPIRE,帝国,a large group of countries ruled by one leader,0,2,A
+gradepre2-007,POLLUTE,汚染する,"to make air, water, or land dirty with harmful substances",0,4,D
+gradepre2-007,SUPPLY,供給,to give or provide something that is needed,2,0,A
+gradepre2-007,PRODUCT,製品,something made to be sold,4,0,A
+gradepre2-007,PROUD,誇らしい,feeling pleased about something you did or own,4,0,D
+gradepre2-007,TRADE,貿易,the buying and selling of goods between countries,4,6,D
+gradepre2-007,CAREER,職業,the job or work that you do for much of your life,8,2,A
+gradepre2-008,OBSTACLE,障害、妨げ,something that blocks your way or makes progress hard,0,0,A
+gradepre2-008,CAPTURE,捕らえる、捕獲する,to take control of a person or place by force,0,5,D
+gradepre2-008,EXHIBIT,展示する、展示品,to show something to the public in a museum or gallery,0,7,D
+gradepre2-008,VEHICLE,乗り物,"a machine, such as a car or bus, used for carrying people",2,0,D
+gradepre2-008,DISTANT,遠くの、遠い,far away in space or time,2,3,D
+gradepre2-008,DIET,食事療法,the food and drink a person usually eats,3,2,A
+gradepre2-008,CREATE,創造する,to make something new,6,0,A
+gradepre2-008,TAX,税金,money a government takes from people and businesses,8,3,A
+gradepre2-009,HOBBY,趣味,an activity you do for fun in your free time,0,0,D
+gradepre2-009,MEAL,食事,"food eaten at one time, such as breakfast or lunch",0,2,D
+gradepre2-009,EJECT,追い出す、排出する,to force someone or something out of a place,1,2,A
+gradepre2-009,TREATY,条約,a formal written agreement between countries,1,6,D
+gradepre2-009,BALANCE,釣り合い,a state where two things are equal in weight or force,3,0,A
+gradepre2-009,ASSIST,手伝う、援助する,to help someone do something,3,3,D
+gradepre2-009,DESERT,砂漠,"a large, dry area of sand with very little rain",5,1,A
+gradepre2-009,COSTUME,衣装,special clothes worn for a play or a party,8,0,A
+gradepre2-010,MANDATE,権限、命令,official power or order to do something,0,1,A
+gradepre2-010,THUNDER,雷鳴,the loud sound that comes after lightning,0,6,D
+gradepre2-010,FATIGUE,疲労,a feeling of being very tired,2,1,A
+gradepre2-010,AVOID,避ける,to keep away from something,2,2,D
+gradepre2-010,INSIGHT,洞察、見識,a clear and deep understanding of something,2,4,D
+gradepre2-010,TICKET,切符,a small paper or card that lets you enter a place or ride a train,3,0,D
+gradepre2-010,CUISINE,料理,a style of cooking from a country or region,5,0,A
+gradepre2-010,NATURE,自然,"plants, animals, and land not made by people",8,2,A
+gradepre2-011,BUTTER,牛乳から作る黄色い油脂,"a yellow food made from milk, spread on bread",0,0,A
+gradepre2-011,THEATER,劇場,a building where plays and shows are performed,0,2,D
+gradepre2-011,NEGLECT,怠る、無視する,to fail to take care of someone or something,1,7,D
+gradepre2-011,RECOVER,回復する,to get well again after being sick or hurt,2,0,D
+gradepre2-011,ENGINE,車を動かす発動機,the part of a car or machine that makes it move,2,2,A
+gradepre2-011,ONION,たまねぎ,a round vegetable with many layers that can make you cry,4,4,D
+gradepre2-011,OCEAN,海洋,a very large body of salt water covering much of the earth,5,0,A
+gradepre2-011,REFUND,返金,money given back to you after you return something,8,0,A
+gradepre2-012,RIDER,乗客,"a person who travels in a car, bus, or taxi",0,0,D
+gradepre2-012,INCOME,収入,money a person earns from work or investments,1,0,A
+gradepre2-012,OFFICE,事務所,a room or building where people work at desks,1,3,D
+gradepre2-012,OVERCOME,克服する、打ち勝つ,to succeed in beating a problem or difficulty,1,7,D
+gradepre2-012,DINNER,夕食,"the main meal of the day, eaten in the evening",4,2,A
+gradepre2-012,SOUR,酸っぱい,having a sharp taste like a lemon,5,1,D
+gradepre2-012,FOREST,森,a large area covered with many trees,6,0,A
+gradepre2-012,REQUIRE,必要とする,to need something for a purpose,8,1,A
+gradepre2-013,GENEROUS,寛大な,willing to give things freely to others,0,0,A
+gradepre2-013,NERVOUS,緊張した,feeling worried or afraid before doing something,0,2,D
+gradepre2-013,PROFIT,利益,money gained after paying all costs,2,1,A
+gradepre2-013,IMITATE,まねる、模倣する,to copy what someone does,2,5,D
+gradepre2-013,SOLDIER,兵士,a person who serves in an army,4,1,A
+gradepre2-013,SUGAR,砂糖,a sweet white substance used in cooking and drinks,6,2,A
+gradepre2-013,HARVEST,収穫,gathering crops from fields when they are ripe,8,1,A
+gradepre2-014,FLAVOR,風味,the taste of food or drink,0,0,A
+gradepre2-014,ADVANCE,前進、進歩,a move forward or step toward improvement,0,2,D
+gradepre2-014,OBSERVE,観察する,to watch carefully to learn something,0,4,D
+gradepre2-014,HISTORY,歴史,"the events of the past, and the study of them",0,7,D
+gradepre2-014,INVEST,投資する,to put money into something to earn more money later,2,0,A
+gradepre2-014,ISOLATE,孤立させる、切り離す,to keep someone or something apart from others,2,0,D
+gradepre2-014,ENERGY,力、活力,the strength to be active or to work,6,2,A
+gradepre2-014,ELDERLY,年配の、高齢の,"old, usually used for people over sixty",8,0,A
+gradepre2-015,DISEASE,病気,an illness that affects the body,0,1,A
+gradepre2-015,INHERIT,相続する、受け継ぐ,to receive money or property from someone who has died,0,2,D
+gradepre2-015,ATTEMPT,試みる、挑戦する,to try to do something,2,4,D
+gradepre2-015,CONCEPT,概念、考え,an idea or general understanding of something,2,6,D
+gradepre2-015,MENTION,言及する、述べる,to briefly say or write about something,3,1,A
+gradepre2-015,EVIDENCE,証拠,facts or objects that prove something is true,5,0,A
+gradepre2-015,HABITAT,生息地,the natural place where an animal or plant lives,8,0,A
+gradepre2-016,BRIDGE,橋,a structure built over a river or road to cross,0,2,A
+gradepre2-016,RESIGN,辞職する,to leave your job by choice,0,3,D
+gradepre2-016,DROUGHT,干ばつ,a long period with very little rain,0,5,D
+gradepre2-016,ATTACH,取り付ける、添付する,fasten one thing to another,2,1,D
+gradepre2-016,STORM,嵐,"strong wind with heavy rain, snow, or thunder",2,3,A
+gradepre2-016,MINIMAL,最小限の,"very small in amount, the least possible",2,7,D
+gradepre2-016,LAUNCH,打ち上げる、開始する,send a rocket into space or start a new product,5,0,A
+gradepre2-016,NOVEL,小説,a long book telling a made-up story,8,3,A
+gradepre2-017,GATHER,集める、集まる,come together or collect things into one place,0,0,A
+gradepre2-017,RECYCLE,再利用する,turn used things into new products,0,5,D
+gradepre2-017,ENHANCE,高める、向上させる,make something better or stronger,2,0,A
+gradepre2-017,ARGUE,議論する、主張する,"give reasons for an opinion, often disagreeing with others",2,3,D
+gradepre2-017,CHEESE,牛乳を固めた発酵食品,"food made from milk, often yellow or white and solid",3,7,D
+gradepre2-017,LOGIC,論理,clear reasoning based on sound principles,4,1,A
+gradepre2-017,DELETE,削除する,remove written text or files from a computer,6,2,A
+gradepre2-018,FACULTY,能力、教員団,teachers of a university or a natural ability,0,1,A
+gradepre2-018,ANCIENT,古代の,"very old, from a long time ago in history",0,2,D
+gradepre2-018,ACHIEVE,達成する,succeed in reaching a goal through effort,2,1,A
+gradepre2-018,IMAGINE,想像する,form a picture in your mind of something,2,4,D
+gradepre2-018,DEMAND,需要,the amount of goods people want to buy,4,1,A
+gradepre2-018,NUTRIENT,栄養素,a substance in food that helps living things grow,6,0,A
+gradepre2-018,FLUENT,言葉がなめらかな,able to speak a language easily and well,8,1,A
+gradepre2-019,CURIOUS,好奇心のある,wanting to know or learn about things,0,0,A
+gradepre2-019,STATUE,彫像,a figure of a person carved or cast in stone or metal,0,6,D
+gradepre2-019,GLOBAL,地球規模の、世界的な,of or affecting the whole world,2,2,D
+gradepre2-019,CLIMATE,気候,the usual weather of a place over many years,3,1,A
+gradepre2-019,MARKET,市場,a place or system where goods are bought and sold,3,4,D
+gradepre2-019,BORDER,国境、境界,the line that divides two countries or areas,5,2,A
+gradepre2-019,SLEEP,眠る,"rest with your eyes closed, usually at night",7,1,A
+gradepre2-020,AUDIENCE,観客,people watching or listening to a show or speech,0,0,D
+gradepre2-020,AUTHOR,作家,a person who writes books or stories,0,0,A
+gradepre2-020,STAGE,舞台,raised platform where actors perform,2,2,A
+gradepre2-020,ARRANGE,手配する、整える,make plans or put things in order for an event,2,4,D
+gradepre2-020,ANNUAL,毎年の、年一回の,happening once every year,3,7,D
+gradepre2-020,BURDEN,負担、重荷,something heavy to carry or hard to deal with,4,2,A
+gradepre2-020,COLONY,植民地,land ruled by a faraway country,6,0,A
+gradepre2-020,MINERAL,鉱物、無機物,natural solid substance found in rocks and earth,8,1,A
+gradepre2-021,SALARY,給料,fixed money paid to a worker every month or year,0,2,A
+gradepre2-021,REGION,地域,a large area of land with particular features,0,6,D
+gradepre2-021,EMBRACE,抱きしめる、受け入れる,hold someone closely in your arms or accept an idea,1,1,D
+gradepre2-021,WEATHER,天気,"what the air is like outside, such as sunny or rainy",2,4,D
+gradepre2-021,BENEFIT,恩恵,a good result or advantage,3,1,A
+gradepre2-021,PAINTING,絵画,a picture made with colors on canvas,5,0,A
+gradepre2-021,DESCEND,下りる、下降する,move down or go from higher to lower,7,0,A
+gradepre2-022,CANYON,峡谷,"deep valley with steep sides, often with a river",0,2,A
+gradepre2-022,ANXIOUS,心配な,worried and nervous about something,0,3,D
+gradepre2-022,FLEXIBLE,柔軟な,able to change easily or bend without breaking,1,0,D
+gradepre2-022,PATIENT,患者,someone receiving medical treatment from a doctor,2,5,D
+gradepre2-022,ESTIMATE,見積もる,"guess the size, cost, or amount roughly",3,0,A
+gradepre2-022,ILLUSION,錯覚、幻想,false picture or idea that seems real,5,0,A
+gradepre2-022,BATTLE,戦闘,fight between two armies or groups,8,2,A
+gradepre2-023,EXPLORE,探検する、調べる,travel around a new place to learn about it,0,1,A
+gradepre2-023,EMERGE,現れる、浮かび上がる,come out from somewhere or become known,0,7,D
+gradepre2-023,FEATURE,特徴、特色,an important or noticeable part of something,2,2,D
+gradepre2-023,FIERCE,激しい、獰猛な,"very strong, wild, or angry",3,5,D
+gradepre2-023,TRAINING,訓練,learning skills through practice for a job or sport,4,0,A
+gradepre2-023,LUXURY,贅沢,something expensive that is pleasant but not needed,6,1,A
+gradepre2-023,SHELTER,避難所,"a place that protects from rain, wind, or danger",8,0,A
+gradepre2-024,FABRIC,布地、織物,cloth used to make clothes or curtains,0,0,D
+gradepre2-024,COUPLE,二人組、一対,"two people who are married or in love, or a pair",0,2,A
+gradepre2-024,PLANET,惑星,"a large round object moving around a star, like Earth",0,5,D
+gradepre2-024,HAZARD,危険,something that may cause harm or danger,2,2,A
+gradepre2-024,HYGIENE,衛生,practices that keep the body and surroundings clean,2,2,D
+gradepre2-024,DELIVER,配達する,to take something to a place for someone,2,7,D
+gradepre2-024,CLIENT,顧客,a person who pays a lawyer or company for services,5,0,A
+gradepre2-024,HONEST,正直な,telling the truth; not lying or cheating,7,0,A
+gradepre2-025,OFFICE,事務所,a room or building where people work at desks,0,1,A
+gradepre2-025,FASHION,流行,the styles of clothes popular at a given time,0,3,D
+gradepre2-025,INJURY,けが,harm done to the body by an accident,1,7,D
+gradepre2-025,LOSS,損失,the state of no longer having something valuable,2,0,A
+gradepre2-025,LIBERAL,寛大な、自由な,open to new ideas and tolerant of different views,2,0,D
+gradepre2-025,PARTNER,仕事仲間,a person who works together with another in business,2,5,D
+gradepre2-025,FOSTER,育てる、促進する,to care for a child or help something grow,5,2,A
+gradepre2-025,FABRIC,布地、織物,cloth used to make clothes or curtains,8,2,A
+gradepre2-026,TRAFFIC,交通,"cars, buses, and other vehicles moving on roads",0,0,D
+gradepre2-026,AFFORD,余裕がある、買える,to have enough money to pay for something,0,2,A
+gradepre2-026,RULER,支配者,"a person who governs a country, such as a king or queen",0,6,D
+gradepre2-026,MONARCH,君主,a king or queen who rules a country for life,2,2,D
+gradepre2-026,MUSCLE,筋肉,a body part that contracts to make you move,2,2,A
+gradepre2-026,NATURE,自然,"plants, animals, and land not made by people",4,2,A
+gradepre2-026,CEREMONY,式典,a formal event held for a special occasion,6,0,A
+gradepre2-026,HARBOR,港,a sheltered area of water where ships can stop,8,2,A
+gradepre2-027,GRASP,握る、理解する,to hold something tightly with your hand,0,0,A
+gradepre2-027,STATION,駅,a place where trains or buses stop,0,3,D
+gradepre2-027,VICTORY,勝利,success in defeating an opponent in a contest,0,7,D
+gradepre2-027,ECONOMY,経済,"the system of money, goods, and jobs in a country",2,0,D
+gradepre2-027,CAPTURE,捕らえる、捕獲する,to take control of a person or place by force,2,5,D
+gradepre2-027,CONTRAST,対比、対照,a clear difference between two things seen side by side,3,0,A
+gradepre2-027,INJURY,けが,harm done to the body by an accident,6,2,A
+gradepre2-027,RIDER,乗客,"a person who travels in a car, bus, or taxi",8,2,A
+gradepre2-028,PROUD,誇らしい,feeling pleased about something you did or own,0,0,D
+gradepre2-028,VOLCANO,火山,a mountain that sometimes erupts with hot lava,0,2,D
+gradepre2-028,OCEAN,海洋,a very large body of salt water covering much of the earth,1,2,A
+gradepre2-028,CAREER,職業,the job or work that you do for much of your life,3,4,D
+gradepre2-028,DIET,食事療法,the food and drink a person usually eats,3,6,D
+gradepre2-028,DRAMATIC,劇的な,"very striking and sudden, causing strong feelings",4,0,A
+gradepre2-028,HONEST,正直な,telling the truth; not lying or cheating,6,1,A
+gradepre2-028,GENEROUS,寛大な,willing to give things freely to others,8,0,A
+gradepre2-029,APPROVE,承認する,to say that something is good or acceptable,0,0,A
+gradepre2-029,PRICE,価格,the amount of money needed to buy something,0,1,D
+gradepre2-029,VITAMIN,体に必要な微量栄養素,a nutrient the body needs in small amounts,2,0,A
+gradepre2-029,IMAGINE,想像する,form a picture in your mind of something,2,5,D
+gradepre2-029,DESERT,砂漠,"a large, dry area of sand with very little rain",3,7,D
+gradepre2-029,HERITAGE,遺産、伝統,"customs, buildings, and traditions handed down from the past",4,0,A
+gradepre2-029,MEDICINE,薬,a substance you take to cure an illness,6,0,A
+gradepre2-029,REQUEST,要請する,to ask politely for something,8,1,A
+gradepre2-030,REFUND,返金,money given back to you after you return something,0,2,A
+gradepre2-030,DISCOUNT,割引,an amount of money taken off the usual price,0,7,D
+gradepre2-030,VOLCANO,火山,a mountain that sometimes erupts with hot lava,1,0,D
+gradepre2-030,LOSS,損失,the state of no longer having something valuable,2,4,A
+gradepre2-030,STRESS,心身の緊張,mental or physical pressure that makes you feel tense,3,3,D
+gradepre2-030,CUSTOM,慣習,a traditional way of behaving in a society,4,0,A
+gradepre2-030,REGION,地域,a large area of land with particular features,6,2,A
+gradepre2-030,WISDOM,知恵,good judgment gained from knowledge and experience,8,1,A

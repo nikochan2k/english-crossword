@@ -1,322 +1,402 @@
 [
 	{
 		"word": "apple",
-		"clue": "赤や緑の果物"
+		"clue": "赤や緑の果物",
+		"clue_en": "a round red or green fruit"
 	},
 	{
 		"word": "dog",
-		"clue": "人になつく動物"
+		"clue": "人になつく動物",
+		"clue_en": "an animal that likes people and barks"
 	},
 	{
 		"word": "bird",
-		"clue": "空を飛ぶ生き物"
+		"clue": "空を飛ぶ生き物",
+		"clue_en": "an animal with wings that can fly in the sky"
 	},
 	{
 		"word": "fish",
-		"clue": "水中に住む生き物"
+		"clue": "水中に住む生き物",
+		"clue_en": "an animal that lives in water and swims"
 	},
 	{
 		"word": "rabbit",
-		"clue": "長い耳の動物"
+		"clue": "長い耳の動物",
+		"clue_en": "a small animal with long ears that hops"
 	},
 	{
 		"word": "horse",
-		"clue": "たてがみのある動物"
+		"clue": "たてがみのある動物",
+		"clue_en": "a large animal with a mane that you can ride"
 	},
 	{
 		"word": "monkey",
-		"clue": "木に登る動物"
+		"clue": "木に登る動物",
+		"clue_en": "an animal that climbs trees and eats bananas"
 	},
 	{
 		"word": "tiger",
-		"clue": "しま模様の大型ネコ科"
+		"clue": "しま模様の大型ネコ科",
+		"clue_en": "a large wild cat with black stripes"
 	},
 	{
 		"word": "bear",
-		"clue": "冬眠する大型動物"
+		"clue": "冬眠する大型動物",
+		"clue_en": "a large wild animal that sleeps all winter"
 	},
 	{
 		"word": "duck",
-		"clue": "水面をおよぐ鳥"
+		"clue": "水面をおよぐ鳥",
+		"clue_en": "a bird that swims on water and says quack"
 	},
 	{
 		"word": "egg",
-		"clue": "鳥が産む丸いもの"
+		"clue": "鳥が産む丸いもの",
+		"clue_en": "a round thing laid by birds"
 	},
 	{
 		"word": "milk",
-		"clue": "牛からとれる白い飲み物"
+		"clue": "牛からとれる白い飲み物",
+		"clue_en": "a white liquid that comes from cows"
 	},
 	{
 		"word": "bread",
-		"clue": "小麦粉で焼いた食品"
+		"clue": "小麦粉で焼いた食品",
+		"clue_en": "food made from flour and baked"
 	},
 	{
 		"word": "rice",
-		"clue": "和食の主食"
+		"clue": "和食の主食",
+		"clue_en": "a small white grain cooked and eaten as a main food"
 	},
 	{
 		"word": "meat",
-		"clue": "食用の動物の肉"
+		"clue": "食用の動物の肉",
+		"clue_en": "the flesh of animals used as food"
 	},
 	{
 		"word": "water",
-		"clue": "飲める透明な液体"
+		"clue": "飲める透明な液体",
+		"clue_en": "a clear liquid we drink"
 	},
 	{
 		"word": "juice",
-		"clue": "果物をしぼった飲料"
+		"clue": "果物をしぼった飲料",
+		"clue_en": "a drink made from squeezed fruit"
 	},
 	{
 		"word": "cake",
-		"clue": "誕生日に食べる菓子"
+		"clue": "誕生日に食べる菓子",
+		"clue_en": "a sweet food often eaten on birthdays"
 	},
 	{
 		"word": "candy",
-		"clue": "なめる甘い菓子"
+		"clue": "なめる甘い菓子",
+		"clue_en": "a small sweet food that you suck on"
 	},
 	{
 		"word": "pizza",
-		"clue": "チーズとトマトの料理"
+		"clue": "チーズとトマトの料理",
+		"clue_en": "a flat round food with cheese and tomato on top"
 	},
 	{
 		"word": "school",
-		"clue": "子どもが通う学びの場"
+		"clue": "子どもが通う学びの場",
+		"clue_en": "a place where children go to learn"
 	},
 	{
 		"word": "teacher",
-		"clue": "授業をする人"
+		"clue": "授業をする人",
+		"clue_en": "a person who gives lessons in a school"
 	},
 	{
 		"word": "student",
-		"clue": "学校で学ぶ人"
+		"clue": "学校で学ぶ人",
+		"clue_en": "a person who learns at a school"
 	},
 	{
 		"word": "desk",
-		"clue": "勉強やしごとに使う台"
+		"clue": "勉強やしごとに使う台",
+		"clue_en": "a table where you read and write"
 	},
 	{
 		"word": "pencil",
-		"clue": "字を書く道具"
+		"clue": "字を書く道具",
+		"clue_en": "a tool for writing, with a lead inside"
 	},
 	{
 		"word": "eraser",
-		"clue": "書いた字を消す道具"
+		"clue": "書いた字を消す道具",
+		"clue_en": "a thing used to rub out pencil marks"
 	},
 	{
 		"word": "notebook",
-		"clue": "書き込むための冊子"
+		"clue": "書き込むための冊子",
+		"clue_en": "a set of blank pages tied together for writing notes"
 	},
 	{
 		"word": "library",
-		"clue": "本を借りる場所"
+		"clue": "本を借りる場所",
+		"clue_en": "a place where you can borrow books"
 	},
 	{
 		"word": "homework",
-		"clue": "家でする勉強"
+		"clue": "家でする勉強",
+		"clue_en": "lessons you do at your house after school"
 	},
 	{
 		"word": "test",
-		"clue": "学力をはかる試験"
+		"clue": "学力をはかる試験",
+		"clue_en": "a set of questions to check what you learned"
 	},
 	{
 		"word": "lesson",
-		"clue": "一回ぶんの授業"
+		"clue": "一回ぶんの授業",
+		"clue_en": "a period of time when students learn something"
 	},
 	{
 		"word": "class",
-		"clue": "同じ教室で学ぶ組"
+		"clue": "同じ教室で学ぶ組",
+		"clue_en": "a group of students in one room to learn"
 	},
 	{
 		"word": "answer",
-		"clue": "問題への答え"
+		"clue": "問題への答え",
+		"clue_en": "something you say to a question"
 	},
 	{
 		"word": "question",
-		"clue": "答えを求める問い"
+		"clue": "答えを求める問い",
+		"clue_en": "something you ask to get an answer"
 	},
 	{
 		"word": "paper",
-		"clue": "字を書く薄い材料"
+		"clue": "字を書く薄い材料",
+		"clue_en": "thin material used for writing or drawing on"
 	},
 	{
 		"word": "letter",
-		"clue": "文字や手紙"
+		"clue": "文字や手紙",
+		"clue_en": "a written message sent to someone"
 	},
 	{
 		"word": "word",
-		"clue": "言葉の一つ"
+		"clue": "言葉の一つ",
+		"clue_en": "a unit of language that has meaning"
 	},
 	{
 		"word": "language",
-		"clue": "国ごとの話しことば"
+		"clue": "国ごとの話しことば",
+		"clue_en": "the speech of people in one country"
 	},
 	{
 		"word": "study",
-		"clue": "知識を得るために学ぶ"
+		"clue": "知識を得るために学ぶ",
+		"clue_en": "to learn about something by reading and working"
 	},
 	{
 		"word": "practice",
-		"clue": "くり返し鍛える"
+		"clue": "くり返し鍛える",
+		"clue_en": "to do something again and again to improve"
 	},
 	{
 		"word": "father",
-		"clue": "家庭の男の親"
+		"clue": "家庭の男の親",
+		"clue_en": "a man who is the parent of a child"
 	},
 	{
 		"word": "mother",
-		"clue": "家庭の女の親"
+		"clue": "家庭の女の親",
+		"clue_en": "a woman who has a child"
 	},
 	{
 		"word": "brother",
-		"clue": "男のきょうだい"
+		"clue": "男のきょうだい",
+		"clue_en": "a boy or man who has the same parents as you"
 	},
 	{
 		"word": "sister",
-		"clue": "女のきょうだい"
+		"clue": "女のきょうだい",
+		"clue_en": "a girl or woman who has the same parents as you"
 	},
 	{
 		"word": "grandma",
-		"clue": "親の母"
+		"clue": "親の母",
+		"clue_en": "the mother of your mother or father"
 	},
 	{
 		"word": "uncle",
-		"clue": "親の男のきょうだい"
+		"clue": "親の男のきょうだい",
+		"clue_en": "the brother of your mother or father"
 	},
 	{
 		"word": "aunt",
-		"clue": "親の女のきょうだい"
+		"clue": "親の女のきょうだい",
+		"clue_en": "the sister of your mother or father"
 	},
 	{
 		"word": "family",
-		"clue": "一緒に暮らす家の人々"
+		"clue": "一緒に暮らす家の人々",
+		"clue_en": "people in a home who are related to each other"
 	},
 	{
 		"word": "friend",
-		"clue": "親しい仲間"
+		"clue": "親しい仲間",
+		"clue_en": "a person you like and spend time with"
 	},
 	{
 		"word": "doctor",
-		"clue": "病気を治す仕事の人"
+		"clue": "病気を治す仕事の人",
+		"clue_en": "a person who treats sick people"
 	},
 	{
 		"word": "nurse",
-		"clue": "病院で世話する人"
+		"clue": "病院で世話する人",
+		"clue_en": "a person who cares for patients in a hospital"
 	},
 	{
 		"word": "hospital",
-		"clue": "病気を治す施設"
+		"clue": "病気を治す施設",
+		"clue_en": "a place where sick people are cared for and treated"
 	},
 	{
 		"word": "police",
-		"clue": "安全を守る人"
+		"clue": "安全を守る人",
+		"clue_en": "people who keep safe and catch criminals"
 	},
 	{
 		"word": "farmer",
-		"clue": "畑で作物を作る人"
+		"clue": "畑で作物を作る人",
+		"clue_en": "a person who grows crops in the fields"
 	},
 	{
 		"word": "baby",
-		"clue": "生まれたての子"
+		"clue": "生まれたての子",
+		"clue_en": "a very young child"
 	},
 	{
 		"word": "happy",
-		"clue": "うれしい気持ち"
+		"clue": "うれしい気持ち",
+		"clue_en": "feeling good and pleased"
 	},
 	{
 		"word": "sad",
-		"clue": "悲しい気持ち"
+		"clue": "悲しい気持ち",
+		"clue_en": "not happy; feeling unhappy"
 	},
 	{
 		"word": "angry",
-		"clue": "腹を立てている"
+		"clue": "腹を立てている",
+		"clue_en": "feeling mad and upset"
 	},
 	{
 		"word": "tired",
-		"clue": "疲れている"
+		"clue": "疲れている",
+		"clue_en": "needing sleep or rest; not having energy"
 	},
 	{
 		"word": "sick",
-		"clue": "体調が悪い"
+		"clue": "体調が悪い",
+		"clue_en": "not well; having a disease or illness"
 	},
 	{
 		"word": "hungry",
-		"clue": "おなかがすいた"
+		"clue": "おなかがすいた",
+		"clue_en": "feeling that you want to eat"
 	},
 	{
 		"word": "cold",
-		"clue": "温度が低い"
+		"clue": "温度が低い",
+		"clue_en": "having a low temperature; not warm"
 	},
 	{
 		"word": "hot",
-		"clue": "温度が高い"
+		"clue": "温度が高い",
+		"clue_en": "having a high temperature"
 	},
 	{
 		"word": "big",
-		"clue": "平均より大きい"
+		"clue": "平均より大きい",
+		"clue_en": "large in size"
 	},
 	{
 		"word": "small",
-		"clue": "平均より小さい"
+		"clue": "平均より小さい",
+		"clue_en": "not large in size"
 	},
 	{
 		"word": "long",
-		"clue": "端から端が遠い"
+		"clue": "端から端が遠い",
+		"clue_en": "far from one end to the other"
 	},
 	{
 		"word": "short",
-		"clue": "端から端が近い"
+		"clue": "端から端が近い",
+		"clue_en": "having a small distance from end to end"
 	},
 	{
 		"word": "new",
-		"clue": "できて間もない"
+		"clue": "できて間もない",
+		"clue_en": "made or started recently"
 	},
 	{
 		"word": "old",
-		"clue": "作られて長い時間がたつ"
+		"clue": "作られて長い時間がたつ",
+		"clue_en": "having existed for a long time"
 	},
 	{
 		"word": "fast",
-		"clue": "速く動く様子"
+		"clue": "速く動く様子",
+		"clue_en": "moving quickly, not slow"
 	},
 	{
 		"word": "slow",
-		"clue": "動きがのろい"
+		"clue": "動きがのろい",
+		"clue_en": "not quick in movement"
 	},
 	{
 		"word": "red",
-		"clue": "りんごの色"
+		"clue": "りんごの色",
+		"clue_en": "the color of a tomato or apple"
 	},
 	{
 		"word": "blue",
-		"clue": "空の色"
+		"clue": "空の色",
+		"clue_en": "the color of the sky"
 	},
 	{
 		"word": "green",
-		"clue": "草の色"
+		"clue": "草の色",
+		"clue_en": "the color of grass"
 	},
 	{
 		"word": "yellow",
-		"clue": "レモンの色"
+		"clue": "レモンの色",
+		"clue_en": "the color of a lemon"
 	},
 	{
 		"word": "white",
-		"clue": "雪の色"
+		"clue": "雪の色",
+		"clue_en": "the color of snow or milk"
 	},
 	{
 		"word": "money",
-		"clue": "買い物で払うもの"
+		"clue": "買い物で払うもの",
+		"clue_en": "coins and bills used to buy things"
 	},
 	{
 		"word": "train",
-		"clue": "線路を走る乗り物"
+		"clue": "線路を走る乗り物",
+		"clue_en": "a vehicle that runs on rails"
 	},
 	{
 		"word": "sleep",
-		"clue": "体を休める"
+		"clue": "体を休める",
+		"clue_en": "to rest with your eyes closed at night"
 	},
 	{
 		"word": "walk",
-		"clue": "足で進む"
+		"clue": "足で進む",
+		"clue_en": "to move on foot step by step"
 	}
 ]

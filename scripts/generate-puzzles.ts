@@ -1,6 +1,6 @@
 // 英検各級のクロスワードを生成し src/data/<級>.csv に追加する。
 //
-// 1. 単語プール: claude -p (haiku) に「単語 + 日本語ヒント」を作らせ scripts/pool/<級>.json に貯める
+// 1. 単語プール: claude -p (haiku) に「単語 + 日本語ヒント + 英語ヒント」を作らせ scripts/pool/<級>.json に貯める
 //    （座標は LLM が苦手なので任せない）
 // 2. 盤面配置: プールから単語を選び、交差するようにローカルで貼り付けて盤面にする
 // 3. 検証: 書き出し後に src/csv.ts の parsePuzzles で全問を再検証する
@@ -79,20 +79,28 @@ const THEMES = [
 	"教育",
 ];
 
-type Word = { word: string; clue: string };
+/** clue = 日本語ヒント（和英）、clue_en = 英語ヒント（英英） */
+type Word = { word: string; clue: string; clue_en?: string };
 type Placed = {
 	word: string;
 	clue: string;
+	clue_en?: string;
 	row: number;
 	col: number;
 	dir: Dir;
 };
 
 const shuffle = <T>(arr: T[]): T[] => [...arr].sort(() => Math.random() - 0.5);
-const esc = (s: string) =>
+export const esc = (s: string) =>
 	/[",\n\r]/.test(s) ? `"${s.replaceAll('"', '""')}"` : s;
 
 // ---------- 単語プール ----------
+
+/** 英語ヒントに答え（またはその語幹）が含まれていないか */
+export function leaks(word: string, clueEn: string): boolean {
+	const stem = word.length > 4 ? word.slice(0, -2) : word;
+	return clueEn.toLowerCase().includes(stem.toLowerCase());
+}
 
 function extractWords(out: string): Word[] {
 	const m = out.match(/\[[\s\S]*\]/);
@@ -103,8 +111,10 @@ function extractWords(out: string): Word[] {
 	for (const x of arr) {
 		const w = typeof x?.word === "string" ? x.word.trim().toLowerCase() : "";
 		const c = typeof x?.clue === "string" ? x.clue.trim() : "";
-		// 盤面に載る 3〜8 文字の英小文字のみ
-		if (/^[a-z]{3,8}$/.test(w) && c) words.push({ word: w, clue: c });
+		const en = typeof x?.clue_en === "string" ? x.clue_en.trim() : "";
+		// 盤面に載る 3〜8 文字の英小文字のみ。英語ヒントに答えが含まれるものは捨てる
+		if (/^[a-z]{3,8}$/.test(w) && c && en && !leaks(w, en))
+			words.push({ word: w, clue: c, clue_en: en });
 	}
 	return words;
 }
@@ -115,13 +125,14 @@ async function generateWords(grade: string, known: Word[]): Promise<Word[]> {
 		.slice(0, 8)
 		.map((x) => x.word)
 		.join(", ");
-	const prompt = `${GRADES[grade]?.desc}の英単語と日本語ヒントのペアを${BATCH}個作成せよ。
+	const prompt = `${GRADES[grade]?.desc}の英単語と日本語ヒント・英語ヒントの組を${BATCH}個作成せよ。
 - 英単語は小文字のアルファベット3〜8文字のみ。固有名詞・複合語・ハイフン・略語は不可
 - 日本語ヒントはその単語の意味を表す短い語句（12文字以内）。英単語そのものは含めない
 - ヒントをカタカナの外来語だけにしない（例: coffee→「コーヒー」は答えが丸わかりなので不可。「焙煎した豆で入れる飲み物」のように説明する）
 - 話題の例: ${themes}（これ以外も混ぜて多様に）
+- clue_en は英英辞典風の短い英語の説明（10語以内）。その級の学習者が読める易しい英語にする。答えの単語やその派生語は含めない
 - 既存単語と被らないこと。既存例: ${examples || "なし"}
-- 出力は JSON 配列のみ。説明・コードフェンス不要。形式: [{"word":"apple","clue":"りんご"}]`;
+- 出力は JSON 配列のみ。説明・コードフェンス不要。形式: [{"word":"apple","clue":"りんご","clue_en":"a round red or green fruit"}]`;
 	const { stdout } = await run(
 		"claude",
 		["-p", prompt, "--model", "haiku", "--tools", ""],
@@ -318,7 +329,7 @@ function layoutPuzzle(pool: Word[]): Placed[] | null {
 
 async function fill(grade: string): Promise<number> {
 	const file = new URL(`../src/data/${grade}.csv`, import.meta.url);
-	const header = "id,word,clue,row,col,dir\n";
+	const header = "id,word,clue,clue_en,row,col,dir\n";
 	let text = existsSync(file) ? readFileSync(file, "utf8") : header;
 	if (!text.endsWith("\n")) text += "\n";
 
@@ -352,7 +363,7 @@ async function fill(grade: string): Promise<number> {
 		const c0 = Math.min(...entries.map((e) => e.col));
 		const id = `${grade}-${String(next++).padStart(3, "0")}`;
 		for (const e of entries.sort((a, b) => a.row - b.row || a.col - b.col)) {
-			text += `${id},${e.word.toUpperCase()},${esc(e.clue)},${e.row - r0},${e.col - c0},${e.dir}\n`;
+			text += `${id},${e.word.toUpperCase()},${esc(e.clue)},${esc(e.clue_en ?? "")},${e.row - r0},${e.col - c0},${e.dir}\n`;
 			uses.set(e.word, (uses.get(e.word) ?? 0) + 1);
 		}
 		added++;

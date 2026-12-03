@@ -1,614 +1,767 @@
 [
 	{
 		"word": "abandon",
-		"clue": "見捨てる"
+		"clue": "見捨てる",
+		"clue_en": "to leave someone or something behind forever"
 	},
 	{
 		"word": "absorb",
-		"clue": "吸収する"
+		"clue": "吸収する",
+		"clue_en": "to soak up liquid or take in something"
 	},
 	{
 		"word": "accurate",
-		"clue": "正確な"
+		"clue": "正確な",
+		"clue_en": "free from errors and exactly right"
 	},
 	{
 		"word": "achieve",
-		"clue": "達成する"
+		"clue": "達成する",
+		"clue_en": "succeed in getting something you wanted"
 	},
 	{
 		"word": "adopt",
-		"clue": "採用する"
+		"clue": "採用する",
+		"clue_en": "choose and start using a plan or method"
 	},
 	{
 		"word": "advance",
-		"clue": "前進する"
+		"clue": "前進する",
+		"clue_en": "to move forward"
 	},
 	{
 		"word": "ancient",
-		"clue": "古代の"
+		"clue": "古代の",
+		"clue_en": "very old; from a long time ago"
 	},
 	{
 		"word": "anxious",
-		"clue": "心配な"
+		"clue": "心配な",
+		"clue_en": "feeling worried about something that might happen"
 	},
 	{
 		"word": "athlete",
-		"clue": "運動選手"
+		"clue": "運動選手",
+		"clue_en": "person who trains to compete in sports"
 	},
 	{
 		"word": "attempt",
-		"clue": "試み"
+		"clue": "試み",
+		"clue_en": "an effort made to do something"
 	},
 	{
 		"word": "region",
-		"clue": "地域"
+		"clue": "地域",
+		"clue_en": "a large area of land with shared features"
 	},
 	{
 		"word": "bonus",
-		"clue": "特別手当"
+		"clue": "特別手当",
+		"clue_en": "extra money given as a reward"
 	},
 	{
 		"word": "bargain",
-		"clue": "掘り出し物"
+		"clue": "掘り出し物",
+		"clue_en": "something bought for much less than its real value"
 	},
 	{
 		"word": "boast",
-		"clue": "自慢する"
+		"clue": "自慢する",
+		"clue_en": "talk proudly about what you have done or own"
 	},
 	{
 		"word": "boundary",
-		"clue": "境界"
+		"clue": "境界",
+		"clue_en": "a line marking the edge of an area"
 	},
 	{
 		"word": "calm",
-		"clue": "穏やかな"
+		"clue": "穏やかな",
+		"clue_en": "quiet and peaceful; not nervous or upset"
 	},
 	{
 		"word": "capacity",
-		"clue": "収容能力"
+		"clue": "収容能力",
+		"clue_en": "the largest amount a place can hold"
 	},
 	{
 		"word": "cargo",
-		"clue": "積み荷"
+		"clue": "積み荷",
+		"clue_en": "goods moved by ship, plane, or truck"
 	},
 	{
 		"word": "cautious",
-		"clue": "用心深い"
+		"clue": "用心深い",
+		"clue_en": "careful to avoid danger or risk"
 	},
 	{
 		"word": "ceremony",
-		"clue": "式典"
+		"clue": "式典",
+		"clue_en": "a formal event held for a special occasion"
 	},
 	{
 		"word": "chamber",
-		"clue": "議場"
+		"clue": "議場",
+		"clue_en": "room where a lawmaking group meets"
 	},
 	{
 		"word": "chemical",
-		"clue": "化学物質"
+		"clue": "化学物質",
+		"clue_en": "a substance made in a lab or factory"
 	},
 	{
 		"word": "clumsy",
-		"clue": "不器用な"
+		"clue": "不器用な",
+		"clue_en": "moving or doing things awkwardly and without grace"
 	},
 	{
 		"word": "rival",
-		"clue": "競争相手"
+		"clue": "競争相手",
+		"clue_en": "person who competes with you for the same goal"
 	},
 	{
 		"word": "concrete",
-		"clue": "具体的な"
+		"clue": "具体的な",
+		"clue_en": "specific and clear, not general or abstract"
 	},
 	{
 		"word": "consume",
-		"clue": "消費する"
+		"clue": "消費する",
+		"clue_en": "use up; eat or drink"
 	},
 	{
 		"word": "contrast",
-		"clue": "対照"
+		"clue": "対照",
+		"clue_en": "a clear difference between two things"
 	},
 	{
 		"word": "cosmetic",
-		"clue": "化粧品"
+		"clue": "化粧品",
+		"clue_en": "product put on the face or body to make it look nicer"
 	},
 	{
 		"word": "curious",
-		"clue": "好奇心の強い"
+		"clue": "好奇心の強い",
+		"clue_en": "wanting to know or learn more about something"
 	},
 	{
 		"word": "defend",
-		"clue": "守る"
+		"clue": "守る",
+		"clue_en": "to protect someone or something from harm or attack"
 	},
 	{
 		"word": "delicate",
-		"clue": "繊細な"
+		"clue": "繊細な",
+		"clue_en": "easily damaged and very fine or gentle"
 	},
 	{
 		"word": "deliver",
-		"clue": "届ける"
+		"clue": "届ける",
+		"clue_en": "to take goods or letters to a place"
 	},
 	{
 		"word": "demand",
-		"clue": "需要"
+		"clue": "需要",
+		"clue_en": "the need or desire people have for a product"
 	},
 	{
 		"word": "describe",
-		"clue": "描写する"
+		"clue": "描写する",
+		"clue_en": "tell in words what something is like"
 	},
 	{
 		"word": "disaster",
-		"clue": "災害"
+		"clue": "災害",
+		"clue_en": "a sudden event that causes great damage or loss"
 	},
 	{
 		"word": "domestic",
-		"clue": "国内の"
+		"clue": "国内の",
+		"clue_en": "relating to your own country, not foreign"
 	},
 	{
 		"word": "drought",
-		"clue": "干ばつ"
+		"clue": "干ばつ",
+		"clue_en": "long period with little or no rain"
 	},
 	{
 		"word": "economy",
-		"clue": "経済"
+		"clue": "経済",
+		"clue_en": "system of money, trade and industry in a country"
 	},
 	{
 		"word": "embrace",
-		"clue": "抱きしめる"
+		"clue": "抱きしめる",
+		"clue_en": "hold someone closely in your arms"
 	},
 	{
 		"word": "emerge",
-		"clue": "現れる"
+		"clue": "現れる",
+		"clue_en": "come out from a hidden or closed place"
 	},
 	{
 		"word": "fragile",
-		"clue": "壊れやすい"
+		"clue": "壊れやすい",
+		"clue_en": "easily broken or damaged"
 	},
 	{
 		"word": "vital",
-		"clue": "不可欠な"
+		"clue": "不可欠な",
+		"clue_en": "absolutely necessary; very important"
 	},
 	{
 		"word": "exhibit",
-		"clue": "展示する"
+		"clue": "展示する",
+		"clue_en": "to show something to the public in a museum or gallery"
 	},
 	{
 		"word": "extinct",
-		"clue": "絶滅した"
+		"clue": "絶滅した",
+		"clue_en": "having no living members left"
 	},
 	{
 		"word": "fatigue",
-		"clue": "疲労"
+		"clue": "疲労",
+		"clue_en": "a state of great tiredness"
 	},
 	{
 		"word": "feature",
-		"clue": "特徴"
+		"clue": "特徴",
+		"clue_en": "an important or interesting part of something"
 	},
 	{
 		"word": "fluent",
-		"clue": "流暢な"
+		"clue": "流暢な",
+		"clue_en": "able to speak a language easily and smoothly"
 	},
 	{
 		"word": "forecast",
-		"clue": "予報"
+		"clue": "予報",
+		"clue_en": "prediction of future weather"
 	},
 	{
 		"word": "fortune",
-		"clue": "財産"
+		"clue": "財産",
+		"clue_en": "a large amount of money or property"
 	},
 	{
 		"word": "genuine",
-		"clue": "本物の"
+		"clue": "本物の",
+		"clue_en": "real and not fake"
 	},
 	{
 		"word": "gravity",
-		"clue": "重力"
+		"clue": "重力",
+		"clue_en": "force that pulls objects toward the earth"
 	},
 	{
 		"word": "hesitate",
-		"clue": "ためらう"
+		"clue": "ためらう",
+		"clue_en": "to pause before acting because you feel unsure"
 	},
 	{
 		"word": "hostile",
-		"clue": "敵対的な"
+		"clue": "敵対的な",
+		"clue_en": "unfriendly and ready to fight or argue"
 	},
 	{
 		"word": "ignore",
-		"clue": "無視する"
+		"clue": "無視する",
+		"clue_en": "to pay no attention to someone or something"
 	},
 	{
 		"word": "imitate",
-		"clue": "真似する"
+		"clue": "真似する",
+		"clue_en": "to copy what someone else does"
 	},
 	{
 		"word": "impulse",
-		"clue": "衝動"
+		"clue": "衝動",
+		"clue_en": "a sudden strong urge to do something"
 	},
 	{
 		"word": "incident",
-		"clue": "出来事"
+		"clue": "出来事",
+		"clue_en": "an event, especially one that is unpleasant or unusual"
 	},
 	{
 		"word": "indicate",
-		"clue": "示す"
+		"clue": "示す",
+		"clue_en": "to show or point out something"
 	},
 	{
 		"word": "infant",
-		"clue": "乳児"
+		"clue": "乳児",
+		"clue_en": "very young child or baby"
 	},
 	{
 		"word": "inherit",
-		"clue": "相続する"
+		"clue": "相続する",
+		"clue_en": "to receive money or property from someone who has died"
 	},
 	{
 		"word": "innocent",
-		"clue": "無実の"
+		"clue": "無実の",
+		"clue_en": "not guilty of a crime"
 	},
 	{
 		"word": "instinct",
-		"clue": "本能"
+		"clue": "本能",
+		"clue_en": "a natural way of acting that you are born with"
 	},
 	{
 		"word": "interval",
-		"clue": "間隔"
+		"clue": "間隔",
+		"clue_en": "the time or space between two events or points"
 	},
 	{
 		"word": "label",
-		"clue": "品名などの表示札"
+		"clue": "品名などの表示札",
+		"clue_en": "small tag giving information about a product"
 	},
 	{
 		"word": "liberty",
-		"clue": "自由"
+		"clue": "自由",
+		"clue_en": "power to do what you want without control"
 	},
 	{
 		"word": "luxury",
-		"clue": "贅沢"
+		"clue": "贅沢",
+		"clue_en": "something expensive that you enjoy but do not need"
 	},
 	{
 		"word": "marine",
-		"clue": "海の"
+		"clue": "海の",
+		"clue_en": "relating to the sea or ocean"
 	},
 	{
 		"word": "moderate",
-		"clue": "適度な"
+		"clue": "適度な",
+		"clue_en": "not too much and not too little"
 	},
 	{
 		"word": "oppose",
-		"clue": "反対する"
+		"clue": "反対する",
+		"clue_en": "be against something and try to stop it"
 	},
 	{
 		"word": "obvious",
-		"clue": "明白な"
+		"clue": "明白な",
+		"clue_en": "easy to see or understand"
 	},
 	{
 		"word": "orbit",
-		"clue": "軌道"
+		"clue": "軌道",
+		"clue_en": "path followed by something circling a planet or star"
 	},
 	{
 		"word": "outcome",
-		"clue": "結果"
+		"clue": "結果",
+		"clue_en": "the final result of an action or event"
 	},
 	{
 		"word": "pollute",
-		"clue": "汚染する"
+		"clue": "汚染する",
+		"clue_en": "make air, water or land dirty with harmful substances"
 	},
 	{
 		"word": "bias",
-		"clue": "偏見"
+		"clue": "偏見",
+		"clue_en": "an unfair opinion that favors one side"
 	},
 	{
 		"word": "preserve",
-		"clue": "保存する"
+		"clue": "保存する",
+		"clue_en": "to keep something safe from decay or damage"
 	},
 	{
 		"word": "profit",
-		"clue": "利益"
+		"clue": "利益",
+		"clue_en": "money left after paying all costs of a business"
 	},
 	{
 		"word": "prompt",
-		"clue": "迅速な"
+		"clue": "迅速な",
+		"clue_en": "done quickly and without delay"
 	},
 	{
 		"word": "rapid",
-		"clue": "急速な"
+		"clue": "急速な",
+		"clue_en": "very fast"
 	},
 	{
 		"word": "reject",
-		"clue": "拒絶する"
+		"clue": "拒絶する",
+		"clue_en": "refuse to accept or agree to something"
 	},
 	{
 		"word": "remedy",
-		"clue": "治療法"
+		"clue": "治療法",
+		"clue_en": "medicine or treatment that cures an illness"
 	},
 	{
 		"word": "currency",
-		"clue": "通貨"
+		"clue": "通貨",
+		"clue_en": "the money used in a particular country"
 	},
 	{
 		"word": "deficit",
-		"clue": "赤字・不足額"
+		"clue": "赤字・不足額",
+		"clue_en": "the amount by which spending is more than income"
 	},
 	{
 		"word": "tariff",
-		"clue": "輸入品にかける税"
+		"clue": "輸入品にかける税",
+		"clue_en": "a tax charged on goods imported from abroad"
 	},
 	{
 		"word": "wage",
-		"clue": "賃金"
+		"clue": "賃金",
+		"clue_en": "money paid to a worker for work"
 	},
 	{
 		"word": "invest",
-		"clue": "資金を出して増やす"
+		"clue": "資金を出して増やす",
+		"clue_en": "to put money into something to get more money back later"
 	},
 	{
 		"word": "budget",
-		"clue": "予算"
+		"clue": "予算",
+		"clue_en": "a plan for how much money to spend"
 	},
 	{
 		"word": "revenue",
-		"clue": "歳入・総収入"
+		"clue": "歳入・総収入",
+		"clue_en": "total income of a government or company"
 	},
 	{
 		"word": "merchant",
-		"clue": "商人"
+		"clue": "商人",
+		"clue_en": "a person who buys and sells goods for profit"
 	},
 	{
 		"word": "bankrupt",
-		"clue": "破産した"
+		"clue": "破産した",
+		"clue_en": "financially ruined and unable to pay all debts"
 	},
 	{
 		"word": "shortage",
-		"clue": "不足"
+		"clue": "不足",
+		"clue_en": "a situation when there is not enough of something"
 	},
 	{
 		"word": "consumer",
-		"clue": "消費者"
+		"clue": "消費者",
+		"clue_en": "a person who buys goods or services"
 	},
 	{
 		"word": "export",
-		"clue": "輸出"
+		"clue": "輸出",
+		"clue_en": "goods sold to another country"
 	},
 	{
 		"word": "surplus",
-		"clue": "黒字・余剰"
+		"clue": "黒字・余剰",
+		"clue_en": "an extra amount left over after all needs are met"
 	},
 	{
 		"word": "device",
-		"clue": "機器"
+		"clue": "機器",
+		"clue_en": "machine or tool made for a special purpose"
 	},
 	{
 		"word": "sensor",
-		"clue": "感知装置"
+		"clue": "感知装置",
+		"clue_en": "a device that detects heat, light, or movement"
 	},
 	{
 		"word": "robot",
-		"clue": "自動で動く機械"
+		"clue": "自動で動く機械",
+		"clue_en": "a machine that can do tasks by itself"
 	},
 	{
 		"word": "signal",
-		"clue": "信号"
+		"clue": "信号",
+		"clue_en": "a light or sound that gives a warning"
 	},
 	{
 		"word": "battery",
-		"clue": "電池"
+		"clue": "電池",
+		"clue_en": "a device that stores electricity to power things"
 	},
 	{
 		"word": "program",
-		"clue": "コンピュータへの命令"
+		"clue": "コンピュータへの命令",
+		"clue_en": "a set of coded steps telling a computer what to do"
 	},
 	{
 		"word": "network",
-		"clue": "通信でつながる網"
+		"clue": "通信でつながる網",
+		"clue_en": "a group of computers connected together"
 	},
 	{
 		"word": "software",
-		"clue": "コンピュータの動作指示"
+		"clue": "コンピュータの動作指示",
+		"clue_en": "digital instructions that make a computer work"
 	},
 	{
 		"word": "wireless",
-		"clue": "ケーブルを使わない"
+		"clue": "ケーブルを使わない",
+		"clue_en": "using radio signals rather than cables"
 	},
 	{
 		"word": "browser",
-		"clue": "ウェブを閲覧する道具"
+		"clue": "ウェブを閲覧する道具",
+		"clue_en": "a program used to view web pages"
 	},
 	{
 		"word": "encrypt",
-		"clue": "暗号化する"
+		"clue": "暗号化する",
+		"clue_en": "change data into a secret code"
 	},
 	{
 		"word": "virtual",
-		"clue": "仮想の"
+		"clue": "仮想の",
+		"clue_en": "existing on a computer and not in the real world"
 	},
 	{
 		"word": "storage",
-		"clue": "データの保管場所"
+		"clue": "データの保管場所",
+		"clue_en": "a place where data or files are kept"
 	},
 	{
 		"word": "upload",
-		"clue": "データを送信する"
+		"clue": "データを送信する",
+		"clue_en": "send data from your computer to a network"
 	},
 	{
 		"word": "circuit",
-		"clue": "回路"
+		"clue": "回路",
+		"clue_en": "closed path that electric current flows through"
 	},
 	{
 		"word": "module",
-		"clue": "まとまった機能単位"
+		"clue": "まとまった機能単位",
+		"clue_en": "a separate unit that is part of a larger system"
 	},
 	{
 		"word": "lecture",
-		"clue": "講義"
+		"clue": "講義",
+		"clue_en": "a talk given to teach a group of students"
 	},
 	{
 		"word": "scholar",
-		"clue": "学者"
+		"clue": "学者",
+		"clue_en": "person who studies a subject deeply"
 	},
 	{
 		"word": "tutor",
-		"clue": "家庭教師"
+		"clue": "家庭教師",
+		"clue_en": "a private teacher who helps one student"
 	},
 	{
 		"word": "diploma",
-		"clue": "修了証書"
+		"clue": "修了証書",
+		"clue_en": "official paper showing you finished a school course"
 	},
 	{
 		"word": "semester",
-		"clue": "学期"
+		"clue": "学期",
+		"clue_en": "half of a school year at a university or college"
 	},
 	{
 		"word": "essay",
-		"clue": "小論文"
+		"clue": "小論文",
+		"clue_en": "short piece of writing on one subject"
 	},
 	{
 		"word": "quiz",
-		"clue": "小テスト"
+		"clue": "小テスト",
+		"clue_en": "short test with a few questions"
 	},
 	{
 		"word": "graduate",
-		"clue": "卒業する"
+		"clue": "卒業する",
+		"clue_en": "to finish school and receive a diploma"
 	},
 	{
 		"word": "literacy",
-		"clue": "読み書きの能力"
+		"clue": "読み書きの能力",
+		"clue_en": "the ability to read and write"
 	},
 	{
 		"word": "textbook",
-		"clue": "教科書"
+		"clue": "教科書",
+		"clue_en": "a book used to study a school subject"
 	},
 	{
 		"word": "exam",
-		"clue": "試験"
+		"clue": "試験",
+		"clue_en": "formal test of what you have learned"
 	},
 	{
 		"word": "assign",
-		"clue": "割り当てる"
+		"clue": "割り当てる",
+		"clue_en": "to give someone a task or job to do"
 	},
 	{
 		"word": "resource",
-		"clue": "資源・教材"
+		"clue": "資源・教材",
+		"clue_en": "materials or supplies that help people learn or work"
 	},
 	{
 		"word": "skill",
-		"clue": "技能"
+		"clue": "技能",
+		"clue_en": "ability gained through training or practice"
 	},
 	{
 		"word": "seminar",
-		"clue": "演習・ゼミ"
+		"clue": "演習・ゼミ",
+		"clue_en": "a class where students discuss a topic with a teacher"
 	},
 	{
 		"word": "ambition",
-		"clue": "大志・野心"
+		"clue": "大志・野心",
+		"clue_en": "a strong wish to achieve great success"
 	},
 	{
 		"word": "melody",
-		"clue": "旋律"
+		"clue": "旋律",
+		"clue_en": "a series of musical notes that forms a tune"
 	},
 	{
 		"word": "rhythm",
-		"clue": "拍子の流れ"
+		"clue": "拍子の流れ",
+		"clue_en": "a regular pattern of beats in music"
 	},
 	{
 		"word": "chorus",
-		"clue": "合唱"
+		"clue": "合唱",
+		"clue_en": "a group of people singing together"
 	},
 	{
 		"word": "harmony",
-		"clue": "和音・調和"
+		"clue": "和音・調和",
+		"clue_en": "pleasing combination of musical notes sounding together"
 	},
 	{
 		"word": "concert",
-		"clue": "演奏会"
+		"clue": "演奏会",
+		"clue_en": "live performance of music before an audience"
 	},
 	{
 		"word": "tempo",
-		"clue": "速度・テンポ"
+		"clue": "速度・テンポ",
+		"clue_en": "the speed at which a piece of music is played"
 	},
 	{
 		"word": "lyric",
-		"clue": "歌詞"
+		"clue": "歌詞",
+		"clue_en": "words of a song"
 	},
 	{
 		"word": "pitch",
-		"clue": "音の高さ"
+		"clue": "音の高さ",
+		"clue_en": "how high or low a sound is"
 	},
 	{
 		"word": "vocal",
-		"clue": "声の・歌の"
+		"clue": "声の・歌の",
+		"clue_en": "relating to the voice; spoken or sung"
 	},
 	{
 		"word": "album",
-		"clue": "作品集"
+		"clue": "作品集",
+		"clue_en": "a collection of songs released together on a disc"
 	},
 	{
 		"word": "compose",
-		"clue": "作曲する"
+		"clue": "作曲する",
+		"clue_en": "to write a piece of music"
 	},
 	{
 		"word": "guitar",
-		"clue": "弦楽器の一種"
+		"clue": "弦楽器の一種",
+		"clue_en": "a musical instrument with strings you pluck"
 	},
 	{
 		"word": "glacier",
-		"clue": "氷河"
+		"clue": "氷河",
+		"clue_en": "a huge slow-moving mass of ice on land"
 	},
 	{
 		"word": "erosion",
-		"clue": "侵食"
+		"clue": "侵食",
+		"clue_en": "the gradual wearing away of land by water or wind"
 	},
 	{
 		"word": "habitat",
-		"clue": "生息地"
+		"clue": "生息地",
+		"clue_en": "natural home of an animal or plant"
 	},
 	{
 		"word": "species",
-		"clue": "生物の種類"
+		"clue": "生物の種類",
+		"clue_en": "a group of animals or plants that can breed together"
 	},
 	{
 		"word": "fossil",
-		"clue": "化石"
+		"clue": "化石",
+		"clue_en": "remains of a plant or animal preserved in rock"
 	},
 	{
 		"word": "volcano",
-		"clue": "火山"
+		"clue": "火山",
+		"clue_en": "mountain that sometimes erupts with hot lava"
 	},
 	{
 		"word": "tornado",
-		"clue": "竜巻"
+		"clue": "竜巻",
+		"clue_en": "a violent spinning wind shaped like a funnel"
 	},
 	{
 		"word": "generous",
-		"clue": "気前がよい"
+		"clue": "気前がよい",
+		"clue_en": "happy to give money or help to others"
 	},
 	{
 		"word": "sincere",
-		"clue": "誠実な"
+		"clue": "誠実な",
+		"clue_en": "honest and meaning what you say"
 	},
 	{
 		"word": "crowded",
-		"clue": "混雑した"
+		"clue": "混雑した",
+		"clue_en": "full of too many people or things"
 	},
 	{
 		"word": "elderly",
-		"clue": "高齢の"
+		"clue": "高齢の",
+		"clue_en": "old, usually past retirement age"
 	},
 	{
 		"word": "bizarre",
-		"clue": "奇妙な"
+		"clue": "奇妙な",
+		"clue_en": "very strange and unusual"
 	},
 	{
 		"word": "vivid",
-		"clue": "鮮明な"
+		"clue": "鮮明な",
+		"clue_en": "very bright and clear with strong colors or images"
 	},
 	{
 		"word": "subtle",
-		"clue": "微妙な"
+		"clue": "微妙な",
+		"clue_en": "small and hard to notice"
 	},
 	{
 		"word": "modest",
-		"clue": "控えめな"
+		"clue": "控えめな",
+		"clue_en": "not proud and not showing off about yourself"
 	},
 	{
 		"word": "awkward",
-		"clue": "気まずい"
+		"clue": "気まずい",
+		"clue_en": "making you feel embarrassed or uncomfortable"
 	}
 ]

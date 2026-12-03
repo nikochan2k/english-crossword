@@ -1,710 +1,887 @@
 [
 	{
 		"word": "anxious",
-		"clue": "心配で落ち着かない"
+		"clue": "心配で落ち着かない",
+		"clue_en": "worried and unable to relax"
 	},
 	{
 		"word": "furious",
-		"clue": "激しく怒る"
+		"clue": "激しく怒る",
+		"clue_en": "extremely angry"
 	},
 	{
 		"word": "jealous",
-		"clue": "ねたむ、うらやましい"
+		"clue": "ねたむ、うらやましい",
+		"clue_en": "feeling angry that someone else has what you want"
 	},
 	{
 		"word": "curious",
-		"clue": "知りたがる、好奇心"
+		"clue": "知りたがる、好奇心",
+		"clue_en": "eager to know or learn about something"
 	},
 	{
 		"word": "lonely",
-		"clue": "ひとりぼっちで寂しい"
+		"clue": "ひとりぼっちで寂しい",
+		"clue_en": "sad because you have no one to be with"
 	},
 	{
 		"word": "nervous",
-		"clue": "緊張している"
+		"clue": "緊張している",
+		"clue_en": "feeling tense and afraid about something"
 	},
 	{
 		"word": "grateful",
-		"clue": "感謝している"
+		"clue": "感謝している",
+		"clue_en": "feeling thankful for kindness received"
 	},
 	{
 		"word": "ashamed",
-		"clue": "恥ずかしく思う"
+		"clue": "恥ずかしく思う",
+		"clue_en": "feeling bad about something wrong you did"
 	},
 	{
 		"word": "relieved",
-		"clue": "ほっとした"
+		"clue": "ほっとした",
+		"clue_en": "happy that a worry or problem has ended"
 	},
 	{
 		"word": "thrilled",
-		"clue": "わくわくした"
+		"clue": "わくわくした",
+		"clue_en": "very happy and excited"
 	},
 	{
 		"word": "bored",
-		"clue": "退屈している"
+		"clue": "退屈している",
+		"clue_en": "tired and uninterested because nothing is happening"
 	},
 	{
 		"word": "sympathy",
-		"clue": "同情、思いやり"
+		"clue": "同情、思いやり",
+		"clue_en": "feeling of sorrow for someone's trouble"
 	},
 	{
 		"word": "storm",
-		"clue": "暴風雨"
+		"clue": "暴風雨",
+		"clue_en": "bad weather with heavy rain and strong winds"
 	},
 	{
 		"word": "drought",
-		"clue": "日照り、干ばつ"
+		"clue": "日照り、干ばつ",
+		"clue_en": "long period with little or no rain"
 	},
 	{
 		"word": "humid",
-		"clue": "湿気の多い"
+		"clue": "湿気の多い",
+		"clue_en": "air full of water vapor that feels damp"
 	},
 	{
 		"word": "thunder",
-		"clue": "雷鳴"
+		"clue": "雷鳴",
+		"clue_en": "loud noise that follows a flash of lightning"
 	},
 	{
 		"word": "breeze",
-		"clue": "そよ風"
+		"clue": "そよ風",
+		"clue_en": "a light, gentle wind"
 	},
 	{
 		"word": "frost",
-		"clue": "霜"
+		"clue": "霜",
+		"clue_en": "thin white ice that forms on cold surfaces"
 	},
 	{
 		"word": "typhoon",
-		"clue": "台風"
+		"clue": "台風",
+		"clue_en": "a huge tropical storm in the western Pacific"
 	},
 	{
 		"word": "flood",
-		"clue": "洪水"
+		"clue": "洪水",
+		"clue_en": "a large amount of water covering dry land"
 	},
 	{
 		"word": "blizzard",
-		"clue": "吹雪"
+		"clue": "吹雪",
+		"clue_en": "a heavy snowstorm with strong winds"
 	},
 	{
 		"word": "lecture",
-		"clue": "講義"
+		"clue": "講義",
+		"clue_en": "a talk given to teach a group"
 	},
 	{
 		"word": "semester",
-		"clue": "学期"
+		"clue": "学期",
+		"clue_en": "half of a school year, about four months"
 	},
 	{
 		"word": "tuition",
-		"clue": "授業料"
+		"clue": "授業料",
+		"clue_en": "money paid for classes at a school"
 	},
 	{
 		"word": "campus",
-		"clue": "大学の構内"
+		"clue": "大学の構内",
+		"clue_en": "the grounds and buildings of a college"
 	},
 	{
 		"word": "essay",
-		"clue": "小論文、随筆"
+		"clue": "小論文、随筆",
+		"clue_en": "a short piece of writing about one topic"
 	},
 	{
 		"word": "scholar",
-		"clue": "学者"
+		"clue": "学者",
+		"clue_en": "a person who studies a subject deeply"
 	},
 	{
 		"word": "textbook",
-		"clue": "教科書"
+		"clue": "教科書",
+		"clue_en": "book used for studying a subject in school"
 	},
 	{
 		"word": "graduate",
-		"clue": "卒業する"
+		"clue": "卒業する",
+		"clue_en": "to complete a course and receive a diploma"
 	},
 	{
 		"word": "forest",
-		"clue": "森林"
+		"clue": "森林",
+		"clue_en": "a large area thickly covered with trees"
 	},
 	{
 		"word": "glacier",
-		"clue": "氷河"
+		"clue": "氷河",
+		"clue_en": "huge slow-moving mass of ice on land"
 	},
 	{
 		"word": "volcano",
-		"clue": "火山"
+		"clue": "火山",
+		"clue_en": "a mountain that erupts with hot melted rock"
 	},
 	{
 		"word": "canyon",
-		"clue": "峡谷"
+		"clue": "峡谷",
+		"clue_en": "a deep valley with steep sides, cut by a river"
 	},
 	{
 		"word": "meadow",
-		"clue": "草原"
+		"clue": "草原",
+		"clue_en": "a field covered with grass and wildflowers"
 	},
 	{
 		"word": "pollen",
-		"clue": "花粉"
+		"clue": "花粉",
+		"clue_en": "fine powder from flowers that plants spread"
 	},
 	{
 		"word": "wetland",
-		"clue": "湿地"
+		"clue": "湿地",
+		"clue_en": "a marsh or swamp that is often flooded"
 	},
 	{
 		"word": "desert",
-		"clue": "砂漠"
+		"clue": "砂漠",
+		"clue_en": "a dry sandy area with little rain"
 	},
 	{
 		"word": "species",
-		"clue": "生物の種"
+		"clue": "生物の種",
+		"clue_en": "a group of living things that can breed together"
 	},
 	{
 		"word": "toxic",
-		"clue": "有毒な"
+		"clue": "有毒な",
+		"clue_en": "poisonous and harmful to living things"
 	},
 	{
 		"word": "recycle",
-		"clue": "再利用する"
+		"clue": "再利用する",
+		"clue_en": "process used items so they can be used again"
 	},
 	{
 		"word": "emission",
-		"clue": "排出、排ガス"
+		"clue": "排出、排ガス",
+		"clue_en": "gas or substance released into the air"
 	},
 	{
 		"word": "carbon",
-		"clue": "炭素"
+		"clue": "炭素",
+		"clue_en": "chemical element found in coal and diamonds"
 	},
 	{
 		"word": "fossil",
-		"clue": "化石、化石燃料"
+		"clue": "化石、化石燃料",
+		"clue_en": "remains of ancient plants or animals in rock"
 	},
 	{
 		"word": "landfill",
-		"clue": "埋め立て地"
+		"clue": "埋め立て地",
+		"clue_en": "site where garbage is buried under soil"
 	},
 	{
 		"word": "habitat",
-		"clue": "生息地"
+		"clue": "生息地",
+		"clue_en": "the natural home of an animal or plant"
 	},
 	{
 		"word": "ecology",
-		"clue": "生態系、生態学"
+		"clue": "生態系、生態学",
+		"clue_en": "the study of living things and their environment"
 	},
 	{
 		"word": "erosion",
-		"clue": "浸食"
+		"clue": "浸食",
+		"clue_en": "gradual wearing away of land by water or wind"
 	},
 	{
 		"word": "extinct",
-		"clue": "絶滅した"
+		"clue": "絶滅した",
+		"clue_en": "of a species that has died out completely"
 	},
 	{
 		"word": "conserve",
-		"clue": "保全する"
+		"clue": "保全する",
+		"clue_en": "to protect nature and use resources carefully"
 	},
 	{
 		"word": "climate",
-		"clue": "気候"
+		"clue": "気候",
+		"clue_en": "usual weather pattern of a region over years"
 	},
 	{
 		"word": "software",
-		"clue": "プログラム類"
+		"clue": "プログラム類",
+		"clue_en": "instructions that tell a computer what to do"
 	},
 	{
 		"word": "hardware",
-		"clue": "コンピュータの機械部分"
+		"clue": "コンピュータの機械部分",
+		"clue_en": "physical parts of a computer"
 	},
 	{
 		"word": "network",
-		"clue": "通信網"
+		"clue": "通信網",
+		"clue_en": "a system of connected computers or people"
 	},
 	{
 		"word": "robot",
-		"clue": "自動で動く機械"
+		"clue": "自動で動く機械",
+		"clue_en": "a machine that can do tasks automatically"
 	},
 	{
 		"word": "sensor",
-		"clue": "感知装置"
+		"clue": "感知装置",
+		"clue_en": "a device that detects heat, light, or motion"
 	},
 	{
 		"word": "battery",
-		"clue": "電池"
+		"clue": "電池",
+		"clue_en": "device that stores electricity for use"
 	},
 	{
 		"word": "charger",
-		"clue": "充電器"
+		"clue": "充電器",
+		"clue_en": "a device used to refill batteries"
 	},
 	{
 		"word": "database",
-		"clue": "データ保管庫"
+		"clue": "データ保管庫",
+		"clue_en": "organized collection of stored information on a computer"
 	},
 	{
 		"word": "internet",
-		"clue": "世界規模の通信網"
+		"clue": "世界規模の通信網",
+		"clue_en": "a worldwide system connecting computers"
 	},
 	{
 		"word": "wireless",
-		"clue": "無線の"
+		"clue": "無線の",
+		"clue_en": "connected without using cables or wires"
 	},
 	{
 		"word": "digital",
-		"clue": "数値で情報を表す"
+		"clue": "数値で情報を表す",
+		"clue_en": "using numbers to represent information"
 	},
 	{
 		"word": "encrypt",
-		"clue": "暗号化する"
+		"clue": "暗号化する",
+		"clue_en": "convert information into a secret code"
 	},
 	{
 		"word": "gadget",
-		"clue": "小型の便利な機器"
+		"clue": "小型の便利な機器",
+		"clue_en": "a small clever tool, often electronic"
 	},
 	{
 		"word": "engine",
-		"clue": "動力を生む機関"
+		"clue": "動力を生む機関",
+		"clue_en": "a machine that produces power to move something"
 	},
 	{
 		"word": "election",
-		"clue": "選挙"
+		"clue": "選挙",
+		"clue_en": "an event where people vote to choose a leader"
 	},
 	{
 		"word": "census",
-		"clue": "国勢調査"
+		"clue": "国勢調査",
+		"clue_en": "official count of a country's population"
 	},
 	{
 		"word": "customs",
-		"clue": "慣習、税関"
+		"clue": "慣習、税関",
+		"clue_en": "traditions and habits of a society"
 	},
 	{
 		"word": "economy",
-		"clue": "経済"
+		"clue": "経済",
+		"clue_en": "the system of money, trade, and jobs in a country"
 	},
 	{
 		"word": "welfare",
-		"clue": "福祉"
+		"clue": "福祉",
+		"clue_en": "government support for people in need"
 	},
 	{
 		"word": "poverty",
-		"clue": "貧困"
+		"clue": "貧困",
+		"clue_en": "state of having very little money"
 	},
 	{
 		"word": "citizen",
-		"clue": "市民"
+		"clue": "市民",
+		"clue_en": "legal member of a country or city"
 	},
 	{
 		"word": "crime",
-		"clue": "犯罪"
+		"clue": "犯罪",
+		"clue_en": "action that breaks the law"
 	},
 	{
 		"word": "refugee",
-		"clue": "難民"
+		"clue": "難民",
+		"clue_en": "a person who flees home because of war"
 	},
 	{
 		"word": "budget",
-		"clue": "予算"
+		"clue": "予算",
+		"clue_en": "plan for how much money to spend"
 	},
 	{
 		"word": "policy",
-		"clue": "政策"
+		"clue": "政策",
+		"clue_en": "official plan of action adopted by a government"
 	},
 	{
 		"word": "export",
-		"clue": "輸出する"
+		"clue": "輸出する",
+		"clue_en": "to send goods to another country for sale"
 	},
 	{
 		"word": "industry",
-		"clue": "産業"
+		"clue": "産業",
+		"clue_en": "businesses that make goods or provide services in one field"
 	},
 	{
 		"word": "factory",
-		"clue": "工場"
+		"clue": "工場",
+		"clue_en": "building where goods are made by machines"
 	},
 	{
 		"word": "consumer",
-		"clue": "消費者"
+		"clue": "消費者",
+		"clue_en": "person who buys goods or services for personal use"
 	},
 	{
 		"word": "merchant",
-		"clue": "商人"
+		"clue": "商人",
+		"clue_en": "person who buys and sells goods for profit"
 	},
 	{
 		"word": "energy",
-		"clue": "力、活力"
+		"clue": "力、活力",
+		"clue_en": "strength or power to do things; vigor"
 	},
 	{
 		"word": "vehicle",
-		"clue": "乗り物"
+		"clue": "乗り物",
+		"clue_en": "machine used to carry people or goods, like a car"
 	},
 	{
 		"word": "program",
-		"clue": "番組、計画"
+		"clue": "番組、計画",
+		"clue_en": "a TV or radio show; also a plan"
 	},
 	{
 		"word": "signal",
-		"clue": "信号"
+		"clue": "信号",
+		"clue_en": "a light that tells drivers when to stop or go"
 	},
 	{
 		"word": "medicine",
-		"clue": "薬、医学"
+		"clue": "薬、医学",
+		"clue_en": "a substance used to treat illness"
 	},
 	{
 		"word": "disease",
-		"clue": "病気"
+		"clue": "病気",
+		"clue_en": "illness caused by infection or a problem in the body"
 	},
 	{
 		"word": "vaccine",
-		"clue": "予防接種の薬"
+		"clue": "予防接種の薬",
+		"clue_en": "substance given to prevent a specific disease"
 	},
 	{
 		"word": "hospital",
-		"clue": "病院"
+		"clue": "病院",
+		"clue_en": "place where sick or injured people receive medical care"
 	},
 	{
 		"word": "surgeon",
-		"clue": "外科医"
+		"clue": "外科医",
+		"clue_en": "doctor who performs operations"
 	},
 	{
 		"word": "nurse",
-		"clue": "看護師"
+		"clue": "看護師",
+		"clue_en": "person who cares for sick people, often under a doctor"
 	},
 	{
 		"word": "patient",
-		"clue": "患者"
+		"clue": "患者",
+		"clue_en": "a person who is treated by a doctor"
 	},
 	{
 		"word": "symptom",
-		"clue": "症状"
+		"clue": "症状",
+		"clue_en": "sign of illness felt or seen in a patient"
 	},
 	{
 		"word": "injury",
-		"clue": "負傷"
+		"clue": "負傷",
+		"clue_en": "physical harm to the body"
 	},
 	{
 		"word": "weather",
-		"clue": "天気"
+		"clue": "天気",
+		"clue_en": "conditions outside such as rain, wind, and temperature"
 	},
 	{
 		"word": "quake",
-		"clue": "地震"
+		"clue": "地震",
+		"clue_en": "sudden shaking of the ground"
 	},
 	{
 		"word": "eruption",
-		"clue": "噴火"
+		"clue": "噴火",
+		"clue_en": "sudden burst of lava and ash from a volcano"
 	},
 	{
 		"word": "ocean",
-		"clue": "海洋"
+		"clue": "海洋",
+		"clue_en": "huge body of salt water covering most of earth"
 	},
 	{
 		"word": "fuel",
-		"clue": "燃料"
+		"clue": "燃料",
+		"clue_en": "substance burned to produce heat or power"
 	},
 	{
 		"word": "solar",
-		"clue": "太陽の"
+		"clue": "太陽の",
+		"clue_en": "of or from the sun"
 	},
 	{
 		"word": "turbine",
-		"clue": "羽根車で動く原動機"
+		"clue": "羽根車で動く原動機",
+		"clue_en": "machine turned by flowing water, steam, or wind"
 	},
 	{
 		"word": "nuclear",
-		"clue": "原子力の"
+		"clue": "原子力の",
+		"clue_en": "of atomic energy from splitting atoms"
 	},
 	{
 		"word": "oxygen",
-		"clue": "酸素"
+		"clue": "酸素",
+		"clue_en": "a gas in air that living things need to breathe"
 	},
 	{
 		"word": "ozone",
-		"clue": "紫外線を防ぐ層の気体"
+		"clue": "紫外線を防ぐ層の気体",
+		"clue_en": "gas layer that blocks harmful ultraviolet rays"
 	},
 	{
 		"word": "waste",
-		"clue": "廃棄物"
+		"clue": "廃棄物",
+		"clue_en": "unwanted materials that are thrown away"
 	},
 	{
 		"word": "plastic",
-		"clue": "石油から作る合成樹脂"
+		"clue": "石油から作る合成樹脂",
+		"clue_en": "light, strong synthetic material made from oil"
 	},
 	{
 		"word": "resource",
-		"clue": "資源"
+		"clue": "資源",
+		"clue_en": "something useful or valuable that a country or person has"
 	},
 	{
 		"word": "sustain",
-		"clue": "持続させる"
+		"clue": "持続させる",
+		"clue_en": "keep something going for a long time"
 	},
 	{
 		"word": "culture",
-		"clue": "文化"
+		"clue": "文化",
+		"clue_en": "the beliefs, arts, and way of life of a people"
 	},
 	{
 		"word": "religion",
-		"clue": "宗教"
+		"clue": "宗教",
+		"clue_en": "belief in a god or gods and related practices"
 	},
 	{
 		"word": "ethnic",
-		"clue": "民族の"
+		"clue": "民族の",
+		"clue_en": "relating to a group with a shared background"
 	},
 	{
 		"word": "income",
-		"clue": "収入"
+		"clue": "収入",
+		"clue_en": "money a person receives from work or investments"
 	},
 	{
 		"word": "profit",
-		"clue": "利益"
+		"clue": "利益",
+		"clue_en": "money gained after expenses are paid"
 	},
 	{
 		"word": "market",
-		"clue": "市場"
+		"clue": "市場",
+		"clue_en": "place where goods are bought and sold"
 	},
 	{
 		"word": "tariff",
-		"clue": "関税"
+		"clue": "関税",
+		"clue_en": "tax charged on imported goods"
 	},
 	{
 		"word": "tunnel",
-		"clue": "山や地下を通る穴"
+		"clue": "山や地下を通る穴",
+		"clue_en": "passage dug through a mountain or under the ground"
 	},
 	{
 		"word": "traffic",
-		"clue": "交通"
+		"clue": "交通",
+		"clue_en": "vehicles moving along roads"
 	},
 	{
 		"word": "pilot",
-		"clue": "操縦士"
+		"clue": "操縦士",
+		"clue_en": "person who flies an aircraft"
 	},
 	{
 		"word": "arrival",
-		"clue": "到着"
+		"clue": "到着",
+		"clue_en": "the moment when someone reaches a place"
 	},
 	{
 		"word": "luggage",
-		"clue": "手荷物"
+		"clue": "手荷物",
+		"clue_en": "bags and suitcases carried when traveling"
 	},
 	{
 		"word": "ticket",
-		"clue": "切符"
+		"clue": "切符",
+		"clue_en": "small paper or card that allows entry or travel"
 	},
 	{
 		"word": "journey",
-		"clue": "旅"
+		"clue": "旅",
+		"clue_en": "a trip from one place to another"
 	},
 	{
 		"word": "tourist",
-		"clue": "観光客"
+		"clue": "観光客",
+		"clue_en": "a person who travels for fun to see places"
 	},
 	{
 		"word": "heritage",
-		"clue": "遺産"
+		"clue": "遺産",
+		"clue_en": "traditions and buildings passed down from the past"
 	},
 	{
 		"word": "monument",
-		"clue": "記念碑"
+		"clue": "記念碑",
+		"clue_en": "statue or building honoring a person or event"
 	},
 	{
 		"word": "museum",
-		"clue": "博物館"
+		"clue": "博物館",
+		"clue_en": "a building where old and valuable objects are shown"
 	},
 	{
 		"word": "gallery",
-		"clue": "画廊"
+		"clue": "画廊",
+		"clue_en": "a place where paintings are shown to the public"
 	},
 	{
 		"word": "painter",
-		"clue": "画家"
+		"clue": "画家",
+		"clue_en": "a person who makes pictures with colors"
 	},
 	{
 		"word": "novel",
-		"clue": "小説"
+		"clue": "小説",
+		"clue_en": "a long written story about imagined people and events"
 	},
 	{
 		"word": "theater",
-		"clue": "劇場"
+		"clue": "劇場",
+		"clue_en": "building where plays and shows are performed"
 	},
 	{
 		"word": "melody",
-		"clue": "旋律"
+		"clue": "旋律",
+		"clue_en": "series of musical notes forming a tune"
 	},
 	{
 		"word": "audience",
-		"clue": "観客"
+		"clue": "観客",
+		"clue_en": "people watching or listening to a show"
 	},
 	{
 		"word": "diploma",
-		"clue": "卒業証書"
+		"clue": "卒業証書",
+		"clue_en": "an official paper a school gives after finishing"
 	},
 	{
 		"word": "library",
-		"clue": "図書館"
+		"clue": "図書館",
+		"clue_en": "building where books are kept for people to borrow"
 	},
 	{
 		"word": "glossary",
-		"clue": "用語集"
+		"clue": "用語集",
+		"clue_en": "list of special terms with their meanings"
 	},
 	{
 		"word": "surgery",
-		"clue": "体を切って行う治療"
+		"clue": "体を切って行う治療",
+		"clue_en": "medical treatment by cutting open the body"
 	},
 	{
 		"word": "hygiene",
-		"clue": "清潔を保つこと"
+		"clue": "清潔を保つこと",
+		"clue_en": "practices that keep you clean and healthy"
 	},
 	{
 		"word": "therapy",
-		"clue": "病気や障害の治療"
+		"clue": "病気や障害の治療",
+		"clue_en": "treatment to cure an illness or disorder"
 	},
 	{
 		"word": "fatigue",
-		"clue": "心身の疲れ"
+		"clue": "心身の疲れ",
+		"clue_en": "extreme tiredness of body or mind"
 	},
 	{
 		"word": "allergy",
-		"clue": "特定物質への過敏反応"
+		"clue": "特定物質への過敏反応",
+		"clue_en": "a harmful reaction of the body to certain substances"
 	},
 	{
 		"word": "diet",
-		"clue": "日々の食事内容"
+		"clue": "日々の食事内容",
+		"clue_en": "the food that a person usually eats"
 	},
 	{
 		"word": "remedy",
-		"clue": "病気を治す手段"
+		"clue": "病気を治す手段",
+		"clue_en": "something that cures an illness or problem"
 	},
 	{
 		"word": "wound",
-		"clue": "体の受けた傷"
+		"clue": "体の受けた傷",
+		"clue_en": "injury where skin or flesh is cut or broken"
 	},
 	{
 		"word": "cure",
-		"clue": "病気を治すこと"
+		"clue": "病気を治すこと",
+		"clue_en": "a treatment that makes a sick person well"
 	},
 	{
 		"word": "molecule",
-		"clue": "物質を構成する最小単位"
+		"clue": "物質を構成する最小単位",
+		"clue_en": "the smallest unit of a substance keeping its properties"
 	},
 	{
 		"word": "particle",
-		"clue": "非常に小さな粒"
+		"clue": "非常に小さな粒",
+		"clue_en": "very small piece of matter"
 	},
 	{
 		"word": "gravity",
-		"clue": "物体を引き寄せる力"
+		"clue": "物体を引き寄せる力",
+		"clue_en": "force that pulls objects toward each other"
 	},
 	{
 		"word": "friction",
-		"clue": "物体同士の擦れる抵抗"
+		"clue": "物体同士の擦れる抵抗",
+		"clue_en": "force that resists one object moving over another"
 	},
 	{
 		"word": "electron",
-		"clue": "原子内の負の粒子"
+		"clue": "原子内の負の粒子",
+		"clue_en": "tiny negatively charged piece inside an atom"
 	},
 	{
 		"word": "element",
-		"clue": "物質を構成する基本成分"
+		"clue": "物質を構成する基本成分",
+		"clue_en": "a pure substance made of one kind of atom"
 	},
 	{
 		"word": "theory",
-		"clue": "理屈による仮説体系"
+		"clue": "理屈による仮説体系",
+		"clue_en": "system of ideas explaining facts through reasoning"
 	},
 	{
 		"word": "mineral",
-		"clue": "自然界の無機結晶"
+		"clue": "自然界の無機結晶",
+		"clue_en": "natural solid substance found in rock or earth"
 	},
 	{
 		"word": "crystal",
-		"clue": "規則的に並んだ固体"
+		"clue": "規則的に並んだ固体",
+		"clue_en": "solid with atoms arranged in an orderly pattern"
 	},
 	{
 		"word": "orbit",
-		"clue": "天体の回る道筋"
+		"clue": "天体の回る道筋",
+		"clue_en": "curved path of an object circling a planet or star"
 	},
 	{
 		"word": "density",
-		"clue": "単位体積あたりの質量"
+		"clue": "単位体積あたりの質量",
+		"clue_en": "amount of mass in a given volume"
 	},
 	{
 		"word": "velocity",
-		"clue": "速さと向きをもつ量"
+		"clue": "速さと向きをもつ量",
+		"clue_en": "speed of something in a particular direction"
 	},
 	{
 		"word": "sewage",
-		"clue": "生活排水や汚水"
+		"clue": "生活排水や汚水",
+		"clue_en": "waste water and dirty liquid from homes and factories"
 	},
 	{
 		"word": "circuit",
-		"clue": "電流が流れる経路"
+		"clue": "電流が流れる経路",
+		"clue_en": "a closed path that electric current flows through"
 	},
 	{
 		"word": "module",
-		"clue": "機能単位の部品"
+		"clue": "機能単位の部品",
+		"clue_en": "separate unit that forms part of a larger system"
 	},
 	{
 		"word": "protocol",
-		"clue": "通信の決まりごと"
+		"clue": "通信の決まりごと",
+		"clue_en": "set of rules for sending data between computers"
 	},
 	{
 		"word": "storage",
-		"clue": "データを蓄える装置"
+		"clue": "データを蓄える装置",
+		"clue_en": "device or space used for keeping data or items"
 	},
 	{
 		"word": "antenna",
-		"clue": "電波を送受信する装置"
+		"clue": "電波を送受信する装置",
+		"clue_en": "metal device that sends and receives radio waves"
 	},
 	{
 		"word": "device",
-		"clue": "特定機能を持つ道具"
+		"clue": "特定機能を持つ道具",
+		"clue_en": "tool made for a specific function"
 	},
 	{
 		"word": "invent",
-		"clue": "新しい物を考え出す"
+		"clue": "新しい物を考え出す",
+		"clue_en": "create something new that did not exist before"
 	},
 	{
 		"word": "deficit",
-		"clue": "支出が収入を上回ること"
+		"clue": "支出が収入を上回ること",
+		"clue_en": "amount by which spending is more than income"
 	},
 	{
 		"word": "surplus",
-		"clue": "余った分"
+		"clue": "余った分",
+		"clue_en": "amount left over after needs are met"
 	},
 	{
 		"word": "import",
-		"clue": "国外から商品を取り入れる"
+		"clue": "国外から商品を取り入れる",
+		"clue_en": "to bring goods into a country from abroad"
 	},
 	{
 		"word": "tax",
-		"clue": "国や自治体に納める金"
+		"clue": "国や自治体に納める金",
+		"clue_en": "money people must pay to the government"
 	},
 	{
 		"word": "wage",
-		"clue": "働いた対価として受け取る金"
+		"clue": "働いた対価として受け取る金",
+		"clue_en": "money paid to workers for their work"
 	},
 	{
 		"word": "labor",
-		"clue": "仕事をすること"
+		"clue": "仕事をすること",
+		"clue_en": "hard work, especially physical work"
 	},
 	{
 		"word": "scarce",
-		"clue": "数が少なく手に入りにくい"
+		"clue": "数が少なく手に入りにくい",
+		"clue_en": "hard to find; not enough in supply"
 	},
 	{
 		"word": "reform",
-		"clue": "制度を改めること"
+		"clue": "制度を改めること",
+		"clue_en": "change made to improve a system"
 	},
 	{
 		"word": "treaty",
-		"clue": "国同士の取り決め"
+		"clue": "国同士の取り決め",
+		"clue_en": "a formal agreement between countries"
 	},
 	{
 		"word": "famine",
-		"clue": "食糧不足による大飢饉"
+		"clue": "食糧不足による大飢饉",
+		"clue_en": "a time when many people lack food"
 	},
 	{
 		"word": "hesitate",
-		"clue": "決断を迷う"
+		"clue": "決断を迷う",
+		"clue_en": "to pause before deciding or acting"
 	},
 	{
 		"word": "modest",
-		"clue": "控えめで出しゃばらない"
+		"clue": "控えめで出しゃばらない",
+		"clue_en": "not proud or boastful about your abilities"
 	},
 	{
 		"word": "stubborn",
-		"clue": "自分の考えを曲げない"
+		"clue": "自分の考えを曲げない",
+		"clue_en": "refusing to change one's opinion or behavior"
 	},
 	{
 		"word": "evidence",
-		"clue": "事実を裏づける材料"
+		"clue": "事実を裏づける材料",
+		"clue_en": "facts that prove something is true"
 	}
 ]

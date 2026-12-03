@@ -2,11 +2,13 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { Board } from "./Board";
 import { cellOf } from "./csv";
 import { Keyboard } from "./Keyboard";
-import type { Dir, Entry, Hint, Puzzle } from "./types";
+import type { Dir, Entry, Hint, Mode, Puzzle } from "./types";
 import { btnSmall, panel } from "./ui";
 
 type Props = {
 	puzzle: Puzzle;
+	/** ヒントの言語 */
+	mode: Mode;
 	/** クリアした瞬間に一度だけ呼ばれる */
 	onClear: (puzzleId: string) => void;
 	onQuit: () => void;
@@ -29,7 +31,7 @@ const speak = (word: string) => {
 	speechSynthesis.speak(u);
 };
 
-export function Game({ puzzle, onClear, onQuit, onNext }: Props) {
+export function Game({ puzzle, mode, onClear, onQuit, onNext }: Props) {
 	const [letters, setLetters] = useState(() =>
 		puzzle.solution.map((line) => line.map(() => "")),
 	);
@@ -231,9 +233,12 @@ export function Game({ puzzle, onClear, onQuit, onNext }: Props) {
 								{active.no}
 								{active.dir === "A" ? "→" : "↓"}
 							</span>
-							{active.clue}
+							{/* 英語ヒントが未設定の単語は日本語ヒントで代用 */}
+							{(mode === "en" && active.clueEn) || active.clue}
 							<span className="ml-1 text-xs text-muted">
-								({active.word.length}文字)
+								{mode === "en"
+									? `(${active.word.length} letters)`
+									: `(${active.word.length}文字)`}
 							</span>
 						</>
 					) : (

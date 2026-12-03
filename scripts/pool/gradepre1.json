@@ -1,678 +1,847 @@
 [
 	{
 		"word": "debt",
-		"clue": "借金"
+		"clue": "借金",
+		"clue_en": "money owed to a lender"
 	},
 	{
 		"word": "tariff",
-		"clue": "関税"
+		"clue": "関税",
+		"clue_en": "tax on goods brought across a border"
 	},
 	{
 		"word": "slump",
-		"clue": "不況"
+		"clue": "不況",
+		"clue_en": "a sharp fall in business or the economy"
 	},
 	{
 		"word": "profit",
-		"clue": "利益"
+		"clue": "利益",
+		"clue_en": "money gained after costs are paid"
 	},
 	{
 		"word": "budget",
-		"clue": "予算"
+		"clue": "予算",
+		"clue_en": "a plan for how much money to spend"
 	},
 	{
 		"word": "import",
-		"clue": "輸入"
+		"clue": "輸入",
+		"clue_en": "a product brought into a country from abroad"
 	},
 	{
 		"word": "wage",
-		"clue": "賃金"
+		"clue": "賃金",
+		"clue_en": "money paid regularly for work done"
 	},
 	{
 		"word": "reform",
-		"clue": "改革"
+		"clue": "改革",
+		"clue_en": "a change made to improve a system"
 	},
 	{
 		"word": "freedom",
-		"clue": "自由"
+		"clue": "自由",
+		"clue_en": "the power to act without restraint or control"
 	},
 	{
 		"word": "justice",
-		"clue": "正義、司法"
+		"clue": "正義、司法",
+		"clue_en": "fair treatment under law; the legal system"
 	},
 	{
 		"word": "heritage",
-		"clue": "遺産"
+		"clue": "遺産",
+		"clue_en": "traditions and buildings handed down from the past"
 	},
 	{
 		"word": "culture",
-		"clue": "文化"
+		"clue": "文化",
+		"clue_en": "the customs, arts and beliefs of a society"
 	},
 	{
 		"word": "novel",
-		"clue": "小説"
+		"clue": "小説",
+		"clue_en": "a long fictional story in a book"
 	},
 	{
 		"word": "museum",
-		"clue": "博物館"
+		"clue": "博物館",
+		"clue_en": "a building where art or historical objects are displayed"
 	},
 	{
 		"word": "sculpt",
-		"clue": "彫刻する"
+		"clue": "彫刻する",
+		"clue_en": "to shape stone, wood or clay into art"
 	},
 	{
 		"word": "harmony",
-		"clue": "調和"
+		"clue": "調和",
+		"clue_en": "peaceful agreement among people or groups"
 	},
 	{
 		"word": "genre",
-		"clue": "作品の種類・分野"
+		"clue": "作品の種類・分野",
+		"clue_en": "a category of art, music or literature"
 	},
 	{
 		"word": "hobby",
-		"clue": "趣味"
+		"clue": "趣味",
+		"clue_en": "an activity done for fun in free time"
 	},
 	{
 		"word": "leisure",
-		"clue": "余暇"
+		"clue": "余暇",
+		"clue_en": "free time when one is not working"
 	},
 	{
 		"word": "pastime",
-		"clue": "娯楽"
+		"clue": "娯楽",
+		"clue_en": "activity done for fun in one's spare time"
 	},
 	{
 		"word": "vaccine",
-		"clue": "予防接種の薬"
+		"clue": "予防接種の薬",
+		"clue_en": "medicine given to prevent a disease"
 	},
 	{
 		"word": "symptom",
-		"clue": "症状"
+		"clue": "症状",
+		"clue_en": "sign of illness felt or noticed in the body"
 	},
 	{
 		"word": "fatigue",
-		"clue": "疲労"
+		"clue": "疲労",
+		"clue_en": "extreme tiredness caused by hard work or illness"
 	},
 	{
 		"word": "insomnia",
-		"clue": "不眠症"
+		"clue": "不眠症",
+		"clue_en": "a condition of being unable to sleep"
 	},
 	{
 		"word": "immunity",
-		"clue": "免疫"
+		"clue": "免疫",
+		"clue_en": "body's ability to resist disease"
 	},
 	{
 		"word": "nutrient",
-		"clue": "栄養素"
+		"clue": "栄養素",
+		"clue_en": "substance a living thing needs to grow"
 	},
 	{
 		"word": "calorie",
-		"clue": "食べ物の熱量の単位"
+		"clue": "食べ物の熱量の単位",
+		"clue_en": "unit measuring the energy in food"
 	},
 	{
 		"word": "protein",
-		"clue": "たんぱく質"
+		"clue": "たんぱく質",
+		"clue_en": "substance in meat and beans that builds muscle"
 	},
 	{
 		"word": "cuisine",
-		"clue": "料理"
+		"clue": "料理",
+		"clue_en": "style of cooking characteristic of a country or region"
 	},
 	{
 		"word": "flavor",
-		"clue": "風味"
+		"clue": "風味",
+		"clue_en": "the taste of food or drink"
 	},
 	{
 		"word": "aroma",
-		"clue": "香り"
+		"clue": "香り",
+		"clue_en": "a pleasant smell"
 	},
 	{
 		"word": "texture",
-		"clue": "食感"
+		"clue": "食感",
+		"clue_en": "the way a surface feels to touch"
 	},
 	{
 		"word": "harvest",
-		"clue": "収穫"
+		"clue": "収穫",
+		"clue_en": "the gathering of ripe crops"
 	},
 	{
 		"word": "fertile",
-		"clue": "肥沃な"
+		"clue": "肥沃な",
+		"clue_en": "producing abundant crops or offspring"
 	},
 	{
 		"word": "ecology",
-		"clue": "生態系"
+		"clue": "生態系",
+		"clue_en": "the study of living things and their environment"
 	},
 	{
 		"word": "habitat",
-		"clue": "生息地"
+		"clue": "生息地",
+		"clue_en": "the natural home of a plant or animal"
 	},
 	{
 		"word": "extinct",
-		"clue": "絶滅した"
+		"clue": "絶滅した",
+		"clue_en": "no longer living; having died out entirely"
 	},
 	{
 		"word": "wildlife",
-		"clue": "野生生物"
+		"clue": "野生生物",
+		"clue_en": "animals and plants living freely in nature"
 	},
 	{
 		"word": "erosion",
-		"clue": "侵食"
+		"clue": "侵食",
+		"clue_en": "gradual wearing away of land by water or wind"
 	},
 	{
 		"word": "glacier",
-		"clue": "氷河"
+		"clue": "氷河",
+		"clue_en": "a huge slow-moving mass of ice on land"
 	},
 	{
 		"word": "fossil",
-		"clue": "化石"
+		"clue": "化石",
+		"clue_en": "remains or traces of ancient plants or animals in rock"
 	},
 	{
 		"word": "fuel",
-		"clue": "燃料"
+		"clue": "燃料",
+		"clue_en": "a material burned to produce heat or power"
 	},
 	{
 		"word": "hazard",
-		"clue": "危険"
+		"clue": "危険",
+		"clue_en": "something that may cause harm or danger"
 	},
 	{
 		"word": "disaster",
-		"clue": "災害"
+		"clue": "災害",
+		"clue_en": "a sudden event causing great damage or loss"
 	},
 	{
 		"word": "evacuate",
-		"clue": "避難する"
+		"clue": "避難する",
+		"clue_en": "to leave a dangerous place for safety"
 	},
 	{
 		"word": "tsunami",
-		"clue": "津波"
+		"clue": "津波",
+		"clue_en": "a huge sea wave caused by an earthquake"
 	},
 	{
 		"word": "volcano",
-		"clue": "火山"
+		"clue": "火山",
+		"clue_en": "mountain with an opening that erupts lava and ash"
 	},
 	{
 		"word": "galaxy",
-		"clue": "銀河"
+		"clue": "銀河",
+		"clue_en": "a huge system of billions of stars in space"
 	},
 	{
 		"word": "molecule",
-		"clue": "分子"
+		"clue": "分子",
+		"clue_en": "smallest unit of a substance made of atoms bonded together"
 	},
 	{
 		"word": "gravity",
-		"clue": "重力"
+		"clue": "重力",
+		"clue_en": "the force that pulls objects toward the earth"
 	},
 	{
 		"word": "theory",
-		"clue": "理論"
+		"clue": "理論",
+		"clue_en": "a general idea explaining how something works"
 	},
 	{
 		"word": "analysis",
-		"clue": "分析"
+		"clue": "分析",
+		"clue_en": "detailed examination of something to understand it"
 	},
 	{
 		"word": "survey",
-		"clue": "調査"
+		"clue": "調査",
+		"clue_en": "questions given to many people to gather information"
 	},
 	{
 		"word": "evidence",
-		"clue": "証拠"
+		"clue": "証拠",
+		"clue_en": "facts or objects that prove something is true"
 	},
 	{
 		"word": "scholar",
-		"clue": "学者"
+		"clue": "学者",
+		"clue_en": "a person who studies a subject in depth"
 	},
 	{
 		"word": "thesis",
-		"clue": "論文"
+		"clue": "論文",
+		"clue_en": "a long academic paper based on original research"
 	},
 	{
 		"word": "syllabus",
-		"clue": "授業計画"
+		"clue": "授業計画",
+		"clue_en": "outline of topics covered in a course"
 	},
 	{
 		"word": "mentor",
-		"clue": "指導者"
+		"clue": "指導者",
+		"clue_en": "a trusted adviser who guides a less experienced person"
 	},
 	{
 		"word": "ambition",
-		"clue": "野心"
+		"clue": "野心",
+		"clue_en": "a strong desire to achieve success or power"
 	},
 	{
 		"word": "dilemma",
-		"clue": "板ばさみ"
+		"clue": "板ばさみ",
+		"clue_en": "a difficult choice between two bad options"
 	},
 	{
 		"word": "conflict",
-		"clue": "対立"
+		"clue": "対立",
+		"clue_en": "a serious disagreement or fight between people or groups"
 	},
 	{
 		"word": "sanction",
-		"clue": "制裁"
+		"clue": "制裁",
+		"clue_en": "a penalty or restriction imposed on a nation"
 	},
 	{
 		"word": "treaty",
-		"clue": "条約"
+		"clue": "条約",
+		"clue_en": "a formal written agreement between countries"
 	},
 	{
 		"word": "diplomat",
-		"clue": "外交官"
+		"clue": "外交官",
+		"clue_en": "official who represents a country abroad"
 	},
 	{
 		"word": "refugee",
-		"clue": "難民"
+		"clue": "難民",
+		"clue_en": "person who flees home to escape war or persecution"
 	},
 	{
 		"word": "asylum",
-		"clue": "亡命"
+		"clue": "亡命",
+		"clue_en": "protection given to refugees fleeing danger"
 	},
 	{
 		"word": "election",
-		"clue": "選挙"
+		"clue": "選挙",
+		"clue_en": "formal vote to choose people for public office"
 	},
 	{
 		"word": "pledge",
-		"clue": "誓約"
+		"clue": "誓約",
+		"clue_en": "a serious promise to do something"
 	},
 	{
 		"word": "scandal",
-		"clue": "醜聞"
+		"clue": "醜聞",
+		"clue_en": "shocking event that damages a person's reputation"
 	},
 	{
 		"word": "bribe",
-		"clue": "賄賂"
+		"clue": "賄賂",
+		"clue_en": "money or a gift given secretly to get a favor"
 	},
 	{
 		"word": "verdict",
-		"clue": "評決"
+		"clue": "評決",
+		"clue_en": "a judgment decided by a jury in a trial"
 	},
 	{
 		"word": "penalty",
-		"clue": "刑罰"
+		"clue": "刑罰",
+		"clue_en": "punishment for breaking a law or rule"
 	},
 	{
 		"word": "witness",
-		"clue": "目撃者"
+		"clue": "目撃者",
+		"clue_en": "person who saw an event happen"
 	},
 	{
 		"word": "privacy",
-		"clue": "私生活"
+		"clue": "私生活",
+		"clue_en": "the state of being free from public attention"
 	},
 	{
 		"word": "pollute",
-		"clue": "汚染する"
+		"clue": "汚染する",
+		"clue_en": "make air, water, or soil dirty with harmful substances"
 	},
 	{
 		"word": "climate",
-		"clue": "気候"
+		"clue": "気候",
+		"clue_en": "the typical weather of a place over many years"
 	},
 	{
 		"word": "drought",
-		"clue": "干ばつ"
+		"clue": "干ばつ",
+		"clue_en": "long period with little or no rain"
 	},
 	{
 		"word": "famine",
-		"clue": "飢饉"
+		"clue": "飢饉",
+		"clue_en": "a period when many people starve for lack of food"
 	},
 	{
 		"word": "poverty",
-		"clue": "貧困"
+		"clue": "貧困",
+		"clue_en": "state of having little money and few possessions"
 	},
 	{
 		"word": "emission",
-		"clue": "排出"
+		"clue": "排出",
+		"clue_en": "gas or substance released into the air"
 	},
 	{
 		"word": "subsidy",
-		"clue": "政府補助金"
+		"clue": "政府補助金",
+		"clue_en": "money a government gives to help an industry"
 	},
 	{
 		"word": "deficit",
-		"clue": "財政赤字"
+		"clue": "財政赤字",
+		"clue_en": "amount by which spending is greater than income"
 	},
 	{
 		"word": "surplus",
-		"clue": "黒字"
+		"clue": "黒字",
+		"clue_en": "amount left over after needs are met"
 	},
 	{
 		"word": "merger",
-		"clue": "企業合併"
+		"clue": "企業合併",
+		"clue_en": "joining of two companies into one"
 	},
 	{
 		"word": "bankrupt",
-		"clue": "破産した"
+		"clue": "破産した",
+		"clue_en": "legally declared unable to pay one's debts"
 	},
 	{
 		"word": "invest",
-		"clue": "投資する"
+		"clue": "投資する",
+		"clue_en": "put money into a business or property to earn profit"
 	},
 	{
 		"word": "pension",
-		"clue": "年金"
+		"clue": "年金",
+		"clue_en": "regular payment received after leaving work"
 	},
 	{
 		"word": "export",
-		"clue": "輸出"
+		"clue": "輸出",
+		"clue_en": "sending goods abroad for sale"
 	},
 	{
 		"word": "trade",
-		"clue": "貿易"
+		"clue": "貿易",
+		"clue_en": "buying and selling of goods or services"
 	},
 	{
 		"word": "market",
-		"clue": "市場"
+		"clue": "市場",
+		"clue_en": "place or system where goods are bought and sold"
 	},
 	{
 		"word": "stock",
-		"clue": "株式"
+		"clue": "株式",
+		"clue_en": "share of ownership in a company, bought and sold"
 	},
 	{
 		"word": "bond",
-		"clue": "債券"
+		"clue": "債券",
+		"clue_en": "a debt certificate paying fixed interest to its holder"
 	},
 	{
 		"word": "loan",
-		"clue": "融資"
+		"clue": "融資",
+		"clue_en": "money provided by a bank, to be paid back later"
 	},
 	{
 		"word": "smog",
-		"clue": "大気汚染の霧"
+		"clue": "大気汚染の霧",
+		"clue_en": "thick, dirty haze of air over a city"
 	},
 	{
 		"word": "virus",
-		"clue": "病気を起こす微小な病原体"
+		"clue": "病気を起こす微小な病原体",
+		"clue_en": "a tiny infectious agent that causes disease"
 	},
 	{
 		"word": "genome",
-		"clue": "生物の全遺伝情報"
+		"clue": "生物の全遺伝情報",
+		"clue_en": "the full set of DNA instructions in an organism"
 	},
 	{
 		"word": "neuron",
-		"clue": "神経細胞"
+		"clue": "神経細胞",
+		"clue_en": "a cell that carries nerve signals in the brain"
 	},
 	{
 		"word": "enzyme",
-		"clue": "酵素"
+		"clue": "酵素",
+		"clue_en": "a protein that speeds up chemical reactions in living things"
 	},
 	{
 		"word": "particle",
-		"clue": "粒子"
+		"clue": "粒子",
+		"clue_en": "very small piece of matter"
 	},
 	{
 		"word": "quantum",
-		"clue": "量子"
+		"clue": "量子",
+		"clue_en": "smallest possible unit of energy in physics"
 	},
 	{
 		"word": "species",
-		"clue": "生物の種"
+		"clue": "生物の種",
+		"clue_en": "a group of living things that can breed together"
 	},
 	{
 		"word": "migrate",
-		"clue": "移住する"
+		"clue": "移住する",
+		"clue_en": "move from one country or region to live elsewhere"
 	},
 	{
 		"word": "census",
-		"clue": "国勢調査"
+		"clue": "国勢調査",
+		"clue_en": "an official count of a country's population"
 	},
 	{
 		"word": "ballot",
-		"clue": "投票用紙"
+		"clue": "投票用紙",
+		"clue_en": "a paper used to vote secretly"
 	},
 	{
 		"word": "senate",
-		"clue": "上院"
+		"clue": "上院",
+		"clue_en": "upper house of a national legislature"
 	},
 	{
 		"word": "embassy",
-		"clue": "大使館"
+		"clue": "大使館",
+		"clue_en": "office of a diplomat representing a country abroad"
 	},
 	{
 		"word": "ally",
-		"clue": "同盟国"
+		"clue": "同盟国",
+		"clue_en": "a nation joined with another in a common cause"
 	},
 	{
 		"word": "rumor",
-		"clue": "うわさ"
+		"clue": "うわさ",
+		"clue_en": "a story spread by people, maybe untrue"
 	},
 	{
 		"word": "censor",
-		"clue": "検閲する"
+		"clue": "検閲する",
+		"clue_en": "examine and remove parts of books, films, or news"
 	},
 	{
 		"word": "felony",
-		"clue": "重罪"
+		"clue": "重罪",
+		"clue_en": "serious crime, more severe than a misdemeanor"
 	},
 	{
 		"word": "fraud",
-		"clue": "詐欺"
+		"clue": "詐欺",
+		"clue_en": "crime of cheating someone to get money or property"
 	},
 	{
 		"word": "ethics",
-		"clue": "倫理"
+		"clue": "倫理",
+		"clue_en": "principles of right and wrong in conduct"
 	},
 	{
 		"word": "sincere",
-		"clue": "誠実な"
+		"clue": "誠実な",
+		"clue_en": "honest and genuine in feelings and speech"
 	},
 	{
 		"word": "hostile",
-		"clue": "敵対的な"
+		"clue": "敵対的な",
+		"clue_en": "unfriendly and ready to fight or oppose"
 	},
 	{
 		"word": "fragile",
-		"clue": "壊れやすい"
+		"clue": "壊れやすい",
+		"clue_en": "easily broken or damaged"
 	},
 	{
 		"word": "obscure",
-		"clue": "不明瞭な"
+		"clue": "不明瞭な",
+		"clue_en": "not well known or hard to understand"
 	},
 	{
 		"word": "vivid",
-		"clue": "鮮明な"
+		"clue": "鮮明な",
+		"clue_en": "very bright or clear in color or memory"
 	},
 	{
 		"word": "tedious",
-		"clue": "退屈な"
+		"clue": "退屈な",
+		"clue_en": "boring and slow, lasting too long"
 	},
 	{
 		"word": "eloquent",
-		"clue": "雄弁な"
+		"clue": "雄弁な",
+		"clue_en": "good at speaking clearly and persuasively"
 	},
 	{
 		"word": "candid",
-		"clue": "率直な"
+		"clue": "率直な",
+		"clue_en": "honest and open in speech"
 	},
 	{
 		"word": "arrogant",
-		"clue": "傲慢な"
+		"clue": "傲慢な",
+		"clue_en": "showing too much pride and looking down on others"
 	},
 	{
 		"word": "hesitant",
-		"clue": "ためらいがちな"
+		"clue": "ためらいがちな",
+		"clue_en": "slow to act because of doubt"
 	},
 	{
 		"word": "anxious",
-		"clue": "不安な"
+		"clue": "不安な",
+		"clue_en": "worried and nervous about something uncertain"
 	},
 	{
 		"word": "dispute",
-		"clue": "論争"
+		"clue": "論争",
+		"clue_en": "argument or disagreement, often a formal one"
 	},
 	{
 		"word": "ritual",
-		"clue": "儀式"
+		"clue": "儀式",
+		"clue_en": "a set of fixed actions performed in a ceremony"
 	},
 	{
 		"word": "literacy",
-		"clue": "読み書き能力"
+		"clue": "読み書き能力",
+		"clue_en": "ability to read and write"
 	},
 	{
 		"word": "lecture",
-		"clue": "講義"
+		"clue": "講義",
+		"clue_en": "talk given to teach a class or audience"
 	},
 	{
 		"word": "oath",
-		"clue": "誓い"
+		"clue": "誓い",
+		"clue_en": "a solemn promise to be true or faithful"
 	},
 	{
 		"word": "vessel",
-		"clue": "船舶"
+		"clue": "船舶",
+		"clue_en": "a ship or large boat"
 	},
 	{
 		"word": "harbor",
-		"clue": "港"
+		"clue": "港",
+		"clue_en": "sheltered area of water where ships dock"
 	},
 	{
 		"word": "cargo",
-		"clue": "積荷"
+		"clue": "積荷",
+		"clue_en": "goods transported by a ship, plane, or truck"
 	},
 	{
 		"word": "surge",
-		"clue": "急増"
+		"clue": "急増",
+		"clue_en": "a sudden large increase"
 	},
 	{
 		"word": "curb",
-		"clue": "抑制する"
+		"clue": "抑制する",
+		"clue_en": "to restrain or limit something harmful"
 	},
 	{
 		"word": "thrive",
-		"clue": "繁栄する"
+		"clue": "繁栄する",
+		"clue_en": "to grow strongly and flourish"
 	},
 	{
 		"word": "bias",
-		"clue": "偏り"
+		"clue": "偏り",
+		"clue_en": "an unfair preference for or against something"
 	},
 	{
 		"word": "testify",
-		"clue": "証言する"
+		"clue": "証言する",
+		"clue_en": "to make a formal statement in court"
 	},
 	{
 		"word": "humble",
-		"clue": "謙虚な"
+		"clue": "謙虚な",
+		"clue_en": "modest, not proud or boastful"
 	},
 	{
 		"word": "hesitate",
-		"clue": "ためらう"
+		"clue": "ためらう",
+		"clue_en": "to pause because one is unsure"
 	},
 	{
 		"word": "diligent",
-		"clue": "勤勉な"
+		"clue": "勤勉な",
+		"clue_en": "careful and hardworking in doing one's work"
 	},
 	{
 		"word": "meager",
-		"clue": "乏しい"
+		"clue": "乏しい",
+		"clue_en": "small in amount and not enough"
 	},
 	{
 		"word": "abundant",
-		"clue": "豊富な"
+		"clue": "豊富な",
+		"clue_en": "existing in large amounts; plentiful"
 	},
 	{
 		"word": "durable",
-		"clue": "耐久性のある"
+		"clue": "耐久性のある",
+		"clue_en": "strong and able to last a long time"
 	},
 	{
 		"word": "erode",
-		"clue": "侵食する"
+		"clue": "侵食する",
+		"clue_en": "to gradually wear away rock or soil"
 	},
 	{
 		"word": "flood",
-		"clue": "洪水"
+		"clue": "洪水",
+		"clue_en": "a large amount of water covering land"
 	},
 	{
 		"word": "microbe",
-		"clue": "微生物"
+		"clue": "微生物",
+		"clue_en": "a tiny living organism seen only with a lens"
 	},
 	{
 		"word": "asteroid",
-		"clue": "小惑星"
+		"clue": "小惑星",
+		"clue_en": "small rocky body orbiting the sun"
 	},
 	{
 		"word": "encrypt",
-		"clue": "暗号化する"
+		"clue": "暗号化する",
+		"clue_en": "to convert data into a secret code"
 	},
 	{
 		"word": "passport",
-		"clue": "旅券"
+		"clue": "旅券",
+		"clue_en": "official document allowing travel abroad"
 	},
 	{
 		"word": "majority",
-		"clue": "過半数"
+		"clue": "過半数",
+		"clue_en": "more than half of a group"
 	},
 	{
 		"word": "minority",
-		"clue": "少数派"
+		"clue": "少数派",
+		"clue_en": "smaller part of a group, less than half"
 	},
 	{
 		"word": "tyranny",
-		"clue": "専制政治"
+		"clue": "専制政治",
+		"clue_en": "cruel rule by a single powerful ruler"
 	},
 	{
 		"word": "revenue",
-		"clue": "歳入"
+		"clue": "歳入",
+		"clue_en": "income received by a government or business"
 	},
 	{
 		"word": "retire",
-		"clue": "退職する"
+		"clue": "退職する",
+		"clue_en": "to stop working permanently, usually due to age"
 	},
 	{
 		"word": "frugal",
-		"clue": "質素な"
+		"clue": "質素な",
+		"clue_en": "careful not to waste money or resources"
 	},
 	{
 		"word": "lavish",
-		"clue": "豪華な"
+		"clue": "豪華な",
+		"clue_en": "extremely expensive and luxurious"
 	},
 	{
 		"word": "monopoly",
-		"clue": "独占"
+		"clue": "独占",
+		"clue_en": "exclusive control of a market by one company"
 	},
 	{
 		"word": "lenient",
-		"clue": "寛大な"
+		"clue": "寛大な",
+		"clue_en": "not strict in punishing or judging"
 	},
 	{
 		"word": "tranquil",
-		"clue": "穏やかな"
+		"clue": "穏やかな",
+		"clue_en": "calm, quiet, and peaceful"
 	},
 	{
 		"word": "sympathy",
-		"clue": "同情"
+		"clue": "同情",
+		"clue_en": "feeling of care for another's suffering"
 	},
 	{
 		"word": "apathy",
-		"clue": "無関心"
+		"clue": "無関心",
+		"clue_en": "lack of interest or concern about things"
 	},
 	{
 		"word": "verbose",
-		"clue": "冗長な"
+		"clue": "冗長な",
+		"clue_en": "using more words than are needed"
 	},
 	{
 		"word": "concise",
-		"clue": "簡潔な"
+		"clue": "簡潔な",
+		"clue_en": "brief and clear, using few words"
 	},
 	{
 		"word": "delicacy",
-		"clue": "珍味"
+		"clue": "珍味",
+		"clue_en": "rare, expensive, or special food"
 	},
 	{
 		"word": "appetite",
-		"clue": "食欲"
+		"clue": "食欲",
+		"clue_en": "a desire for food"
 	},
 	{
 		"word": "obesity",
-		"clue": "肥満"
+		"clue": "肥満",
+		"clue_en": "condition of being extremely overweight, a health problem"
 	},
 	{
 		"word": "sterile",
-		"clue": "無菌の"
+		"clue": "無菌の",
+		"clue_en": "completely free of germs"
 	},
 	{
 		"word": "surgeon",
-		"clue": "外科医"
+		"clue": "外科医",
+		"clue_en": "a doctor who performs operations"
 	},
 	{
 		"word": "relapse",
-		"clue": "再発"
+		"clue": "再発",
+		"clue_en": "return of an illness after recovering"
 	},
 	{
 		"word": "remedy",
-		"clue": "治療法"
+		"clue": "治療法",
+		"clue_en": "a treatment that cures or relieves an illness"
 	}
 ]

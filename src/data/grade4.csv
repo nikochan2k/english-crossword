@@ -1,241 +1,241 @@
-id,word,clue,row,col,dir
-grade4-001,FATHER,自分を生んだ男性,0,1,A
-grade4-001,TIRED,疲れた,0,3,D
-grade4-001,ECONOMY,お金や物の流れ,0,5,D
-grade4-001,AIRPORT,空港,2,1,A
-grade4-001,ANIMAL,動く生き物,2,1,D
-grade4-001,TEACHER,授業で教える人,2,7,D
-grade4-001,WIND,空気の流れ,4,0,A
-grade4-001,PARK,誰でも遊べる広場,6,0,A
-grade4-002,REMEMBER,忘れずにいる,0,0,A
-grade4-002,MONTH,約三十日の期間,0,4,D
-grade4-002,RAIN,空から落ちる水,0,7,D
-grade4-002,SEASON,一年を区切った期間,3,1,D
-grade4-002,STATION,電車が発着する所,3,1,A
-grade4-002,ORANGE,橙色の柑橘類,3,6,D
-grade4-002,STUDENT,学ぶ人,6,1,A
-grade4-002,WEEK,七日間,8,4,A
-grade4-003,CITY,人口が多い大きな町,0,5,D
-grade4-003,PENCIL,字を書く細い筆記具,1,1,A
-grade4-003,EVENING,日暮れごろの時間,1,2,D
-grade4-003,HEAVY,重い,3,1,A
-grade4-003,THIRSTY,のどが渇いた,5,0,A
-grade4-003,TREE,太い幹の植物,5,0,D
-grade4-003,SOUP,煮込んだ汁物,5,4,D
-grade4-003,EGG,鳥が産む丸い食材,7,0,A
-grade4-004,COLD,温度が低い,0,4,A
-grade4-004,DOOR,部屋の出入り口の戸,0,7,D
-grade4-004,TICKET,切符,1,3,D
-grade4-004,PAPER,文字を書く薄い material,2,5,D
-grade4-004,FAMILY,一緒に暮らす身内,3,1,D
-grade4-004,CHAIR,座るための家具,3,3,A
-grade4-004,BANK,お金を預ける所,4,0,A
-grade4-004,PICTURE,絵や写真,6,0,A
-grade4-005,WORRIED,心配な,0,0,A
-grade4-005,READ,読む,0,3,D
-grade4-005,SUMMER,一年で最も暑い季節,1,7,D
-grade4-005,HORSE,馬,2,5,D
-grade4-005,BEDROOM,寝る部屋,3,1,A
-grade4-005,BANANA,黄色い細長い果物,3,1,D
-grade4-005,APPLE,赤や緑の丸い果物,6,1,A
-grade4-005,CAMERA,写真を撮る機械,8,0,A
-grade4-006,EXAM,実力を調べる試験,0,4,A
-grade4-006,MORNING,日の出から昼までの時間,0,7,D
-grade4-006,TENNIS,ラケットで打ち合う球技,1,2,D
-grade4-006,WEATHER,晴れや雨などの空模様,2,1,A
-grade4-006,TURTLE,甲羅を持つ動物,2,4,D
-grade4-006,SHOP,品物を売る店,3,0,D
-grade4-006,HUNGRY,空腹の,4,0,A
-grade4-006,SELL,お金と引きかえに渡す,6,2,A
-grade4-007,SMALL,小さい,0,7,D
-grade4-007,SWIM,泳ぐ,1,4,A
-grade4-007,WATER,無色透明な飲み物の液体,1,5,D
-grade4-007,SHOES,足にはく物,2,0,D
-grade4-007,ISLAND,海に囲まれた陸地,2,2,D
-grade4-007,HOSPITAL,病気を治す施設,3,0,A
-grade4-007,ERASER,書いた字を消す道具,5,0,A
-grade4-007,DOG,人になつく動物,7,2,A
-grade4-008,SAD,悲しい,0,2,A
-grade4-008,SCREEN,映像を映す面,0,2,D
-grade4-008,RIVER,山から海へ流れる水,1,6,D
-grade4-008,LESSON,決まった時間の授業,2,0,D
-grade4-008,RABBIT,ウサギ,2,2,A
-grade4-008,BABY,赤ちゃん,2,4,D
-grade4-008,SUNNY,太陽が照る様子,5,0,A
-grade4-008,NIGHT,日が沈んでから朝までの時間,7,0,A
-grade4-009,MOUNTAIN,非常に高く盛り上がった地形,0,6,D
-grade4-009,SHIRT,上半身に着る服,1,2,D
-grade4-009,SCHOOL,子どもが勉強する所,1,2,A
-grade4-009,HOT,温度が高い,1,4,D
-grade4-009,LISTEN,耳を傾ける,3,1,A
-grade4-009,OCEAN,非常に広い海,4,0,D
-grade4-009,CAT,ネズミを捕まえる動物,5,0,A
-grade4-009,KING,王,7,4,A
-grade4-010,SOCCER,足でボールを蹴る球技,0,1,D
-grade4-010,STORE,商品を売る店,0,1,A
-grade4-010,LANGUAGE,話す書く伝達手段,0,7,D
-grade4-010,CHICKEN,卵を産む鳥,2,1,A
-grade4-010,COUNTRY,国境で区切られた領域,2,4,D
-grade4-010,FRIEND,親しい仲間,5,0,A
-grade4-010,RICE,主食の穀物,7,4,A
-grade4-010,HAPPY,うれしい,8,0,A
-grade4-011,PIANO,白黒の鍵盤楽器,0,5,D
-grade4-011,JACKET,短い上着,1,7,D
-grade4-011,SLEEPY,眠い,2,2,D
-grade4-011,TALL,背が高い,3,0,A
-grade4-011,BIRD,鳥,4,4,D
-grade4-011,BOOK,文字が書かれた紙の束,4,4,A
-grade4-011,PARENT,親,6,2,A
-grade4-011,BUY,お金を払って手に入れる,7,0,A
-grade4-012,SNOW,空から降る白い結晶,0,3,A
-grade4-012,WALLET,お金を入れる袋,0,6,D
-grade4-012,GRASS,地面を覆う植物,2,0,D
-grade4-012,UNCLE,おじ,2,3,A
-grade4-012,NURSE,看護師,2,4,D
-grade4-012,MARKET,食品などを売る店が集まる所,4,2,A
-grade4-012,MUSIC,音を組み合わせた芸術,4,2,D
-grade4-012,SISTER,同じ親を持つ女の兄弟,6,0,A
-grade4-013,TABLE,食卓の台,0,0,A
-grade4-013,BREAD,小麦粉を焼いた食べ物,0,2,D
-grade4-013,PHONE,離れた人と話す機械,0,6,D
-grade4-013,DREAM,寝ているときに見る映像,2,0,A
-grade4-013,MONKEY,木に登る動物,2,4,D
-grade4-013,DINNER,夕方に食べる食事,4,2,A
-grade4-013,RAINY,雨の,4,7,D
-grade4-013,FORGET,思い出せなくなる,6,0,A
-grade4-014,COMPUTER,情報を処理する機械,0,6,D
-grade4-014,QUESTION,答えを求める文,1,0,D
-grade4-014,WINDOW,部屋の光を入れる開口部,1,2,A
-grade4-014,WARM,温かい,1,2,D
-grade4-014,MUSEUM,美術品などを展示する所,4,2,A
-grade4-014,STORY,出来事を語った文章,4,4,D
-grade4-014,FLOWER,花,6,2,A
-grade4-014,NOISY,騒がしい,8,0,A
-grade4-015,CASTLE,城,0,0,A
-grade4-015,SPRING,冬の次の季節,0,2,D
-grade4-015,LETTER,手紙,0,4,D
-grade4-015,PAINT,絵の具で描く,3,0,A
-grade4-015,PARTY,人が集まる催し,3,0,D
-grade4-015,ANGRY,怒っている,4,7,D
-grade4-015,GARDEN,庭,5,2,A
-grade4-015,CLOUDY,空が雲に覆われた,8,2,A
-grade4-016,AUTUMN,秋,0,0,D
-grade4-016,FARMER,農場で働く人,1,2,D
-grade4-016,TRAIN,線路を走る乗り物,2,0,A
-grade4-016,LIBRARY,本を借りられる施設,2,7,D
-grade4-016,MILK,牛から搾る白い飲み物,4,2,A
-grade4-016,LUNCH,昼に食べる食事,4,4,D
-grade4-016,GRANDMA,親の母親,6,1,A
-grade4-016,BIRTHDAY,生まれた日の記念日,8,0,A
-grade4-017,MONEY,お金,0,2,D
-grade4-017,BICYCLE,自転車,0,5,D
-grade4-017,COOKIE,小さな焼き菓子,1,1,A
-grade4-017,SLEEPY,眠い,3,0,A
-grade4-017,SOCCER,足でボールを蹴る球技,3,0,D
-grade4-017,WRITE,書く,3,7,D
-grade4-017,FOREST,木が多く茂る所,6,2,A
-grade4-017,RECYCLE,使い終わった物を再び使う,8,0,A
-grade4-018,SPEAK,言葉を口に出す,0,1,A
-grade4-018,SNOW,空から降る白い結晶,0,1,D
-grade4-018,KITCHEN,台所,0,5,D
-grade4-018,FORGET,思い出せなくなる,2,0,A
-grade4-018,GRANDMA,親の母親,2,3,D
-grade4-018,CHEAP,安い,4,7,D
-grade4-018,DANCE,踊る,6,3,A
-grade4-018,PARK,誰でも遊べる広場,8,2,A
-grade4-019,JUICE,果物の搾り汁,0,6,D
-grade4-019,MONTH,約三十日の期間,2,3,D
-grade4-019,MOVIE,映像を見せる作品,2,3,A
-grade4-019,ANSWER,質問への返事,4,2,A
-grade4-019,WATER,無色透明な飲み物の液体,4,5,D
-grade4-019,RICE,主食の穀物,4,7,D
-grade4-019,HOT,温度が高い,6,3,A
-grade4-019,MOTHER,自分を生んだ女性,8,0,A
-grade4-020,CUSTOM,昔から続く決まり事,0,0,D
-grade4-020,CLOUDY,空が雲に覆われた,0,0,A
-grade4-020,DOCTOR,医者,2,2,A
-grade4-020,CULTURE,ある社会の生活様式,2,4,D
-grade4-020,RAIN,空から落ちる水,2,7,D
-grade4-020,QUEEN,女王,4,2,D
-grade4-020,MOUNTAIN,非常に高く盛り上がった地形,5,0,A
-grade4-020,WINTER,一年で最も寒い季節,8,0,A
-grade4-021,WORLD,地球上の全体,0,1,A
-grade4-021,LETTER,手紙,0,4,D
-grade4-021,WEATHER,晴れや雨などの空模様,1,6,D
-grade4-021,BROTHER,同じ親を持つ男の兄弟,2,1,A
-grade4-021,RECYCLE,使い終わった物を再び使う,2,2,D
-grade4-021,FAMILY,一緒に暮らす身内,3,0,D
-grade4-021,ANCIENT,大昔の,4,0,A
-grade4-021,EGG,鳥が産む丸い食材,8,2,A
-grade4-022,MARKET,食品などを売る店が集まる所,0,3,D
-grade4-022,GUITAR,六本弦の楽器,0,5,D
-grade4-022,VALUE,値打ち,1,2,A
-grade4-022,JACKET,短い上着,3,0,A
-grade4-022,JUICE,果物の搾り汁,3,0,D
-grade4-022,STORY,出来事を語った文章,5,2,A
-grade4-022,SOUP,煮込んだ汁物,5,2,D
-grade4-022,PRICE,値段,8,2,A
-grade4-023,WALLET,お金を入れる袋,0,3,D
-grade4-023,WIND,空気の流れ,0,5,D
-grade4-023,BUY,お金を払って手に入れる,1,7,D
-grade4-023,SHIRT,上半身に着る服,2,1,D
-grade4-023,HOLIDAY,仕事や学校が休みの日,3,1,A
-grade4-023,ANIMAL,動く生き物,3,6,D
-grade4-023,WRITE,書く,5,0,A
-grade4-023,SPEAK,言葉を口に出す,7,3,A
-grade4-024,GLOVES,指先を覆う防寒具,0,1,D
-grade4-024,SCREEN,映像を映す面,0,5,D
-grade4-024,CHAIR,座るための家具,1,3,D
-grade4-024,CAT,ネズミを捕まえる動物,1,5,A
-grade4-024,MOTHER,自分を生んだ女性,2,0,A
-grade4-024,STRONG,強い,5,1,A
-grade4-024,TREE,太い幹の植物,5,2,D
-grade4-024,ERASER,書いた字を消す道具,7,2,A
-grade4-025,WINTER,一年で最も寒い季節,0,0,D
-grade4-025,WINDOW,部屋の光を入れる開口部,0,0,A
-grade4-025,SEASON,一年を区切った期間,2,4,D
-grade4-025,TABLE,食卓の台,3,0,A
-grade4-025,BREAD,小麦粉を焼いた食べ物,3,2,D
-grade4-025,STORE,商品を売る店,3,6,D
-grade4-025,SHOP,品物を売る店,5,4,A
-grade4-025,DANCE,踊る,7,2,A
-grade4-026,ANCIENT,大昔の,0,1,A
-grade4-026,COMPUTER,情報を処理する機械,0,3,D
-grade4-026,SWIM,泳ぐ,2,0,A
-grade4-026,WORRIED,心配な,2,5,D
-grade4-026,PHONE,離れた人と話す機械,3,3,A
-grade4-026,TIRED,疲れた,4,1,D
-grade4-026,HISTORY,歴史,5,0,A
-grade4-026,DOG,人になつく動物,8,5,A
-grade4-027,BANANA,黄色い細長い果物,0,2,A
-grade4-027,ANGRY,怒っている,0,7,D
-grade4-027,MUSIC,音を組み合わせた芸術,2,3,D
-grade4-027,FLOWER,花,2,5,D
-grade4-027,CHEESE,牛乳を固めた発酵食品,3,1,D
-grade4-027,HISTORY,歴史,4,1,A
-grade4-027,TEACHER,授業で教える人,6,0,A
-grade4-027,SELL,お金と引きかえに渡す,8,0,A
-grade4-028,PICTURE,絵や写真,0,4,D
-grade4-028,FRIEND,親しい仲間,1,2,A
-grade4-028,NIGHT,日が沈んでから朝までの時間,3,0,A
-grade4-028,GLOVES,指先を覆う防寒具,3,2,D
-grade4-028,DOOR,部屋の出入り口の戸,5,1,A
-grade4-028,BABY,赤ちゃん,5,6,D
-grade4-028,EXAM,実力を調べる試験,6,4,A
-grade4-028,SUNNY,太陽が照る様子,8,2,A
-grade4-029,FATHER,自分を生んだ男性,0,2,A
-grade4-029,EVENING,日暮れごろの時間,0,6,D
-grade4-029,SUMMER,一年で最も暑い季節,2,2,A
-grade4-029,MONKEY,木に登る動物,2,4,D
-grade4-029,PENCIL,字を書く細い筆記具,4,2,A
-grade4-029,PAPER,文字を書く薄い material,4,2,D
-grade4-029,BANK,お金を預ける所,5,0,D
-grade4-029,APPLE,赤や緑の丸い果物,6,0,A
-grade4-030,BROTHER,同じ親を持つ男の兄弟,0,0,A
-grade4-030,BOOK,文字が書かれた紙の束,0,0,D
-grade4-030,TICKET,切符,0,3,D
-grade4-030,SCHOOL,子どもが勉強する所,2,2,A
-grade4-030,LIBRARY,本を借りられる施設,2,7,D
-grade4-030,CHEAP,安い,4,1,A
-grade4-030,PARTY,人が集まる催し,4,5,D
-grade4-030,SISTER,同じ親を持つ女の兄弟,7,2,A
+id,word,clue,clue_en,row,col,dir
+grade4-001,FATHER,自分を生んだ男性,a male parent of a child,0,1,A
+grade4-001,TIRED,疲れた,feeling a need to rest or sleep,0,3,D
+grade4-001,ECONOMY,お金や物の流れ,the system of money and goods in a country,0,5,D
+grade4-001,AIRPORT,空港,a place where planes take off and land,2,1,A
+grade4-001,ANIMAL,動く生き物,a living creature that moves on its own,2,1,D
+grade4-001,TEACHER,授業で教える人,a person who gives classes at school,2,7,D
+grade4-001,WIND,空気の流れ,moving air that blows outside,4,0,A
+grade4-001,PARK,誰でも遊べる広場,an outdoor public place where people can play,6,0,A
+grade4-002,REMEMBER,忘れずにいる,to keep something in your mind after learning it,0,0,A
+grade4-002,MONTH,約三十日の期間,"about thirty days, one of twelve in a year",0,4,D
+grade4-002,RAIN,空から落ちる水,water that falls from the sky,0,7,D
+grade4-002,SEASON,一年を区切った期間,one of the four parts of a year,3,1,D
+grade4-002,STATION,電車が発着する所,a place where trains stop and leave,3,1,A
+grade4-002,ORANGE,橙色の柑橘類,a round citrus fruit that is reddish yellow,3,6,D
+grade4-002,STUDENT,学ぶ人,a person who learns in school,6,1,A
+grade4-002,WEEK,七日間,a period of seven days,8,4,A
+grade4-003,CITY,人口が多い大きな町,a large town with many people living in it,0,5,D
+grade4-003,PENCIL,字を書く細い筆記具,a thin wooden stick used to write or draw,1,1,A
+grade4-003,EVENING,日暮れごろの時間,the time of day when the sun goes down,1,2,D
+grade4-003,HEAVY,重い,"having a lot of weight, hard to lift",3,1,A
+grade4-003,THIRSTY,のどが渇いた,wanting to drink something,5,0,A
+grade4-003,TREE,太い幹の植物,a tall plant with a thick trunk and branches,5,0,D
+grade4-003,SOUP,煮込んだ汁物,a hot liquid food cooked in water,5,4,D
+grade4-003,EGG,鳥が産む丸い食材,a round food laid by birds,7,0,A
+grade4-004,COLD,温度が低い,"having a low temperature, not hot",0,4,A
+grade4-004,DOOR,部屋の出入り口の戸,a thing you open to enter or leave a room,0,7,D
+grade4-004,TICKET,切符,a small paper that lets you ride or enter,1,3,D
+grade4-004,PAPER,文字を書く薄い material,a thin material used for writing or drawing,2,5,D
+grade4-004,FAMILY,一緒に暮らす身内,relatives who live together in one home,3,1,D
+grade4-004,CHAIR,座るための家具,a piece of furniture for one person to sit on,3,3,A
+grade4-004,BANK,お金を預ける所,a place where you can keep money safely,4,0,A
+grade4-004,PICTURE,絵や写真,"an image made with paint, pencil or a camera",6,0,A
+grade4-005,WORRIED,心配な,feeling afraid that something bad will happen,0,0,A
+grade4-005,READ,読む,to look at written words and understand them,0,3,D
+grade4-005,SUMMER,一年で最も暑い季節,the hottest season of the year,1,7,D
+grade4-005,HORSE,馬,a large four-legged creature that people can ride,2,5,D
+grade4-005,BEDROOM,寝る部屋,a room where you sleep,3,1,A
+grade4-005,BANANA,黄色い細長い果物,a long curved fruit with yellow skin,3,1,D
+grade4-005,APPLE,赤や緑の丸い果物,a round fruit that is red or green,6,1,A
+grade4-005,CAMERA,写真を撮る機械,a machine used to take photos,8,0,A
+grade4-006,EXAM,実力を調べる試験,a test to check how much you have learned,0,4,A
+grade4-006,MORNING,日の出から昼までの時間,the early part of the day before noon,0,7,D
+grade4-006,TENNIS,ラケットで打ち合う球技,a ball sport played with rackets over a net,1,2,D
+grade4-006,WEATHER,晴れや雨などの空模様,"what the sky is like, such as sunny or rainy",2,1,A
+grade4-006,TURTLE,甲羅を持つ動物,an animal with a hard shell that moves slowly,2,4,D
+grade4-006,SHOP,品物を売る店,a place where things are sold,3,0,D
+grade4-006,HUNGRY,空腹の,wanting to eat because you have not eaten,4,0,A
+grade4-006,SELL,お金と引きかえに渡す,to give something to someone for money,6,2,A
+grade4-007,SMALL,小さい,not big in size,0,7,D
+grade4-007,SWIM,泳ぐ,to move through water using your arms and legs,1,4,A
+grade4-007,WATER,無色透明な飲み物の液体,a clear liquid that you drink,1,5,D
+grade4-007,SHOES,足にはく物,things you wear on your feet,2,0,D
+grade4-007,ISLAND,海に囲まれた陸地,a piece of land surrounded by sea,2,2,D
+grade4-007,HOSPITAL,病気を治す施設,a building where sick people are treated,3,0,A
+grade4-007,ERASER,書いた字を消す道具,a thing used to remove pencil marks,5,0,A
+grade4-007,DOG,人になつく動物,a pet animal that barks and is friendly,7,2,A
+grade4-008,SAD,悲しい,feeling unhappy because something bad happened,0,2,A
+grade4-008,SCREEN,映像を映す面,a flat surface on which pictures are shown,0,2,D
+grade4-008,RIVER,山から海へ流れる水,a long natural stream that flows to the sea,1,6,D
+grade4-008,LESSON,決まった時間の授業,a period of time for learning in a class,2,0,D
+grade4-008,RABBIT,ウサギ,a small animal with long ears that hops,2,2,A
+grade4-008,BABY,赤ちゃん,a very young child,2,4,D
+grade4-008,SUNNY,太陽が照る様子,weather when the sky is bright and clear,5,0,A
+grade4-008,NIGHT,日が沈んでから朝までの時間,the time from sunset until morning,7,0,A
+grade4-009,MOUNTAIN,非常に高く盛り上がった地形,a very high piece of land,0,6,D
+grade4-009,SHIRT,上半身に着る服,a piece of clothing for the upper body,1,2,D
+grade4-009,SCHOOL,子どもが勉強する所,a place where children study,1,2,A
+grade4-009,HOT,温度が高い,very high in temperature,1,4,D
+grade4-009,LISTEN,耳を傾ける,to pay attention to a sound,3,1,A
+grade4-009,OCEAN,非常に広い海,a very large area of salt water,4,0,D
+grade4-009,CAT,ネズミを捕まえる動物,a small furry pet that says meow,5,0,A
+grade4-009,KING,王,a man who rules a country,7,4,A
+grade4-010,SOCCER,足でボールを蹴る球技,a game where players kick a ball with their feet,0,1,D
+grade4-010,STORE,商品を売る店,a place where goods are sold,0,1,A
+grade4-010,LANGUAGE,話す書く伝達手段,words used by people to talk and write,0,7,D
+grade4-010,CHICKEN,卵を産む鳥,a bird that lays eggs,2,1,A
+grade4-010,COUNTRY,国境で区切られた領域,an area of land with its own government and borders,2,4,D
+grade4-010,FRIEND,親しい仲間,a person you know well and like,5,0,A
+grade4-010,RICE,主食の穀物,a grain that is a main food,7,4,A
+grade4-010,HAPPY,うれしい,feeling good and pleased,8,0,A
+grade4-011,PIANO,白黒の鍵盤楽器,a big instrument with black and white keys that makes sounds,0,5,D
+grade4-011,JACKET,短い上着,a short coat,1,7,D
+grade4-011,SLEEPY,眠い,feeling tired and wanting to go to bed,2,2,D
+grade4-011,TALL,背が高い,having a great height,3,0,A
+grade4-011,BIRD,鳥,an animal with wings and feathers,4,4,D
+grade4-011,BOOK,文字が書かれた紙の束,something with pages you can read,4,4,A
+grade4-011,PARENT,親,a father or a mother,6,2,A
+grade4-011,BUY,お金を払って手に入れる,to get something by paying money,7,0,A
+grade4-012,SNOW,空から降る白い結晶,white flakes of ice that fall from the sky in winter,0,3,A
+grade4-012,WALLET,お金を入れる袋,a small flat case for paper money and cards,0,6,D
+grade4-012,GRASS,地面を覆う植物,green plants that cover the ground,2,0,D
+grade4-012,UNCLE,おじ,the brother of your father or mother,2,3,A
+grade4-012,NURSE,看護師,a person who takes care of sick people,2,4,D
+grade4-012,MARKET,食品などを売る店が集まる所,a place where food and goods are sold,4,2,A
+grade4-012,MUSIC,音を組み合わせた芸術,sounds put together to make art,4,2,D
+grade4-012,SISTER,同じ親を持つ女の兄弟,a girl with the same mother and father as you,6,0,A
+grade4-013,TABLE,食卓の台,a piece of furniture you eat meals on,0,0,A
+grade4-013,BREAD,小麦粉を焼いた食べ物,food made from flour and baked,0,2,D
+grade4-013,PHONE,離れた人と話す機械,a machine to talk with people far away,0,6,D
+grade4-013,DREAM,寝ているときに見る映像,pictures you see in your mind while you sleep,2,0,A
+grade4-013,MONKEY,木に登る動物,an animal that climbs trees,2,4,D
+grade4-013,DINNER,夕方に食べる食事,the main meal eaten in the evening,4,2,A
+grade4-013,RAINY,雨の,weather when water falls from the sky,4,7,D
+grade4-013,FORGET,思い出せなくなる,to be unable to remember something,6,0,A
+grade4-014,COMPUTER,情報を処理する機械,a machine that handles information,0,6,D
+grade4-014,QUESTION,答えを求める文,words you use to ask about something,1,0,D
+grade4-014,WINDOW,部屋の光を入れる開口部,an opening in a wall that lets in light,1,2,A
+grade4-014,WARM,温かい,"having a comfortable, not cold, temperature",1,2,D
+grade4-014,MUSEUM,美術品などを展示する所,a place where famous art and old things are shown,4,2,A
+grade4-014,STORY,出来事を語った文章,words that tell about events,4,4,D
+grade4-014,FLOWER,花,the colorful part of a plant,6,2,A
+grade4-014,NOISY,騒がしい,making a lot of loud sounds,8,0,A
+grade4-015,CASTLE,城,a large old building with thick walls,0,0,A
+grade4-015,SPRING,冬の次の季節,the season after winter,0,2,D
+grade4-015,LETTER,手紙,a message written on paper and sent,0,4,D
+grade4-015,PAINT,絵の具で描く,to make a picture with colors,3,0,A
+grade4-015,PARTY,人が集まる催し,a happy event where people gather,3,0,D
+grade4-015,ANGRY,怒っている,feeling very mad,4,7,D
+grade4-015,GARDEN,庭,a place where flowers and plants grow,5,2,A
+grade4-015,CLOUDY,空が雲に覆われた,weather when the sky is gray and not clear,8,2,A
+grade4-016,AUTUMN,秋,the season when leaves fall from trees,0,0,D
+grade4-016,FARMER,農場で働く人,a person who grows crops and raises animals,1,2,D
+grade4-016,TRAIN,線路を走る乗り物,a big machine that runs on rails and carries people,2,0,A
+grade4-016,LIBRARY,本を借りられる施設,a place where you can borrow books,2,7,D
+grade4-016,MILK,牛から搾る白い飲み物,a white drink that comes from cows,4,2,A
+grade4-016,LUNCH,昼に食べる食事,a meal you eat at noon,4,4,D
+grade4-016,GRANDMA,親の母親,the mom of your mom or dad,6,1,A
+grade4-016,BIRTHDAY,生まれた日の記念日,the day each year you were born,8,0,A
+grade4-017,MONEY,お金,coins and bills you use to buy things,0,2,D
+grade4-017,BICYCLE,自転車,a two-wheeled machine you ride by pedaling,0,5,D
+grade4-017,COOKIE,小さな焼き菓子,a small sweet food baked in an oven,1,1,A
+grade4-017,SLEEPY,眠い,feeling tired and wanting to go to bed,3,0,A
+grade4-017,SOCCER,足でボールを蹴る球技,a game where players kick a ball with their feet,3,0,D
+grade4-017,WRITE,書く,to make letters or words with a pen,3,7,D
+grade4-017,FOREST,木が多く茂る所,a large area with many trees growing,6,2,A
+grade4-017,RECYCLE,使い終わった物を再び使う,to make old things useful again,8,0,A
+grade4-018,SPEAK,言葉を口に出す,to say words with your mouth,0,1,A
+grade4-018,SNOW,空から降る白い結晶,white flakes of ice that fall from the sky in winter,0,1,D
+grade4-018,KITCHEN,台所,a room where you cook food,0,5,D
+grade4-018,FORGET,思い出せなくなる,to be unable to remember something,2,0,A
+grade4-018,GRANDMA,親の母親,the mom of your mom or dad,2,3,D
+grade4-018,CHEAP,安い,not costing much money,4,7,D
+grade4-018,DANCE,踊る,to move your body to music,6,3,A
+grade4-018,PARK,誰でも遊べる広場,an outdoor public place where people can play,8,2,A
+grade4-019,JUICE,果物の搾り汁,a drink made from squeezed fruit,0,6,D
+grade4-019,MONTH,約三十日の期間,"about thirty days, one of twelve in a year",2,3,D
+grade4-019,MOVIE,映像を見せる作品,a story shown on a screen,2,3,A
+grade4-019,ANSWER,質問への返事,what you say back when someone asks a question,4,2,A
+grade4-019,WATER,無色透明な飲み物の液体,a clear liquid that you drink,4,5,D
+grade4-019,RICE,主食の穀物,a grain that is a main food,4,7,D
+grade4-019,HOT,温度が高い,very high in temperature,6,3,A
+grade4-019,MOTHER,自分を生んだ女性,a woman who gave birth to you,8,0,A
+grade4-020,CUSTOM,昔から続く決まり事,a way of doing things kept for a long time,0,0,D
+grade4-020,CLOUDY,空が雲に覆われた,weather when the sky is gray and not clear,0,0,A
+grade4-020,DOCTOR,医者,a person who helps sick people get better,2,2,A
+grade4-020,CULTURE,ある社会の生活様式,ways of life shared by a group of people,2,4,D
+grade4-020,RAIN,空から落ちる水,water that falls from the sky,2,7,D
+grade4-020,QUEEN,女王,a woman who rules a country,4,2,D
+grade4-020,MOUNTAIN,非常に高く盛り上がった地形,a very high piece of land,5,0,A
+grade4-020,WINTER,一年で最も寒い季節,the coldest season of the year,8,0,A
+grade4-021,WORLD,地球上の全体,the earth and all the people and things on it,0,1,A
+grade4-021,LETTER,手紙,a message written on paper and sent,0,4,D
+grade4-021,WEATHER,晴れや雨などの空模様,"what the sky is like, such as sunny or rainy",1,6,D
+grade4-021,BROTHER,同じ親を持つ男の兄弟,a boy who has the same parents as you,2,1,A
+grade4-021,RECYCLE,使い終わった物を再び使う,to make old things useful again,2,2,D
+grade4-021,FAMILY,一緒に暮らす身内,relatives who live together in one home,3,0,D
+grade4-021,ANCIENT,大昔の,from a very long time ago,4,0,A
+grade4-021,EGG,鳥が産む丸い食材,a round food laid by birds,8,2,A
+grade4-022,MARKET,食品などを売る店が集まる所,a place where food and goods are sold,0,3,D
+grade4-022,GUITAR,六本弦の楽器,a musical instrument with six strings,0,5,D
+grade4-022,VALUE,値打ち,how much something is worth,1,2,A
+grade4-022,JACKET,短い上着,a short coat,3,0,A
+grade4-022,JUICE,果物の搾り汁,a drink made from squeezed fruit,3,0,D
+grade4-022,STORY,出来事を語った文章,words that tell about events,5,2,A
+grade4-022,SOUP,煮込んだ汁物,a hot liquid food cooked in water,5,2,D
+grade4-022,PRICE,値段,how much money you pay to buy something,8,2,A
+grade4-023,WALLET,お金を入れる袋,a small flat case for paper money and cards,0,3,D
+grade4-023,WIND,空気の流れ,moving air that blows outside,0,5,D
+grade4-023,BUY,お金を払って手に入れる,to get something by paying money,1,7,D
+grade4-023,SHIRT,上半身に着る服,a piece of clothing for the upper body,2,1,D
+grade4-023,HOLIDAY,仕事や学校が休みの日,a day off from work or school,3,1,A
+grade4-023,ANIMAL,動く生き物,a living creature that moves on its own,3,6,D
+grade4-023,WRITE,書く,to make letters or words with a pen,5,0,A
+grade4-023,SPEAK,言葉を口に出す,to say words with your mouth,7,3,A
+grade4-024,GLOVES,指先を覆う防寒具,things you wear on your hands to keep warm,0,1,D
+grade4-024,SCREEN,映像を映す面,a flat surface on which pictures are shown,0,5,D
+grade4-024,CHAIR,座るための家具,a piece of furniture for one person to sit on,1,3,D
+grade4-024,CAT,ネズミを捕まえる動物,a small furry pet that says meow,1,5,A
+grade4-024,MOTHER,自分を生んだ女性,a woman who gave birth to you,2,0,A
+grade4-024,STRONG,強い,able to lift heavy things,5,1,A
+grade4-024,TREE,太い幹の植物,a tall plant with a thick trunk and branches,5,2,D
+grade4-024,ERASER,書いた字を消す道具,a thing used to remove pencil marks,7,2,A
+grade4-025,WINTER,一年で最も寒い季節,the coldest season of the year,0,0,D
+grade4-025,WINDOW,部屋の光を入れる開口部,an opening in a wall that lets in light,0,0,A
+grade4-025,SEASON,一年を区切った期間,one of the four parts of a year,2,4,D
+grade4-025,TABLE,食卓の台,a piece of furniture you eat meals on,3,0,A
+grade4-025,BREAD,小麦粉を焼いた食べ物,food made from flour and baked,3,2,D
+grade4-025,STORE,商品を売る店,a place where goods are sold,3,6,D
+grade4-025,SHOP,品物を売る店,a place where things are sold,5,4,A
+grade4-025,DANCE,踊る,to move your body to music,7,2,A
+grade4-026,ANCIENT,大昔の,from a very long time ago,0,1,A
+grade4-026,COMPUTER,情報を処理する機械,a machine that handles information,0,3,D
+grade4-026,SWIM,泳ぐ,to move through water using your arms and legs,2,0,A
+grade4-026,WORRIED,心配な,feeling afraid that something bad will happen,2,5,D
+grade4-026,PHONE,離れた人と話す機械,a machine to talk with people far away,3,3,A
+grade4-026,TIRED,疲れた,feeling a need to rest or sleep,4,1,D
+grade4-026,HISTORY,歴史,the story of what happened in the past,5,0,A
+grade4-026,DOG,人になつく動物,a pet animal that barks and is friendly,8,5,A
+grade4-027,BANANA,黄色い細長い果物,a long curved fruit with yellow skin,0,2,A
+grade4-027,ANGRY,怒っている,feeling very mad,0,7,D
+grade4-027,MUSIC,音を組み合わせた芸術,sounds put together to make art,2,3,D
+grade4-027,FLOWER,花,the colorful part of a plant,2,5,D
+grade4-027,CHEESE,牛乳を固めた発酵食品,a food made from milk that is pressed and aged,3,1,D
+grade4-027,HISTORY,歴史,the story of what happened in the past,4,1,A
+grade4-027,TEACHER,授業で教える人,a person who gives classes at school,6,0,A
+grade4-027,SELL,お金と引きかえに渡す,to give something to someone for money,8,0,A
+grade4-028,PICTURE,絵や写真,"an image made with paint, pencil or a camera",0,4,D
+grade4-028,FRIEND,親しい仲間,a person you know well and like,1,2,A
+grade4-028,NIGHT,日が沈んでから朝までの時間,the time from sunset until morning,3,0,A
+grade4-028,GLOVES,指先を覆う防寒具,things you wear on your hands to keep warm,3,2,D
+grade4-028,DOOR,部屋の出入り口の戸,a thing you open to enter or leave a room,5,1,A
+grade4-028,BABY,赤ちゃん,a very young child,5,6,D
+grade4-028,EXAM,実力を調べる試験,a test to check how much you have learned,6,4,A
+grade4-028,SUNNY,太陽が照る様子,weather when the sky is bright and clear,8,2,A
+grade4-029,FATHER,自分を生んだ男性,a male parent of a child,0,2,A
+grade4-029,EVENING,日暮れごろの時間,the time of day when the sun goes down,0,6,D
+grade4-029,SUMMER,一年で最も暑い季節,the hottest season of the year,2,2,A
+grade4-029,MONKEY,木に登る動物,an animal that climbs trees,2,4,D
+grade4-029,PENCIL,字を書く細い筆記具,a thin wooden stick used to write or draw,4,2,A
+grade4-029,PAPER,文字を書く薄い material,a thin material used for writing or drawing,4,2,D
+grade4-029,BANK,お金を預ける所,a place where you can keep money safely,5,0,D
+grade4-029,APPLE,赤や緑の丸い果物,a round fruit that is red or green,6,0,A
+grade4-030,BROTHER,同じ親を持つ男の兄弟,a boy who has the same parents as you,0,0,A
+grade4-030,BOOK,文字が書かれた紙の束,something with pages you can read,0,0,D
+grade4-030,TICKET,切符,a small paper that lets you ride or enter,0,3,D
+grade4-030,SCHOOL,子どもが勉強する所,a place where children study,2,2,A
+grade4-030,LIBRARY,本を借りられる施設,a place where you can borrow books,2,7,D
+grade4-030,CHEAP,安い,not costing much money,4,1,A
+grade4-030,PARTY,人が集まる催し,a happy event where people gather,4,5,D
+grade4-030,SISTER,同じ親を持つ女の兄弟,a girl with the same mother and father as you,7,2,A
