@@ -72,6 +72,13 @@ export function Game({ puzzle, mode, onClear, onQuit, onNext }: Props) {
 		prevDone.current = done;
 	}, [done]);
 
+	// 英英モードでは選んだ単語の英語ヒントを読み上げる（答えではないのでヒント扱いにしない）
+	useEffect(() => {
+		if (mode !== "en" || !active?.clueEn || !canSpeak) return;
+		speechSynthesis.cancel();
+		speak(active.clueEn);
+	}, [mode, active]);
+
 	// 親が毎回新しい関数を渡しても effect が再実行されないよう ref に逃がす
 	const onClearRef = useRef(onClear);
 	onClearRef.current = onClear;
